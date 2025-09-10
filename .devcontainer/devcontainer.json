@@ -1,0 +1,30 @@
+{
+  "name": "youtube_transcript_analysis Environment",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+
+  "customizations": {
+
+    "codespaces": {
+      "repositories": {
+        "suffering-git/*": {
+          "permissions": "write-all"
+        }
+      }
+    },
+
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "github.copilot"
+      ]
+    }
+  },
+
+
+
+    
+
+
+
+  "postCreateCommand": "pip install --user -r requirements.txt"
+}
