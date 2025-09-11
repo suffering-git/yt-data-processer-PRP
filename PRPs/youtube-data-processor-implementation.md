@@ -158,7 +158,7 @@ def get_api_instance_per_thread():
 # Batch video.list requests with comma-separated IDs
 
 # CRITICAL: Gemini API rate limits vary by model
-# Flash: 10 RPM, Pro: 5 RPM, Embedding: 100 RPM
+# Refer to gemini_rate_limits.md in project root for all pricing and rate limits
 # Use exponential backoff with jitter for 429 errors
 
 # CRITICAL: sqlite-vec requires specific SQLite version and extension loading
@@ -387,7 +387,7 @@ CONFIGURATION:
 
 EXTERNAL_SERVICES:
   - YouTube Data API: Rate limited to 10,000 units/day, requires API key
-  - Gemini API: Rate limited by model (Flash: 10 RPM, Pro: 5 RPM)
+  - Gemini API: Rate limit information available in gemini_rate_limits.md
   - Webshare Proxies: Required for transcript collection from cloud environments
 ```
 
