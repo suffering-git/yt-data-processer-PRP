@@ -1,0 +1,13 @@
+# Core dependencies
+youtube_transcript_api>=0.6.0
+google-api-python-client>=2.110.0
+google-generativeai>=0.3.0
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
+aiohttp>=3.9.0
+sqlite-vec>=0.1.6
+numpy>=1.24.0
+
+# Async support
+asyncio-throttle>=1.0.2

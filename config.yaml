@@ -1,0 +1,162 @@
+# YouTube Data Processor Configuration
+# All configurable settings in one place
+
+# API Configuration
+api_keys:
+  youtube_api_key: "${YOUTUBE_API_KEY}"  # Set via environment variable
+  gemini_api_key: "${GEMINI_API_KEY}"   # Set via environment variable
+
+# YouTube Data Collection
+youtube:
+  channels:
+    - "UC295-Dw_tDNtZXFeAPAW6Aw"  # Example channel ID
+    - "UCfz0O9f_Uo7zWuHqeu3pPiw"  # Example channel ID
+  max_videos_per_channel: 50
+  max_comments_per_video: 100
+  
+  # Rate limiting
+  requests_per_minute: 100
+  max_retries: 3
+  retry_delay_seconds: 1.0
+
+# AI Processing Configuration
+ai_processing:
+  # Model Selection
+  stage_1_model: "gemini-1.5-flash"     # Topic extraction and summarization
+  stage_2_model: "gemini-1.5-pro"      # Content atomization
+  embedding_model: "gemini-1.5-pro"    # Vector embeddings
+  
+  # Processing Limits
+  max_concurrent_processing: 2
+  max_input_tokens: 30000
+  max_output_tokens: 8000
+  
+  # Retry Configuration
+  max_retries: 3
+  retry_delay_seconds: 1.0
+  exponential_backoff: true
+  
+  # Rate Limiting
+  enable_rate_limiting: true
+  requests_per_minute: 60
+  
+  # Temperature and Quality Settings
+  temperature: 0.3
+  top_p: 0.9
+  top_k: 40
+  safety_threshold: "BLOCK_MEDIUM_AND_ABOVE"
+
+# Search Configuration
+search:
+  # Hybrid Search Weights
+  default_text_weight: 0.7        # FTS5 full-text search weight
+  default_semantic_weight: 0.3    # Vector search weight
+  
+  # Search Limits
+  default_limit: 20
+  max_limit: 100
+  
+  # Similarity Thresholds
+  similarity_threshold: 0.7
+  confidence_threshold: 0.6
+
+# Database Configuration
+database:
+  path: "youtube_data.db"
+  pool_size: 5
+  connection_timeout_seconds: 30
+  enable_foreign_keys: true
+  enable_wal_mode: true
+  
+  # Vector Search (sqlite-vec)
+  enable_vector_search: true
+  vector_dimension: 768
+
+# Transcript Fetching
+transcripts:
+  # Webshare Proxy Configuration (username/password auth)
+  enable_proxy_rotation: true
+  webshare_username: "${WEBSHARE_USERNAME}"   # Your Webshare username
+  webshare_password: "${WEBSHARE_PASSWORD}"   # Your Webshare password
+  max_concurrent_fetches: 500                 # Webshare allows 500 concurrent requests
+  max_proxy_retries: 3
+  proxy_timeout_seconds: 10
+  
+  # Language Preferences
+  preferred_languages: ["en", "en-US", "en-GB"]
+  accept_auto_generated: true
+  
+  # Performance  
+  request_timeout_seconds: 30
+  batch_size_transcripts: 50                  # Process in batches to manage concurrency
+
+# Logging Configuration
+logging:
+  level: "INFO"                    # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file_path: "youtube_processor.log"
+  max_file_size_mb: 50
+  backup_count: 5
+  
+  # Console Output
+  enable_console: true
+  console_level: "INFO"
+  
+  # Rich Formatting
+  enable_rich_formatting: true
+  show_timestamp: true
+  show_level: true
+
+# Processing Pipeline
+pipeline:
+  # Resume Capability
+  enable_resume: true
+  checkpoint_interval_minutes: 5
+  
+  # Graceful Shutdown
+  shutdown_timeout_seconds: 300
+  
+  # Progress Reporting
+  progress_report_interval_minutes: 10
+  enable_statistics_logging: true
+
+# Performance Tuning
+performance:
+  # Memory Management
+  max_memory_usage_gb: 4.0
+  garbage_collection_threshold: 1000
+  
+  # I/O Configuration
+  io_buffer_size_kb: 64
+  max_open_files: 1000
+  
+  # Batch Processing
+  batch_size_videos: 10
+  batch_size_comments: 100
+  batch_size_insights: 50
+
+# Development Settings
+development:
+  # Debug Options
+  enable_debug_logging: false
+  save_raw_api_responses: false
+  validate_all_models: true
+  
+  # Testing
+  mock_api_calls: false
+  use_sample_data: false
+  
+  # Performance Monitoring
+  enable_profiling: false
+  profile_output_path: "performance_profile.prof"
+
+# Advanced Features
+advanced:
+  # Experimental Features
+  enable_experimental_features: false
+  
+  # Custom Prompt Templates (see prompts/ directory)
+  custom_prompt_directory: "prompts/"
+  
+  # Plugin System (future expansion)
+  enable_plugins: false
+  plugin_directory: "plugins/"
