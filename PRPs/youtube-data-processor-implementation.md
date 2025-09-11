@@ -81,6 +81,9 @@ _This PRP provides comprehensive implementation guidance including: detailed API
 - docfile: /workspaces/yt-data-processer-PRP/PRPs/youtube-data-processor-prd.md
   why: Business requirements, architecture overview, and success metrics
   section: System architecture diagrams, data flow, API design patterns
+
+- docfile: /workspaces/yt-data-processer-PRP/gemini_rate_limits.md
+  why: Full up to date information about gemini models' rate limits and pricing
 ```
 
 ### Current Codebase Tree
