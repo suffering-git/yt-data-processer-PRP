@@ -113,8 +113,7 @@ graph TB
     end
     
     subgraph "Storage Layer"
-        FS[File System<br/>Raw JSON Data]
-        DB[(SQLite Database<br/>FTS5 + sqlite-vec)]
+        DB[(SQLite Database<br/>Raw Data + Processing Results<br/>FTS5 + sqlite-vec)]
     end
     
     subgraph "Search Layer"
@@ -132,10 +131,10 @@ graph TB
     YT --> TC
     YT --> CC
     TC -.-> WS
-    CC --> FS
-    TC --> FS
+    CC --> DB
+    TC --> DB
     
-    FS --> S1
+    DB --> S1
     S1 --> AI
     S1 --> DB
     S1 --> S2
@@ -172,7 +171,7 @@ graph TB
 - **Stage 3 Processor**: Vector embedding generation using Gemini Embedding API
 
 **Storage Components:**
-- **Raw Data Store**: Atomic file writes with JSON format standardization
+- **Raw Data Store**: Database tables for transcripts and comments with transaction safety
 - **SQLite Database**: Normalized schema with FTS5 and sqlite-vec extensions
 - **Status Tracker**: Comprehensive processing state management
 
@@ -210,6 +209,25 @@ erDiagram
         DATETIME last_updated
     }
     
+    RawTranscripts {
+        INTEGER transcript_id PK
+        TEXT video_id FK
+        TEXT original_language
+        TEXT transcript_text
+        BOOLEAN is_translated
+        DATETIME downloaded_at
+    }
+    
+    RawComments {
+        TEXT comment_id PK
+        TEXT video_id FK
+        TEXT author_name
+        TEXT comment_text
+        INTEGER like_count
+        DATETIME published_at
+        DATETIME downloaded_at
+    }
+    
     TopicSummaries {
         INTEGER summary_id PK
         TEXT video_id FK
@@ -231,6 +249,8 @@ erDiagram
     
     Channels ||--o{ Videos : contains
     Videos ||--|| VideoProcessingStatus : tracks
+    Videos ||--o{ RawTranscripts : stores
+    Videos ||--o{ RawComments : stores
     Videos ||--o{ TopicSummaries : generates
     TopicSummaries ||--o{ AtomicInsights : produces
 ```
@@ -246,7 +266,6 @@ sequenceDiagram
     participant Y as YouTube API
     participant G as Gemini API
     participant D as Database
-    participant F as File System
     
     U->>M: Start Processing
     
@@ -261,18 +280,18 @@ sequenceDiagram
             alt Transcript Needed
                 M->>Y: Get Transcript
                 Y-->>M: Transcript Data
-                M->>F: Save Raw JSON
+                M->>D: Store Raw Transcript
             end
             
             alt Comments Needed
                 M->>Y: Get Comments
                 Y-->>M: Comments Data
-                M->>F: Save Raw JSON
+                M->>D: Store Raw Comments
             end
             
             alt Stage 1 Needed
-                M->>F: Read Raw Data
-                F-->>M: Combined Content
+                M->>D: Read Raw Data
+                D-->>M: Combined Content
                 M->>G: Process with Gemini Flash
                 G-->>M: Topic Summaries
                 M->>D: Store Summaries
@@ -328,6 +347,10 @@ get_channel_stats(channel_id: str) -> ChannelStats
 
 # Get insights by source
 get_insights_by_source(source_type: str) -> List[AtomicInsight]
+
+# Get raw data for video
+get_raw_transcript(video_id: str) -> RawTranscript
+get_raw_comments(video_id: str) -> List[RawComment]
 ```
 
 ### Processing Pipeline Flow
@@ -384,7 +407,7 @@ graph LR
     D --> E[Polish & Deploy<br/>Phase 5]
     
     A -.- F["• Database Schema<br/>• Configuration System<br/>• Logging Framework<br/>• Error Handling"]
-    B -.- G["• YouTube API Integration<br/>• Proxy Management<br/>• File Storage System<br/>• Status Tracking"]
+    B -.- G["• YouTube API Integration<br/>• Proxy Management<br/>• Database Storage<br/>• Status Tracking"]
     C -.- H["• Gemini API Integration<br/>• 3-Stage Pipeline<br/>• Pydantic Validation<br/>• Resume Logic"]
     D -.- I["• FTS5 Implementation<br/>• Vector Search Setup<br/>• Hybrid Ranking<br/>• Query Interface"]
     E -.- J["• Performance Optimization<br/>• Testing Suite<br/>• Documentation<br/>• Production Deploy"]
@@ -402,7 +425,7 @@ graph LR
    - YouTube Data API integration
    - Transcript collection with proxy support
    - Comment collection with rate limiting
-   - Atomic file write operations
+   - Database storage with transaction safety
 
 3. **AI Processing Pipeline (Week 5-6)**
    - Gemini API integration for all stages
@@ -575,4 +598,4 @@ AI_MODELS = {
 **Last Updated**: 2024-01-XX  
 **Next Review**: Implementation kickoff meeting
 
-This PRD serves as the foundation for implementation PRPs and provides comprehensive guidance for building a production-ready YouTube data intelligence system.
+This PRD serves as the foundation for implementation and provides comprehensive guidance for building a production-ready YouTube data intelligence system.
