@@ -33,6 +33,7 @@ from ..utils.error_handlers import (
     AIProcessingError
 )
 from ..utils.rate_limiter import GeminiRateLimiter
+from ..config import get_config
 
 logger = get_logger(__name__)
 
@@ -98,6 +99,9 @@ class AIProcessor:
         
         # Database service
         self.db_service = database_service or DatabaseService()
+        
+        # Configuration
+        self.config = get_config()
         
         # Session statistics
         self.session_stats = {

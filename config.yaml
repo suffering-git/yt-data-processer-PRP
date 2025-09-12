@@ -11,8 +11,8 @@ youtube:
   channels:
     - "UC295-Dw_tDNtZXFeAPAW6Aw"  # Example channel ID
     - "UCfz0O9f_Uo7zWuHqeu3pPiw"  # Example channel ID
-  max_videos_per_channel: 50
-  max_comments_per_video: 100
+  max_videos_per_channel: null       # No limit - collect ALL videos
+  max_comments_per_video: null       # No limit - collect ALL comments
   
   # Rate limiting
   requests_per_minute: 100
@@ -24,21 +24,21 @@ ai_processing:
   # Model Selection
   stage_1_model: "gemini-2.5-flash"     # Topic extraction and summarization
   stage_2_model: "gemini-2.5-pro"      # Content atomization
-  embedding_model: "gemini-2.5-pro"    # Vector embeddings
+  embedding_model: "gemini-embedding-001"  # Vector embeddings
   
-  # Processing Limits
-  max_concurrent_processing: 2
-  max_input_tokens: 30000
-  max_output_tokens: 8000
+  # Processing Limits - Use Gemini's actual limits
+  max_concurrent_processing: 10         # Higher concurrency for better throughput
+  max_input_tokens: 1048576            # Gemini 2.5 actual limit (1M tokens)
+  max_output_tokens: 65536             # Gemini 2.5 actual limit (64K tokens)
   
   # Retry Configuration
   max_retries: 3
   retry_delay_seconds: 1.0
   exponential_backoff: true
   
-  # Rate Limiting
+  # Rate Limiting - Use 80% thresholds of Gemini limits
   enable_rate_limiting: true
-  requests_per_minute: 60
+  rate_limit_threshold: 0.8            # Back off at 80% of API limits
   
   # Temperature and Quality Settings
   temperature: 0.3
@@ -78,9 +78,10 @@ transcripts:
   enable_proxy_rotation: true
   webshare_username: "${WEBSHARE_USERNAME}"   # Your Webshare username
   webshare_password: "${WEBSHARE_PASSWORD}"   # Your Webshare password
-  max_concurrent_fetches: 500                 # Webshare allows 500 concurrent requests
+  max_concurrent_fetches: 500                 # Webshare allows 500 concurrent requests  
   max_proxy_retries: 3
   proxy_timeout_seconds: 10
+  enable_transcript_rate_limiting: false       # No rate limiting - use full proxy capacity
   
   # Language Preferences
   preferred_languages: ["en", "en-US", "en-GB"]
@@ -149,13 +150,117 @@ development:
   enable_profiling: false
   profile_output_path: "performance_profile.prof"
 
-# Advanced Features
+# Gemini Prompt Configuration
+gemini_prompts:
+  # Stage 1: Topic Extraction (Gemini Flash)
+  stage1_prompt_template: |
+    You are processing YouTube video content for comprehensive analysis. Extract and organize valuable information into topic-based summaries.
+    
+    INPUT DATA:
+    Video ID: {video_id}
+    Transcript: {transcript_text}
+    Comments: {comments_text}
+    
+    INSTRUCTIONS:
+    1. Analyze the transcript and comments to identify ALL key topics and themes
+    2. Create focused topic summaries (no artificial limits - extract ALL meaningful topics)
+    3. Include confidence scores (1-100) for each topic based on evidence quality
+    4. Extract key phrases that represent each topic
+    5. Assign source types (transcript/comment) for attribution
+    
+    RESPONSE FORMAT (JSON):
+    {{
+      "video_id": "{video_id}",
+      "processing_timestamp": "ISO datetime",
+      "model_used": "gemini-2.5-flash",
+      "topic_summaries": [
+        {{
+          "topic_title": "Clear, descriptive topic name (2-8 words)",
+          "summary_text": "Comprehensive 2-3 sentence summary",
+          "confidence_score": 85,
+          "key_phrases": ["phrase1", "phrase2", "phrase3"],
+          "source_type": "transcript|comment|both"
+        }}
+      ],
+      "total_topics_found": "count of topics",
+      "processing_notes": "Brief processing observations"
+    }}
+    
+    Important: Return ONLY the JSON object, no other text or formatting.
+
+  # Stage 2: Insight Atomization (Gemini Pro)  
+  stage2_prompt_template: |
+    You are refining topic summaries into atomic, standalone insights for comprehensive analysis.
+    
+    INPUT TOPIC SUMMARIES:
+    {topic_summaries}
+    
+    INSTRUCTIONS:
+    1. Break each topic summary into discrete, atomic insights
+    2. Each insight must be standalone and specific
+    3. Classify as quantitative (with numbers) or qualitative (descriptive)
+    4. Include high confidence scores (70-100) and source attribution
+    5. Extract ALL numerical values for quantitative insights
+    6. Add relevant category tags for organization
+    
+    RESPONSE FORMAT (JSON):
+    {{
+      "video_id": "{video_id}",
+      "processing_timestamp": "ISO datetime", 
+      "model_used": "gemini-2.5-pro",
+      "source_summary_count": "count of input summaries",
+      "quantitative_insights": [
+        {{
+          "insight_text": "Specific insight with numerical data",
+          "insight_type": "quantitative",
+          "confidence_score": 88,
+          "source_attribution": "Reference to source topic",
+          "numerical_values": [20.0, 30.5],
+          "units": "percent|dollars|count|etc",
+          "category_tags": ["category1", "category2"]
+        }}
+      ],
+      "qualitative_insights": [
+        {{
+          "insight_text": "Descriptive insight without numbers",
+          "insight_type": "qualitative", 
+          "confidence_score": 85,
+          "source_attribution": "Reference to source topic",
+          "category_tags": ["category1", "category2"]
+        }}
+      ],
+      "total_insights_generated": "total count",
+      "filtering_notes": "Notes on processing decisions"
+    }}
+    
+    Important: Return ONLY the JSON object, no other text or formatting.
+
+  # Retry/Error Correction
+  retry_prompt_template: |
+    The previous AI response had validation errors. Please fix the JSON response.
+    
+    ORIGINAL RESPONSE:
+    {original_response}
+    
+    VALIDATION ERRORS:
+    {validation_errors}
+    
+    INSTRUCTIONS:
+    1. Fix the JSON structure and field validation errors
+    2. Ensure all required fields are present
+    3. Validate data types match the schema requirements
+    4. Keep the same content but fix the formatting
+    
+    Return ONLY the corrected JSON object, no other text.
+
+# Advanced Features  
 advanced:
   # Experimental Features
   enable_experimental_features: false
   
   # Custom Prompt Templates (see prompts/ directory)
   custom_prompt_directory: "prompts/"
+  enable_external_prompts: false        # Use prompts from config.yaml instead
   
   # Plugin System (future expansion)
   enable_plugins: false

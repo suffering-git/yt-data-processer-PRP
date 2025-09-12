@@ -220,26 +220,26 @@ class GeminiRateLimiter:
     def __init__(self):
         """Initialize Gemini rate limiter with model-specific limits"""
         
-        # Rate limits from gemini_rate_limits.md (Tier 1)
+        # Rate limits from gemini_rate_limits.md (Tier 1) - Using 80% thresholds
         self.model_limits = {
             'gemini-2.5-pro': {
-                'rpm': 150,      # Requests per minute
-                'tpm': 2000000,  # Tokens per minute
-                'rpd': 10000     # Requests per day
+                'rpm': int(150 * 0.8),      # 80% of 150 RPM = 120 RPM
+                'tpm': int(2000000 * 0.8),  # 80% of 2M TPM = 1.6M TPM
+                'rpd': int(10000 * 0.8)     # 80% of 10K RPD = 8K RPD
             },
             'gemini-2.5-flash': {
-                'rpm': 1000,
-                'tpm': 1000000,
-                'rpd': 10000
+                'rpm': int(1000 * 0.8),     # 80% of 1K RPM = 800 RPM
+                'tpm': int(1000000 * 0.8),  # 80% of 1M TPM = 800K TPM
+                'rpd': int(10000 * 0.8)     # 80% of 10K RPD = 8K RPD
             },
             'gemini-2.5-flash-lite': {
-                'rpm': 4000,
-                'tpm': 4000000,
+                'rpm': int(4000 * 0.8),     # 80% of 4K RPM = 3.2K RPM
+                'tpm': int(4000000 * 0.8),  # 80% of 4M TPM = 3.2M TPM
                 'rpd': None  # No published limit
             },
-            'text-embedding-gemini': {
-                'rpm': 3000,
-                'tpm': 1000000,
+            'gemini-embedding-001': {
+                'rpm': int(3000 * 0.8),     # 80% of 3K RPM = 2.4K RPM
+                'tpm': int(1000000 * 0.8),  # 80% of 1M TPM = 800K TPM
                 'rpd': None  # No published limit
             }
         }

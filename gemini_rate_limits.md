@@ -1,8 +1,12 @@
-Here is a document outlining the rate limits and Tier 1 plan costs for Gemini 2.5 Pro, 2.5 Flash, 2.5 Flash-Lite, and Gemini Embedding.
+Here is the updated document with the requested model codes and input/output token limits for Gemini 2.5 Pro, 2.5 Flash, 2.5 Flash-Lite, and Gemini Embedding.
 
 ### **Gemini 2.5 Pro**
 
 Gemini 2.5 Pro is a state-of-the-art multipurpose model, excelling at coding and complex reasoning tasks.
+
+*   **Model code:** `gemini-2.5-pro`
+*   **Input token limit:** 1,048,576
+*   **Output token limit:** 65,536
 
 **Standard API Costs (Tier 1, per 1M tokens):**
 *   **Input price:**
@@ -42,6 +46,10 @@ Gemini 2.5 Pro is a state-of-the-art multipurpose model, excelling at coding and
 
 Gemini 2.5 Flash is a hybrid reasoning model supporting a 1M token context window and has thinking budgets.
 
+*   **Model code:** `gemini-2.5-flash`
+*   **Input token limit:** 1,048,576
+*   **Output token limit:** 65,536
+
 **Standard API Costs (Tier 1, per 1M tokens):**
 *   **Input price:** $0.30 (text / image / video), $1.00 (audio)
 *   **Output price (including thinking tokens):** $2.50
@@ -67,6 +75,10 @@ Gemini 2.5 Flash is a hybrid reasoning model supporting a 1M token context windo
 
 Gemini 2.5 Flash-Lite is the smallest and most cost-effective model, built for at-scale usage.
 
+*   **Model code:** `gemini-2.5-flash-lite`
+*   **Input token limit:** 1,048,576
+*   **Output token limit:** 65,536
+
 **Standard API Costs (Tier 1, per 1M tokens):**
 *   **Input price (text, image, video):** $0.10 (text / image / video), $0.30 (audio)
 *   **Output price (including thinking tokens):** $0.40
@@ -90,6 +102,10 @@ Gemini 2.5 Flash-Lite is the smallest and most cost-effective model, built for a
 ### **Gemini Embedding**
 
 Gemini Embedding is the newest embeddings model, more stable and with higher rate limits than previous versions.
+
+*   **Model code:** `gemini-embedding-001`
+*   **Input token limit:** 2,048
+*   **Output:** Text embeddings (Flexible dimension size: 128 - 3072, Recommended: 768)
 
 **Standard API Costs (Tier 1, per 1M tokens):**
 *   **Input price:** $0.15

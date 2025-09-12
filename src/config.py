@@ -23,8 +23,8 @@ class APIKeysConfig(BaseModel):
 class YouTubeConfig(BaseModel):
     """YouTube data collection configuration"""
     channels: List[str] = Field(..., min_items=1, description="List of YouTube channel IDs")
-    max_videos_per_channel: int = Field(50, ge=1, le=10000)
-    max_comments_per_video: int = Field(100, ge=0, le=10000)
+    max_videos_per_channel: Optional[int] = Field(None, ge=1, description="Max videos per channel (null = no limit)")
+    max_comments_per_video: Optional[int] = Field(None, ge=0, description="Max comments per video (null = no limit)")
     requests_per_minute: int = Field(100, ge=1, le=1000)
     max_retries: int = Field(3, ge=0, le=10)
     retry_delay_seconds: float = Field(1.0, ge=0.1, le=60.0)
@@ -41,15 +41,15 @@ class AIProcessingConfig(BaseModel):
     """AI processing configuration"""
     stage_1_model: str = Field("gemini-2.5-flash")
     stage_2_model: str = Field("gemini-2.5-pro") 
-    embedding_model: str = Field("gemini-2.5-pro")
-    max_concurrent_processing: int = Field(2, ge=1, le=10)
-    max_input_tokens: int = Field(30000, ge=1000, le=100000)
-    max_output_tokens: int = Field(8000, ge=500, le=50000)
+    embedding_model: str = Field("gemini-embedding-001")
+    max_concurrent_processing: int = Field(10, ge=1, le=50)
+    max_input_tokens: int = Field(1048576, ge=1000, le=2000000)  # 1M tokens
+    max_output_tokens: int = Field(65536, ge=500, le=100000)     # 64K tokens
     max_retries: int = Field(3, ge=0, le=10)
     retry_delay_seconds: float = Field(1.0, ge=0.1, le=60.0)
     exponential_backoff: bool = Field(True)
     enable_rate_limiting: bool = Field(True)
-    requests_per_minute: int = Field(60, ge=1, le=1000)
+    rate_limit_threshold: float = Field(0.8, ge=0.5, le=1.0, description="Back off at this % of API limits")
     temperature: float = Field(0.3, ge=0.0, le=2.0)
     top_p: float = Field(0.9, ge=0.0, le=1.0)
     top_k: int = Field(40, ge=1, le=100)
@@ -92,6 +92,7 @@ class TranscriptConfig(BaseModel):
     max_concurrent_fetches: int = Field(500, ge=1, le=500, description="Webshare supports up to 500 concurrent requests")
     max_proxy_retries: int = Field(3, ge=0, le=10)
     proxy_timeout_seconds: int = Field(10, ge=1, le=60)
+    enable_transcript_rate_limiting: bool = Field(False, description="Disable rate limiting for transcript collection")
     
     # Language and processing settings
     preferred_languages: List[str] = Field(["en", "en-US", "en-GB"])
@@ -147,10 +148,17 @@ class DevelopmentConfig(BaseModel):
     enable_profiling: bool = Field(False)
     profile_output_path: str = Field("performance_profile.prof")
 
+class GeminiPromptsConfig(BaseModel):
+    """Gemini AI prompt templates"""
+    stage1_prompt_template: str = Field(..., description="Stage 1 topic extraction prompt")
+    stage2_prompt_template: str = Field(..., description="Stage 2 insight atomization prompt")
+    retry_prompt_template: str = Field(..., description="Error correction prompt")
+
 class AdvancedConfig(BaseModel):
     """Advanced features configuration"""
     enable_experimental_features: bool = Field(False)
     custom_prompt_directory: str = Field("prompts/")
+    enable_external_prompts: bool = Field(False, description="Use external prompt files instead of config")
     enable_plugins: bool = Field(False)
     plugin_directory: str = Field("plugins/")
 
@@ -166,6 +174,7 @@ class AppConfig(BaseModel):
     pipeline: PipelineConfig
     performance: PerformanceConfig
     development: DevelopmentConfig
+    gemini_prompts: GeminiPromptsConfig
     advanced: AdvancedConfig
     
     class Config:
