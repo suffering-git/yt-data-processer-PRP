@@ -1,0 +1,1066 @@
+{
+  "channel_id": "UCKLTq5nqt06Mw7gV203fo6Q",
+  "total_videos": 211,
+  "successful": 4,
+  "failed": 5,
+  "skipped": 202,
+  "total_time_seconds": 99.53952717781067,
+  "timestamp": "2025-08-09T21:03:45.750033",
+  "results": [
+    {
+      "video_id": "1gjOrgxz_4A",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "i2lnx4zZRI8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "0pyH02V2NBU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "dKkYe5WG2N4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Bzgn2kUQbLA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "hkdiaLxEOv4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "dKuzwQ_89yk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "P1RMsoSHRN8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "2FAwUJ1ONMQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "2DNlj1JYLbk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "r5O05FNN_Sk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "sSksO52JrE0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "f0NaiVq0oJc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "f3T9ju5KJBQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "yffLanIttRI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "hQOEd017jao",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "74vR5anC4EI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "lhIu_M-G7kc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "iU_EwPvmtWM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "KIObu20iUiw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "VlC4P2FiRrg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "dGwi5pGPamA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "6LyLaX9YUNA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "rywZNSR_vpo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "HRYMqws-U3M",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "z4BS2hYt4WM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "uTzqTYZ7dpE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "4bd126JM-GM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "eoZ7jLbbO7I",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ijp2ezvWL-Q",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Sf8zzpsAsTI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "E6fS2N11-c8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "q-UjwgNSCuo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "pZ1nUEjXy8g",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "W4rmiIYlgCk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "aWLKv9DbJks",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "8IiZ527h3pw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "A6Ksot-EYP4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "EEm1MU9eaa0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "-lbvenyorqw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "EheDUqEcsCM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "UmxRF7OcYQo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "EEjoszCLy_c",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "J-JJZl05mtw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "RJoUP-o2mDU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "vly0pDzcTc0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "19fQVvuR5nE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "hU9C4rbK6wg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "mBwfeuQaL9A",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "kWUQMjhEmiA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "KLCbbNe0H5Q",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "UkEKtny6k2g",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "5X2An078maQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "DjE-xGfGY94",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "LzNMsC2sASU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "TYCpeWrj0QU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "1YocPiT-Xu4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "LTSRjqzkMBo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "fKxale5Yssc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "qw0neMfJGtU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "5vbnqbkTroU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "EwJ65nf4gtM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "cd8D5oDxOks",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "qvejZMLYdVg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "nKEKhOObXN8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "5U8vkZLrjtU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "C374IWbz9sI",
+      "status": "success",
+      "message": "Transcript downloaded successfully"
+    },
+    {
+      "video_id": "F8I3upAmy_I",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "zsUmCwwrV4U",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "2o53-Oo17ZY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "lleOEr6pvks",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "tu3WxOiEbt4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "pc60WHZUdPc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "U5Fwmtn1Gng",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "lTKJUaATxL8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "SzlE0XOnYSo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "UWvhQQ747qA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "O9SWjfYJFPw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "5VsRCmJZ2d0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "j4CB3Gig0WM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "cCqvQsYuHBE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "cmsUiLlMJQQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ac9_vae9DxY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ubIEXJLRXJE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "bjkhhsa5GC0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "A1RR7FBmyGw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "1qT8w9V3Ok4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "T20Z4lmo0Ro",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "PuPHf-LtmHY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "fYOYE5ASki8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Yg6YLMcGoII",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "6fht5Xe1uSQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "SdJmR9qK8rY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "phfIzObkDa0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "yQeUj5ci7A4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "FcWm-9TR4Yc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "jfVdsma1Yxg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "9ZHi-1wAX3I",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "RwHn-FrtlQY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "irNcKBzd-o8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "SkXtDbr7Dlg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "xplXDzq_3Vw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "gLHmfdsEsJg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "CgKT9w6YpSk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "BRM2reRpMAU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "4EEYqiYJwqw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Yzdabta1nAA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "NbOBiNIp83U",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "s9OVbBs1Pys",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "mWCN5TDEcW0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "aRSW7LbOqx8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "DsxD6Xkv7vY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "g94ep1HYEnE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "SeAjxoo5ACw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ctHZ39TzGr4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "_qlNJthGg6A",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "THhq2GXnGHI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Tgq3ua1RQwo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "oxQ3daAQXHI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Y3V57V-_rYM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "zg2nLeUENDs",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "osu6vXjqHH0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "4R18b-cEuk4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "V7obwm_OTEc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "fzKZFyZ2NLI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "x-MBxl8ypsE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "AXtHv9e29wY",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "F1oDYlcv5zg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "27AhGsgzww0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ZOMA9k_Ki-s",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "WXuzjSYcFcw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "_Ftnl7HPNTk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Wq-p-bNW244",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Ycc83QbJAeE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "lfMMD8dy6qc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "52W3TsRQfDg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ydRhWGR-2lc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "n7v7jIjR2BI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Nawm8V2Awmk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "JdCR0v-1EII",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "0t9bgnZEkJY",
+      "status": "success",
+      "message": "Transcript downloaded successfully"
+    },
+    {
+      "video_id": "wi7V2HYGoRo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "_FlVhnONGsg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "0tysHAyNZLU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "D5iuC8sUn6U",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "fUnXbRH6wcQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "t0YuOGSi9s0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Bg0Eff0xni8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "nKMUNsj6zHU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "utp9l9RW6Fw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "4TobBQDN_qI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "07yCVa_0HTQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "Nlcg1SriVRg",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "VX7yED3jNKU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "L3p786wqmNs",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "brwmcVs1PzU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "QeuwBcAKQvc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "rQ2CKMxizd4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "EIXRM79kMkQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "8FEA_vNlzA0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "nUR9xBmi4FM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "4VKA1TCoIXw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "h1hrsjipUf4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "8EHM3lRWJng",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "8hAVTTD9KeU",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "nTtLDRF7Lck",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "m0SvGqDQlvw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "YMmZ8Ft-NeI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "QAN2New_r1c",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "lVmBJoXwfRQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "3oSNbhPrLbk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "gSfNHapvVZs",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "9x12i-U68YA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "jtZREDFBJU0",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "KH_BMcOvyqQ",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "4TkLrnFJQuE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "MHTjkly9Yhk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "sg6tvmf6p30",
+      "status": "success",
+      "message": "Transcript downloaded successfully"
+    },
+    {
+      "video_id": "UPv30HPO-XU",
+      "status": "error",
+      "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=UPv30HPO-XU! This is most likely caused by:\n\nNo transcripts were found for any of the requested language codes: ('en',)\n\nFor this video (UPv30HPO-XU) transcripts are available in the following languages:\n\n(MANUALLY CREATED)\nNone\n\n(GENERATED)\n - nl (\"Dutch (auto-generated)\")[TRANSLATABLE]\n\n(TRANSLATION LANGUAGES)\n - en (\"English\")\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+    },
+    {
+      "video_id": "05ITGDZ5CXs",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "eAKCrua2hSM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "uPfmhDDRlpM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ahzE6WkmqLo",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "oOdG_sbyNBU",
+      "status": "error",
+      "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=oOdG_sbyNBU! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+    },
+    {
+      "video_id": "pBQMvVhvbkA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "o-1rGC-s_YI",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "cDmQJorcFr4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "xgRcvIAJN0A",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "kkiidQVY_h4",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "m5yMvyr529Y",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "oUhflS_EBkM",
+      "status": "error",
+      "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=oUhflS_EBkM! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+    },
+    {
+      "video_id": "7kHX69UH-pk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "fPEIbCCleMw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ilMQt1zJEFc",
+      "status": "error",
+      "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ilMQt1zJEFc! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+    },
+    {
+      "video_id": "sv6N3_45s5U",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "wnwcTwECrtc",
+      "status": "error",
+      "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wnwcTwECrtc! This is most likely caused by:\n\nNo transcripts were found for any of the requested language codes: ('en',)\n\nFor this video (wnwcTwECrtc) transcripts are available in the following languages:\n\n(MANUALLY CREATED)\nNone\n\n(GENERATED)\n - es (\"Spanish (auto-generated)\")[TRANSLATABLE]\n\n(TRANSLATION LANGUAGES)\n - en (\"English\")\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+    },
+    {
+      "video_id": "gNwH4WsozKE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ZAz8jl170FM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "MfjR9d7uJFk",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "fWgXOul_OB8",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ANe0PR81ick",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ydp18z6XUkE",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "J8JUSGKVm18",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "stotPqamRGM",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "kpe7FKWFHoc",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "ASvtQE4-txw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "soSjBRSQyvk",
+      "status": "success",
+      "message": "Transcript downloaded successfully"
+    },
+    {
+      "video_id": "eIwlWP3JcWA",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "WE9og2AIwnw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "9GtTOjBgv18",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    },
+    {
+      "video_id": "G9M9ydXAQbw",
+      "status": "skipped",
+      "message": "Transcript already exists"
+    }
+  ]
+}

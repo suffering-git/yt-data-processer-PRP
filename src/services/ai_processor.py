@@ -83,17 +83,17 @@ class AIProcessor:
         
         # Initialize models for each stage
         self.flash_model = genai.GenerativeModel(
-            'gemini-1.5-flash',
+            'gemini-2.5-flash',
             safety_settings=self.safety_settings
         )
         self.pro_model = genai.GenerativeModel(
-            'gemini-1.5-pro',
+            'gemini-2.5-pro',
             safety_settings=self.safety_settings
         )
         
         # Initialize rate limiters
-        self.flash_limiter = GeminiRateLimiter('gemini-1.5-flash')
-        self.pro_limiter = GeminiRateLimiter('gemini-1.5-pro')
+        self.flash_limiter = GeminiRateLimiter('gemini-2.5-flash')
+        self.pro_limiter = GeminiRateLimiter('gemini-2.5-pro')
         self.embedding_limiter = GeminiRateLimiter('gemini-embedding')
         
         # Database service

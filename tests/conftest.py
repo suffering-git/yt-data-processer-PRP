@@ -169,7 +169,7 @@ def sample_stage1_output(sample_topic_summaries):
     from src.models.ai_processing import AIStage1Output
     return AIStage1Output(
         video_id='dQw4w9WgXcQ',
-        model_used='gemini-1.5-flash',
+        model_used='gemini-2.5-flash',
         total_topics_found=len(sample_topic_summaries),
         topic_summaries=sample_topic_summaries
     )
@@ -217,7 +217,7 @@ def sample_stage2_output(sample_atomic_insights):
     class MockStage2Output:
         def __init__(self):
             self.video_id = 'dQw4w9WgXcQ'
-            self.model_used = 'gemini-1.5-pro' 
+            self.model_used = 'gemini-2.5-pro' 
             self.source_summary_count = 2
             self.total_insights_generated = len(quantitative) + len(qualitative)
             self.quantitative_insights = quantitative

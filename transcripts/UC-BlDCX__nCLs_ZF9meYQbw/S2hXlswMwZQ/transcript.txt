@@ -1,0 +1,184 @@
+Video ID: S2hXlswMwZQ
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] hey guys today I'm coming at you from my
+[00:00:02] office and I need to step onto the farm
+[00:00:04] a little bit today I've been working on
+[00:00:05] my website for the last number of days
+[00:00:08] but I'm short staffed today so I've only
+[00:00:10] got one guy working with me today so I'm
+[00:00:12] going to jump in and help mark on the
+[00:00:15] farm get some radishes so what I'm going
+[00:00:18] to show you is how I use my spreadsheets
+[00:00:21] to find out what is available on the
+[00:00:23] farm and where it's located so for us
+[00:00:26] with multi locations with multiple
+[00:00:28] locations that can sometimes be
+[00:00:29] challenging can't just look out the
+[00:00:30] window but even on a farm a single sight
+[00:00:33] Farm knowing what's going to be ready
+[00:00:36] and where it is will definitely save you
+[00:00:38] time running back and forth and looking
+[00:00:41] oh is that crop ready or is that crop
+[00:00:42] ready something like that you know you
+[00:00:44] want to
+[00:00:45] know exactly what you're getting and
+[00:00:47] where it is and so I'm going to show you
+[00:00:49] how I use my spreadsheets for that but
+[00:00:51] first I just want to show you one thing
+[00:00:54] that I've done on my website that is
+[00:00:56] meant to be a resources list for you
+[00:00:58] guys who want to know
+[00:01:00] what I use and where I get it so you go
+[00:01:02] to the urban farmer. click on resources
+[00:01:05] Curtis gear list you've got um ever this
+[00:01:10] is going to be expanding I've got some
+[00:01:12] stuff in here to start but I'm going to
+[00:01:14] be adding more to it planting gear what
+[00:01:17] it is where I get it how I use it a link
+[00:01:20] to a video description about it so check
+[00:01:24] that out I'm going to be adding stuff
+[00:01:25] more to this through a time and I'm
+[00:01:28] hoping that at some point soon this will
+[00:01:31] be sort of an encyclopedia of all the
+[00:01:33] best gear or the really important gear
+[00:01:36] that I use on my farm so let's get into
+[00:01:39] the spreadsheets okay so what we're
+[00:01:40] looking at here is my planting sheet and
+[00:01:43] this isn't that much different than the
+[00:01:46] one that came with my book and I've
+[00:01:49] added I've added a couple things to it
+[00:01:51] I've also reduced some Fields I've added
+[00:01:54] a a field called INF field and that's a
+[00:01:56] representation of what's actually in the
+[00:01:58] ground and so when that crop is in the
+[00:02:01] ground I actually put a c next to it so
+[00:02:04] you can sort spreadsheets in a by each
+[00:02:07] column so right now just to kind of
+[00:02:09] explain how this works better is if I
+[00:02:11] short this by sort this by location so
+[00:02:14] this is the plot it's in the segment
+[00:02:16] number or the bed number and um you can
+[00:02:19] see okay here's all here's here's one
+[00:02:22] bed Jan's that's the name of the plot
+[00:02:25] bed one it's been planted three times
+[00:02:27] already and the third crop is what's
+[00:02:29] currently in it so when I'm planting
+[00:02:31] that recent crop I will delete the C out
+[00:02:35] of the other columns uh of that bed that
+[00:02:38] way I can sort this and then I can see
+[00:02:42] what's in the field so and I also
+[00:02:43] highlight them green so if you're using
+[00:02:47] numbers uh it's it's similar for Excel
+[00:02:49] you go on the cell and you click a color
+[00:02:52] to highlight it so that's basically what
+[00:02:54] I'm doing there so at the at the present
+[00:02:57] moment what I want to do is I want to
+[00:02:59] figure out
+[00:03:00] I need to harvest radishes so I want to
+[00:03:02] figure out where those radishes are so
+[00:03:04] the first thing I'm going to do is I'm
+[00:03:06] going to sort this by I'm going to sort
+[00:03:09] my dates ascending so it'll be oldest or
+[00:03:12] oldest to newest then I'm going to sort
+[00:03:15] by crop oh that's my little Violet
+[00:03:18] talking to me sort it by crop now I'm
+[00:03:21] going to sort it by
+[00:03:24] infield so now all I got to do is find
+[00:03:28] my radishes right there that's the
+[00:03:30] oldest bed of radishes I have that's
+[00:03:33] Lawrence bed six that was
+[00:03:37] planted a month ago that should be ready
+[00:03:40] now so that's exactly what I'm going to
+[00:03:41] do I'm going to head out and harvest
+[00:03:44] that bed of radishes so this is the
+[00:03:46] basic idea like we're
+[00:03:49] using this information in real time to
+[00:03:53] help us navigate on the farm and uh you
+[00:03:57] know you might want to know when dides a
+[00:03:59] crop germinate that's why I sometimes I
+[00:04:02] have date of emergence on there this
+[00:04:04] field here I don't always use it I use
+[00:04:06] it when I want to track when something
+[00:04:09] emerges if that's important to me at
+[00:04:11] this point on my farm I've been doing
+[00:04:14] this long enough that I know when the
+[00:04:16] crops emerge and uh you know I might use
+[00:04:18] it now if it was a new crop and I want
+[00:04:20] to track that information but I know now
+[00:04:22] when radishes emerge in the spring and
+[00:04:24] the summer and so on and so forth so
+[00:04:26] that information isn't that important to
+[00:04:27] me at this point but but uh one thing I
+[00:04:30] do with my plantin sheet is I will put
+[00:04:33] in
+[00:04:35] a date dth is days to harvest and so
+[00:04:39] I'll put that date in there date to
+[00:04:41] harvest I should say so for example this
+[00:04:44] bed of
+[00:04:45] radishes I put an estimated day in there
+[00:04:49] which is not today so I'll change it to
+[00:04:51] July
+[00:04:53] 19th and and it'll do a
+[00:04:56] calculation where I go equals
+[00:05:01] this minus this date and it'll tell me
+[00:05:04] 30 days so that information is is Handy
+[00:05:07] going forward if you want to track your
+[00:05:10] days to maturity of each crop during
+[00:05:12] each Time of the Season that's
+[00:05:13] definitely going to help you plan your
+[00:05:15] farming season better the next time
+[00:05:17] around so let's head out and harvest
+[00:05:19] some radishes
+[00:05:29] a
+[00:06:02] one thing I've found this year
+[00:06:04] is having a radish crop follow in a
+[00:06:07] rugula crop is a really great thing for
+[00:06:09] Logistics because arugula has a tendency
+[00:06:13] to keep coming up for a while after you
+[00:06:16] uh turn it over and that's cuz the way
+[00:06:18] we do it we stir up ho the bed in and
+[00:06:21] you still get some of the tap rotes that
+[00:06:22] come up like this and so doing radishes
+[00:06:26] after a rugal is great cuz then when I'm
+[00:06:28] harvesting the radishes I'm also pulling
+[00:06:30] out all those little arugula chunks and
+[00:06:32] um I find that's been really helpful for
+[00:06:36] getting a clean bed the next time so say
+[00:06:39] I wanted to uh plant something in here
+[00:06:42] next that I didn't want arugula to be
+[00:06:44] mixed into like which is pretty much any
+[00:06:46] type of salad green than uh having the
+[00:06:50] radishes after allows me to just pull
+[00:06:53] that stuff out and clean it out so it's
+[00:06:54] nice and clean the next time around and
+[00:06:57] here again I've said this in many videos
+[00:06:59] before but for those of you you who are
+[00:07:01] new one thing that's great about radish
+[00:07:04] as a crop is that you can crop it out
+[00:07:06] and then that this bed is going to be
+[00:07:08] clean and ready to go for the next crop
+[00:07:11] and I'm always looking for that on my
+[00:07:13] farm and that's what allows us to make
+[00:07:15] the kind of profits we do on the small
+[00:07:17] land base that we have is that I need to
+[00:07:19] be turning beds over constantly and
+[00:07:23] uh radish is great cuz I just crop it
+[00:07:26] out and turn it over and generally
+[00:07:27] speaking that's what I'm trying to do on
+[00:07:30] the field even with beds of greens I
+[00:07:32] want to harvest an entire bed at once so
+[00:07:35] that for one I don't get inconsistencies
+[00:07:37] in the way the crop grows cuz if you
+[00:07:39] harvest half a bed of lettuce and then
+[00:07:41] harvest the next half a few days later
+[00:07:43] it's going to be bigger than it was when
+[00:07:44] you harvested it the first time so it's
+[00:07:46] part of consistency but it's also
+[00:07:49] allowing us to free up space to turn
+[00:07:51] beds over that's why we call this High
+[00:07:53] rotation planting
+[00:07:54] [Music]
+[00:07:59] oh
+[00:08:04] [Music]

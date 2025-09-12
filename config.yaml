@@ -22,9 +22,9 @@ youtube:
 # AI Processing Configuration
 ai_processing:
   # Model Selection
-  stage_1_model: "gemini-1.5-flash"     # Topic extraction and summarization
-  stage_2_model: "gemini-1.5-pro"      # Content atomization
-  embedding_model: "gemini-1.5-pro"    # Vector embeddings
+  stage_1_model: "gemini-2.5-flash"     # Topic extraction and summarization
+  stage_2_model: "gemini-2.5-pro"      # Content atomization
+  embedding_model: "gemini-2.5-pro"    # Vector embeddings
   
   # Processing Limits
   max_concurrent_processing: 2

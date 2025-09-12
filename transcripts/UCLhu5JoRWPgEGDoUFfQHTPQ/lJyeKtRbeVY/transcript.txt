@@ -1,0 +1,597 @@
+Video ID: lJyeKtRbeVY
+Channel ID: UCLhu5JoRWPgEGDoUFfQHTPQ
+==================================================
+
+[00:00:00] Hey nerds, farmer Jesse here. Welcome to
+[00:00:01] Growers Daily, your daily dose of
+[00:00:02] ecological farming insight. It is
+[00:00:04] Tuesday, July 22nd, 2025, and today
+[00:00:07] we're talking about water and pH, land
+[00:00:10] restoration, hopefully not the final,
+[00:00:11] but definitely the most important
+[00:00:13] frontier, and how to pick a ripe melon
+[00:00:16] off the vine. So, let's do it.
+[00:00:18] [Music]
+[00:00:30] All right, welcome to Tilt Tuesday.
+[00:00:31] Every Tuesday this year will be brought
+[00:00:32] to you by our friends at Tilt Soil. If
+[00:00:35] you're looking for compost or
+[00:00:36] propagation mix, check out tilts
+[00:00:38] sooil.com. Link will be in the show
+[00:00:40] notes. I hope everyone is off to a
+[00:00:42] decent start this week. Been lively
+[00:00:44] around here with soccer season coming up
+[00:00:46] and summer growing season still doing
+[00:00:48] its thing. Uh usually there is a
+[00:00:50] staleness to late July where the grasses
+[00:00:52] are finessing and everything is getting
+[00:00:54] dry and brown, but not so much this
+[00:00:56] year. Uh, a nice change of pace really.
+[00:00:58] But don't worry, we still have time to
+[00:00:59] get really, really dry here uh before
+[00:01:01] the end of the year. So, that's fun. In
+[00:01:02] 2016, I think I remember it didn't rain
+[00:01:05] from like September until December, and
+[00:01:07] the cover crops that we sewed on our new
+[00:01:10] property at the time all germinated
+[00:01:12] extremely late, which made a mess of the
+[00:01:14] spring. So, I I I take no rain for
+[00:01:15] granted. Uh, that's kind of the lesson
+[00:01:17] here. Anyway, reminder, tomorrow is our
+[00:01:19] live show at 9:00 a.m. Eastern uh to
+[00:01:22] celebrate our 200th episode. That's
+[00:01:23] right. This is episode 199. Isn't that
+[00:01:25] wild? our 200th episode of the show. And
+[00:01:28] no, 9:00 a.m. is not necessarily the
+[00:01:30] most convenient time for everyone, but
+[00:01:31] just uh the way it worked out for us
+[00:01:32] this week. So, I hope to see a handful
+[00:01:34] of you all there tomorrow. Uh and by
+[00:01:37] there, I mean here on YouTube at the No
+[00:01:39] Tail Growers channel. Make sure you are
+[00:01:41] subscribed so it pops up in your feed.
+[00:01:43] Should be fun times. This may be more
+[00:01:45] convenient for those of you across the
+[00:01:46] pond than say uh California, this 9:00
+[00:01:49] a.m. start time, but it will be
+[00:01:50] interesting to see who all shows up. And
+[00:01:52] uh Mike will be helping with the
+[00:01:53] questions, so save your questions for
+[00:01:54] that day. and then uh shout Mike out in
+[00:01:57] the comment section tomorrow. Yeah,
+[00:01:59] we'll try and get to as many as we can.
+[00:02:00] Okay, so as I mentioned yesterday, I'm
+[00:02:02] on the hunt for cool large scale
+[00:02:04] ecological solutions to things like
+[00:02:06] desertification, but really any sort of
+[00:02:08] ecological restoration. And this
+[00:02:10] weekend, I dove into a few really cool
+[00:02:12] ones which we will discuss over time. I
+[00:02:14] find a lot of uh inspiration in those
+[00:02:16] stories, but not just like general
+[00:02:18] inspiration. I I mean technical
+[00:02:19] inspiration, like cool ideas for small
+[00:02:21] scale land management. Uh anyway, if you
+[00:02:23] come across anything that I should cover
+[00:02:25] and look into, uh let me know in the
+[00:02:26] comments. But this weekend, I was
+[00:02:28] reading about the and watching videos
+[00:02:30] about uh stories ranging from uh you
+[00:02:32] know, restoration in the Gobi Desert to
+[00:02:34] various areas of Australia, China,
+[00:02:36] Nigeria, New Zealand, and beyond uh
+[00:02:39] millions and millions of restored acres
+[00:02:40] all over the world and including the US.
+[00:02:42] And one thing I find satisfying and
+[00:02:44] beautiful beyond all the way these
+[00:02:45] projects look in the photos is the sort
+[00:02:47] of uh simplicity at least in the uh
+[00:02:50] implementation of the ecological
+[00:02:52] restoration but also the fact that there
+[00:02:53] is no one right way to do it. Context is
+[00:02:55] as important to restoring the land as it
+[00:02:57] is to growing vegetables. But it seems
+[00:02:58] there are also many ways to do it within
+[00:03:01] a given context which also is not unlike
+[00:03:03] gardening. There are without a doubt uh
+[00:03:05] some basics. It seems you have to get
+[00:03:06] the hydrarology right. That's key. Water
+[00:03:08] is pivotal. Uh but how that looks will
+[00:03:10] be different in every region. Maybe it's
+[00:03:12] uh slowing a creek down to allow for
+[00:03:14] greater infiltration of the water that's
+[00:03:16] coming down it. Or maybe it's building
+[00:03:17] ponds or catchments on slopes such as uh
+[00:03:20] swailes among other systems. Or maybe in
+[00:03:22] wetter regions or oceanic regions. It's
+[00:03:25] plants helping to hold water in storms
+[00:03:27] back. There have uh been huge projects
+[00:03:29] for instance and to restore the
+[00:03:31] marshlands outside of the levies in
+[00:03:33] Louisiana to reduce the risk of storm
+[00:03:35] surges which also increases habitat.
+[00:03:37] Win-wins also seems to be a theme of
+[00:03:39] these projects, especially in drier
+[00:03:41] regions where vegetation can be slow
+[00:03:43] growing. Preventing overg grazing may be
+[00:03:44] a primary focus, allowing the vegetation
+[00:03:46] to recover before introducing any sort
+[00:03:48] of grazing back. Uh in other situations,
+[00:03:50] grazing strategies may be the
+[00:03:52] centerpiece. Incorporating biodiversity
+[00:03:54] is an enormous uh sort of theme here. So
+[00:03:56] in most instances uh native plants are
+[00:03:58] restored through plantings and in others
+[00:04:01] it makes sense to allow the native
+[00:04:02] vegetation to restore itself or
+[00:04:04] combinations of the two. Uh local
+[00:04:06] indigenous knowledge is often employed
+[00:04:07] or it absolutely should be as excluding
+[00:04:09] native populations and knowledge can
+[00:04:11] lead to project failures because they
+[00:04:12] don't understand the landscape as well
+[00:04:14] as political or social tensions. In that
+[00:04:16] vein, there are also complicated
+[00:04:18] political challenges within uh
+[00:04:19] restoration projects, permitting issues,
+[00:04:21] litigation, and a big reason why some
+[00:04:23] large scale ecological projects fail is
+[00:04:25] because the red tape just you know just
+[00:04:27] gets to be too much. And this in fact uh
+[00:04:29] just this last week happened in
+[00:04:31] Louisiana for one of these uh projects
+[00:04:33] called the mid barrier sediment
+[00:04:35] diversion project. Another thing you see
+[00:04:37] within successful large scale ecological
+[00:04:39] restoration projects is the benefits to
+[00:04:41] the local populations and the local
+[00:04:43] economies when the plan is well thought
+[00:04:45] out and well executed bringing abundance
+[00:04:47] back to those areas. Abundance in food,
+[00:04:49] abundance in water, abundance even in
+[00:04:51] people returning to the land to live on
+[00:04:53] it and work on it. Uh a good restoration
+[00:04:55] project restores the entire ecology
+[00:04:58] including the humans. Without question,
+[00:05:00] we are living in a time of great
+[00:05:01] ecological and environmental
+[00:05:02] degradation. But what has been exciting
+[00:05:04] to me uh lately about that fact is the
+[00:05:07] opportunity that creates for us to get
+[00:05:09] creative and execute extraordinary
+[00:05:11] restoration projects on large scales. It
+[00:05:14] is not a frontier per se. I mean people
+[00:05:15] have been improving the land and have
+[00:05:17] improved it many times throughout
+[00:05:18] history. But in some ways it is a novel
+[00:05:21] frontier. There has hardly been a time
+[00:05:22] in human history with more opportunity
+[00:05:24] to restore and enrich large swats of
+[00:05:26] land, but with a whole different level
+[00:05:27] of economic and social complication, not
+[00:05:29] to mention a whole different level of
+[00:05:30] environmental urgency. The people who
+[00:05:32] can see the opportunity, who want to
+[00:05:33] live in a verdant, rich, lush world and
+[00:05:36] are willing to take on all those layers
+[00:05:38] of complexity will be a new brand of
+[00:05:40] trailblazer. One who in the future
+[00:05:42] should be worthy of significant
+[00:05:44] celebration. You know, your name and
+[00:05:45] lights and stuff like low energy LED
+[00:05:47] ones. Of course, these relationships and
+[00:05:49] crossroadses, intersections between
+[00:05:52] large-scale land restoration and
+[00:05:53] agriculture, all of that is of great
+[00:05:55] interest to me right now. And since you
+[00:05:56] all end up going on whatever journeys I
+[00:05:59] decide to end up going on, get excited
+[00:06:01] to explore some of these further and in
+[00:06:03] more specific ways and how they may
+[00:06:05] relate to your own land, community,
+[00:06:06] climate, uh farming methods, gardening
+[00:06:08] methods, all that stuff. And to be
+[00:06:10] clear, I know this sounds like I'm just
+[00:06:12] uh like kind of looking for permaculture
+[00:06:14] or restoration agriculture or even
+[00:06:16] regenerative agriculture ideas and and
+[00:06:17] sure that can be part of it, but I guess
+[00:06:19] what I'm excited about is projects that
+[00:06:21] bring life back to large areas and whole
+[00:06:23] communities and what there is to be
+[00:06:25] learned from that as a small scale
+[00:06:27] grower and I don't know, just as a
+[00:06:29] citizen. Anyway, like many of you did
+[00:06:31] last week, drop the exciting land
+[00:06:32] restoration projects you've come across
+[00:06:34] in the comments section. I know there
+[00:06:35] are ecologists that follow the show. I'd
+[00:06:37] love to hear from you all or possibly
+[00:06:38] you've seen restoration projects that
+[00:06:40] you know of that haven't succeeded. U
+[00:06:41] and I'd love to hear about those as
+[00:06:43] well. There are often just as many
+[00:06:44] lessons and failures as in successes.
+[00:06:46] So, uh otherwise we're going to take a
+[00:06:48] quick break and when we come back we're
+[00:06:50] going to talk about water pH as any
+[00:06:51] normal podcast would do until Tuesday.
+[00:06:54] The RB coffee coffee.
+[00:06:57] Hey, this is Zoe with Sterling Flower
+[00:06:59] Farm in Sterling, Connecticut in Eastern
+[00:07:01] Connecticut. Our season's growing really
+[00:07:03] well. Um, we are harvesting like crazy
+[00:07:06] right now. Uh, growing commercial cut
+[00:07:09] flowers on uh about an acre. So, yeah,
+[00:07:14] lots of blooms.
+[00:07:16] Today's episode is brought to you by
+[00:07:17] Farmhand. If you're listening to this,
+[00:07:20] you probably found five rare minutes to
+[00:07:21] breathe. But what got pushed back
+[00:07:23] further down the to-do list to make that
+[00:07:25] happen? If it's your CSA newsletter,
+[00:07:27] you're not alone. Farm's new newsletter
+[00:07:30] builder was made for busy farmers. It
+[00:07:32] automates weekly emails, drives add-on
+[00:07:34] sales, and makes it easy to keep your
+[00:07:36] customers in the loop without spending
+[00:07:38] hours behind a screen. It launches this
+[00:07:40] summer, but our listeners can request
+[00:07:42] early access now. Visit
+[00:07:44] farmhand.partners/notill.
+[00:07:46] That's farmhand.partners/notill.
+[00:07:50] All right, back to the show. If you, the
+[00:07:52] listener, are enjoying this podcast,
+[00:07:53] getting even a small amount of value
+[00:07:54] from it, consider supporting our work
+[00:07:55] over at patreon.com/notillgrowers.
+[00:07:57] I will try to get to questions from
+[00:07:58] everywhere the questions come in, but I
+[00:08:00] will always get to your Patreon
+[00:08:01] questions. Now, today's Patreon question
+[00:08:03] comes to us from Patreon member Lettuce.
+[00:08:06] And I thought Frost was an appropo uh
+[00:08:08] farm name. Anyway, Lettuce writes,
+[00:08:09] quote, "PH question. After a soil test
+[00:08:12] last year that revealed high pH and low
+[00:08:13] iron, sulfur treatment was recommended
+[00:08:15] during a tillillage event to address pH
+[00:08:17] and the iron problem. I applied about
+[00:08:19] 50% of the recommended dose of sulfur to
+[00:08:21] my beds. I did not observe much change
+[00:08:24] in pH this spring. I don't till much
+[00:08:26] except to turn in winter rye cover crop,
+[00:08:28] thus my reluctance to apply a full dose
+[00:08:30] of sulfur. Last summer, because of
+[00:08:32] monitoring a small swimming pool, I
+[00:08:34] discovered our water has a high pH. So,
+[00:08:36] when I water, I guess I'm resetting the
+[00:08:38] pH back to its high level of 8 or 7.5
+[00:08:41] short of building infrastructure to
+[00:08:42] collect rain water for irrigation. How
+[00:08:44] do I get a change in pH? End quote.
+[00:08:47] Okay, so great and interesting question
+[00:08:48] here. Thank you, Lettuce. Now, uh I will
+[00:08:51] give my thoughts on this, but also I
+[00:08:53] hesitate to engage too much with hypersp
+[00:08:55] specific soil chemistry questions
+[00:08:56] because uh this stuff is just really
+[00:08:58] complicated and I don't want to screw up
+[00:08:59] your gardens and also without knowing
+[00:09:01] exactly where you are and what your soil
+[00:09:03] conditions are that you're working with
+[00:09:05] there, your climate, those sorts of
+[00:09:06] things, it's it's going to be a little
+[00:09:08] hard to give uh you know a perfect
+[00:09:10] answer. So I guess my first
+[00:09:11] recommendation would be to present this
+[00:09:12] exact question to the original aronomist
+[00:09:14] who recommended the sulfur just to be
+[00:09:16] sure. That said, here are some things to
+[00:09:18] consider about pH and soil and water.
+[00:09:20] So, first, uh water with a high pH can
+[00:09:22] negatively affect nutrient availability
+[00:09:24] in your soils. So, if you can address
+[00:09:25] the source of that water, then you
+[00:09:26] should do so. I'm not sure that what the
+[00:09:29] water source is here in this in this
+[00:09:30] particular instance, but it is
+[00:09:32] relatively common that for instance,
+[00:09:33] well waters can have high or low pH
+[00:09:35] readings. Now, at least in that case, in
+[00:09:37] the case of a well, you have like a
+[00:09:38] built-in reservoir, the well itself, uh
+[00:09:41] to work with that you could
+[00:09:42] theoretically adjust. It would be harder
+[00:09:45] if using county water that comes from a
+[00:09:47] source directly to a spigot because
+[00:09:48] there is no uh reservoir to adjust but
+[00:09:51] rather uh just a steady as needed
+[00:09:53] stream. There are several acids
+[00:09:55] including citric acid and carbonic acid
+[00:09:56] which are considered like organic
+[00:09:58] compliant that could help adjust the pH
+[00:10:00] but again and by the sounds of it I
+[00:10:02] doubt you would don't just uh wing it
+[00:10:04] with this sort of stuff. Even the
+[00:10:06] organically permitted acids like uh like
+[00:10:08] the ones that I mentioned there can wind
+[00:10:09] up causing other issues. So you're going
+[00:10:11] to want an aronomist's opinion here for
+[00:10:13] sure. The typical approach to irrigation
+[00:10:15] water pH balancing is acid injection.
+[00:10:17] But again, I'm going to pass on the
+[00:10:19] recommendations for this one as it is
+[00:10:21] outside of my comfort zone or knowledge
+[00:10:22] area really. Will water pH change soil
+[00:10:24] pH? It definitely can and especially in
+[00:10:26] a production context that can have
+[00:10:28] significant impacts or especially in a
+[00:10:30] case where your soil pH is already high
+[00:10:31] and then you're adding water with a high
+[00:10:33] pH to that. Uh the pH can certainly
+[00:10:35] shift. Of course, pH can significantly
+[00:10:38] alter the available nutrients as I said
+[00:10:39] in the soil, thus your iron deficiency.
+[00:10:42] So, it's definitely something that needs
+[00:10:43] to be at the top of mind. Growing plants
+[00:10:45] like cover crops, compost, good soil,
+[00:10:47] organic matter, and decompacting soil
+[00:10:49] can all help stabilize pH and buffer it
+[00:10:51] from acid or alkaline additions to some
+[00:10:54] extent, but as long as you are adding
+[00:10:56] that water in sizable quantities, you
+[00:10:58] are probably likely going to be battling
+[00:10:59] the same issue for a while. Anyway, I
+[00:11:01] know that's not super helpful uh as an
+[00:11:03] answer, but consulting with an aronomist
+[00:11:05] is what I would probably do myself in
+[00:11:07] that situation. So, that is what I will
+[00:11:09] recommend. The good news is all is not
+[00:11:12] lost and it can be fixed with some work.
+[00:11:14] Otherwise, I will allow others to feel
+[00:11:15] free to add their insight and
+[00:11:17] experiences in this vein in the comment
+[00:11:18] section which we can get back to on
+[00:11:20] Friday. We're going to take a quick
+[00:11:22] break and when we come back we're going
+[00:11:23] to talk about melons. Be right back.
+[00:11:25] Jesse Julie here from Pearl Girl Farm in
+[00:11:27] Synica, South Carolina. Just want to say
+[00:11:29] thank you for all that you do for
+[00:11:31] farmers and I just want to say shout out
+[00:11:32] to South Carolina Cut Flower Growers
+[00:11:34] Marketing Cooperative bringing flower
+[00:11:36] farmers together to sell the floors
+[00:11:37] throughout the state. Also, we grow 39
+[00:11:39] varieties throughout the year,
+[00:11:40] throughout the seasons. Um, right now
+[00:11:42] we're finishing up lizanths and then
+[00:11:43] we're on to amaranth and from there on
+[00:11:46] it'll be heirloom mums. Thank you,
+[00:11:48] Jesse. Hi, Farmer Jesse. This is Joe at
+[00:11:51] Muddy Puddles Farm. I'm in the UK and
+[00:11:53] thanks to your advice, I've got this
+[00:11:55] garden starting up ready for next year
+[00:11:57] and it's got its first little cover crop
+[00:11:59] which is buckwheat and facicilia coming
+[00:12:01] up just now.
+[00:12:04] So, it's going to be really ready to go
+[00:12:05] next year.
+[00:12:09] All right. So, for some of you, you've
+[00:12:10] already been picking melons for a bit.
+[00:12:12] And uh for others, you're not quite
+[00:12:13] there yet. For others, still, it's
+[00:12:15] winter. So, there's there's that.
+[00:12:16] Anyway, uh we're going to talk about
+[00:12:18] both musk melons, cantalopes, and
+[00:12:19] honeydew types, as well as watermelons,
+[00:12:21] but the approach is a little bit
+[00:12:23] different for each. It can be hard to
+[00:12:25] know uh when to pick a certain melon for
+[00:12:27] a few reasons. One, not all of them
+[00:12:29] change color when they ripen. That would
+[00:12:30] be helpful uh like a pepper does or a
+[00:12:32] tomato does. Though, some of the melons
+[00:12:34] do. musk melons more dramatically
+[00:12:36] perhaps than watermelons. Two, it can be
+[00:12:39] hard to know when they are done growing
+[00:12:40] and have reached full size based on
+[00:12:42] their glamour shots in the seed
+[00:12:43] cataloges. And three, people will
+[00:12:45] sometimes tell you to do things like
+[00:12:46] bang on them, which is not generally
+[00:12:47] helpful. Though there is research that
+[00:12:49] suggests ripe melons do have a different
+[00:12:50] frequency than underripe melons, and you
+[00:12:52] can even buy devices that help determine
+[00:12:54] peak ripeness within 95 to 97% by
+[00:12:58] listening to the sound the melon makes
+[00:12:59] when you tap on it. Much harder to do as
+[00:13:00] a human though with just using your ears
+[00:13:02] without substantial practice. But let's
+[00:13:04] start first with muskmelons and then
+[00:13:06] move to watermelons in terms of
+[00:13:08] determining their ripeness and
+[00:13:09] readiness. With muskmelons, as it is
+[00:13:12] with watermelons, if you leave them on
+[00:13:13] the vine for too long, the result is
+[00:13:15] overripeness or so assuming you want to
+[00:13:17] the melon to get as ripe as possible
+[00:13:19] without uh turning cloyingly sweet
+[00:13:20] and/or exploding. Here's my approach on
+[00:13:23] musk melons. Generally with musk melons,
+[00:13:25] depending on the variety, you get a
+[00:13:26] slight change in color when they ripen.
+[00:13:28] The green on the outside turns a kind of
+[00:13:30] light creamy brown. Some might get a
+[00:13:32] little yellow, but some sort of color
+[00:13:34] and or texture change will generally
+[00:13:36] occur to at least to a small extent as
+[00:13:38] they near ripeness. And that is when you
+[00:13:40] are uh good to start checking for other
+[00:13:42] little clues. The easiest clue, and
+[00:13:44] again speaking strictly for musk
+[00:13:45] memelons here, is when you pick up the
+[00:13:47] melon, does it just pop off the vine or
+[00:13:49] does it need some encouragement? If the
+[00:13:51] ladder, like it needs encouragement, uh
+[00:13:52] it's probably not quite there yet. That
+[00:13:55] doesn't mean you can't pick it or that
+[00:13:56] it won't be tasty when you eat it. It
+[00:13:58] just means that uh it's not at its peak
+[00:14:01] and may take a few days to fully mature
+[00:14:02] to the right texture. They don't really
+[00:14:04] get all that much sweeter uh off the
+[00:14:05] vine, but they they do kind of change
+[00:14:07] texture a little bit. Smell is also a
+[00:14:09] great indicator if it's not too hard on
+[00:14:11] your back to get down uh close to the
+[00:14:13] vine and smell the stem. That is where
+[00:14:15] you should smell ripe fresh melon. If
+[00:14:16] not, or if it smells a little green,
+[00:14:19] it's also probably not quite there yet.
+[00:14:20] There's also ways to see the ripeness.
+[00:14:22] Uh at maturity, muskmelons begin to
+[00:14:25] break free of their stem called the
+[00:14:26] absition zone. And you can tell when the
+[00:14:29] stem is beginning to separate from the
+[00:14:31] melon itself. It kind of pops out a
+[00:14:33] little bit. And that's often when you
+[00:14:34] can smell that ripeness the best. But
+[00:14:35] that's really it for musk melons. We
+[00:14:37] usually just go through the field and
+[00:14:38] pick the ones uh whose colors has
+[00:14:40] changed a bit and who pop off the vine
+[00:14:42] the most easily without too much
+[00:14:43] struggle. And for the most part, that
+[00:14:45] results in delicious melons. Now for
+[00:14:47] watermelons typically what happens again
+[00:14:48] depending on the variety is that the
+[00:14:50] color will start to change slightly as
+[00:14:52] they get closer to ripeness. Usually
+[00:14:53] more like the glossiness kind of
+[00:14:55] converts to more mattedness. Then I use
+[00:14:57] one indicator. That's pretty much it.
+[00:15:00] The tendril for the melons we grow. This
+[00:15:02] is pretty much foolproof. Basically
+[00:15:04] follow the stem of the melon down to the
+[00:15:06] main vine where it is connected. Right
+[00:15:08] there on the other side of the the main
+[00:15:10] vine should be a tendril. If the tendril
+[00:15:13] is green and curly the melon is sirly.
+[00:15:15] If it's brown, scarf it down. Okay,
+[00:15:17] maybe that's not like a thing people
+[00:15:18] say, but I'm it is a thing people could
+[00:15:20] say. Just going to try and start a trend
+[00:15:22] here today. If that melon tendril uh
+[00:15:24] closest to the stem is dry and brown,
+[00:15:26] then that is the best indicator for me
+[00:15:28] that the melon is ripe. As long as
+[00:15:30] everything else is in good working
+[00:15:31] order, the melon is large, it's kind of
+[00:15:33] a little bit of that matted color, all
+[00:15:35] those things. So, if it's brown and dry,
+[00:15:37] uh I know that I can go ahead and cut
+[00:15:39] that stem and harvest that melon. I
+[00:15:41] don't bang on them or anything like
+[00:15:42] that. I know some people do that. It's
+[00:15:44] not necessary for the melons that we
+[00:15:46] grow and it's really hard to tell much
+[00:15:47] in my opinion from the sound. Uh not
+[00:15:50] saying it isn't fun or that some people,
+[00:15:51] especially larger scale growers who
+[00:15:53] harvest a lot of melons, can tell uh
+[00:15:55] what's up with the ripeness, but I just
+[00:15:56] find that the slight change in texture,
+[00:15:59] color, and the dry tendril is pretty
+[00:16:00] solid enough evidence for me and it is
+[00:16:02] basically foolproof. Anyway, let me know
+[00:16:04] your thoughts in melon methods and
+[00:16:06] otherwise. That's it for this Tuesday.
+[00:16:08] Remember that tomorrow we will go live
+[00:16:10] at 9:00 a.m. on our YouTube and you
+[00:16:12] podcast listeners will get to hear it
+[00:16:14] later in the day at the one at our usual
+[00:16:16] 1:30 Eastern time. So yeah, bring your
+[00:16:19] questions. Uh that will be our 200th
+[00:16:21] episode, too. So bring the appropriate
+[00:16:23] celebration attire as well. I don't know
+[00:16:24] what that is, but I will leave that to
+[00:16:25] you. Don't forget, Noto Growers is now
+[00:16:27] officially a nonprofit 501c3, so
+[00:16:29] donations are taxdeductible and greatly
+[00:16:31] appreciated. Please make sure to like
+[00:16:32] and subscribe and or follow wherever
+[00:16:34] you're getting this podcast. That's
+[00:16:35] genuinely like a really great way to
+[00:16:36] help us out. So, we appreciate that.
+[00:16:38] Enormous thank you to all of our show
+[00:16:39] sponsors. And if you'd ever like to
+[00:16:41] sponsor the show, you can reach out to
+[00:16:42] farmer Michelle@notillgrowers.com.
+[00:16:45] Huge shouts to Willie Breeding for the
+[00:16:46] theme music, Mike Hilbert for the
+[00:16:47] production help and editing, and the
+[00:16:49] team at Noil Growers for their support.
+[00:16:51] Also, shouts to Epidemic Sound for the
+[00:16:52] background music that you can hear.
+[00:16:57] Pick up a hat or a copy of my book, The
+[00:17:00] Living Soil Handbook, at notogrowers.com
+[00:17:01] to support our work. Big big thank you
+[00:17:03] to everyone over at
+[00:17:05] patreon.com/notogrowers
+[00:17:06] where at a certain level or if you just
+[00:17:08] bump up from one level to another or you
+[00:17:10] sign up in the month of July you get a
+[00:17:12] shout out on the show. So big shout outs
+[00:17:14] today to Anthony Fulton. Awesome. Thank
+[00:17:18] you Anthony. Uh all right so as you will
+[00:17:22] remember a mysterious customer has asked
+[00:17:23] our farmer friend uh at the farmers
+[00:17:25] market to come consult with them on
+[00:17:27] their own property and that our farmer
+[00:17:29] friend could bring someone to help.
+[00:17:31] Suddenly, uh, the gated entrance to the
+[00:17:33] mysterious customer's farm slowly opens.
+[00:17:35] When they get there, it's sort of giant
+[00:17:37] gates swing open and they drive in. To
+[00:17:39] be clear, the vibe that our farmer
+[00:17:40] friend gets from this mysterious
+[00:17:42] customer isn't bad exactly. It's not
+[00:17:44] It's just kind of unique, uh, different,
+[00:17:46] odd, not like anyone they'd ever met,
+[00:17:48] and yet somehow deeply familiar. And
+[00:17:50] when they pull up to the house, they are
+[00:17:52] surprised at how modest it is. Uh, solar
+[00:17:54] panels line the roof of what appears to
+[00:17:56] be like a two-bedroom cabin. The
+[00:17:59] mysterious customer is a bit older, so
+[00:18:00] they they don't move very fast, but
+[00:18:02] greets the farmers outside and offers uh
+[00:18:04] to show them the property and and what
+[00:18:06] exactly the mysterious farmer uh needs
+[00:18:08] consulting on. So, they hop into a golf
+[00:18:10] cart and they sort of just like buzz
+[00:18:12] down the road into this like small uh
+[00:18:14] sort of wooded area of trees. Um and as
+[00:18:17] they're driving, both the farmers sort
+[00:18:19] of look at each other and and they kind
+[00:18:21] of mouth to each other like, "What is
+[00:18:22] that smell?" silently. Of course,
+[00:18:25] they're not trying to to be rude, but um
+[00:18:28] what is that smell? That is for
+[00:18:29] Thursday. We're probably not going to do
+[00:18:31] any continuation of the story tomorrow.
+[00:18:32] We're going to do that on Thursday
+[00:18:33] because tomorrow will be live and that
+[00:18:34] would be hard to do. Anyway, uh yeah,
+[00:18:37] we'll see you tomorrow for the live show
+[00:18:38] at 9:00 a.m. Eastern. Thank you all for
+[00:18:40] watching andor listening. We'll see you
+[00:18:41] then. Bye. heart is full and aching
+[00:18:45] strong.
+[00:18:48] So I'll throw
+[00:18:52] another
+[00:18:54] love.
+[00:18:56] [Music]

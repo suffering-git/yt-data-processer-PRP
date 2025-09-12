@@ -1,0 +1,148 @@
+Video ID: wsTrcRdyyN0
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] [Music]
+[00:00:08] curtis and i have talked about this a
+[00:00:09] lot in the last few years
+[00:00:11] and i don't think there's a really like
+[00:00:13] it's going to come back to your context
+[00:00:15] at the end of the day but
+[00:00:17] we were just talking about
+[00:00:18] a double inflated wall for his future
+[00:00:21] greenhouse
+[00:00:23] on his property which is off grid
+[00:00:25] and so 150 bucks doesn't seem like very
+[00:00:28] much money um but if you translate that
+[00:00:31] to kilowatt hours 150
+[00:00:34] in alberta um nets out to about uh
+[00:00:39] you know 1500 to 3 000 kilowatt hours
+[00:00:41] per year now to generate that
+[00:00:44] um if you assume a average of four hours
+[00:00:47] of solar energy per day on your array
+[00:00:50] i'll just um on an annualized basis so
+[00:00:54] since
+[00:00:54] just use 3000 divided by four
+[00:00:57] that's 750
+[00:00:59] um
+[00:01:00] kilowatts divided by 365. so in order
+[00:01:04] for for curtis to be able to run a
+[00:01:06] double poly wall in this off-grid
+[00:01:08] homestead he's going to need a an
+[00:01:10] additional two to three kilowatts of
+[00:01:12] solar capacity that's just the solar
+[00:01:14] that's not the batteries
+[00:01:16] and so at
+[00:01:18] per day
+[00:01:19] well that's the the size of the array so
+[00:01:21] if you need 10 for your house you're
+[00:01:23] going to need two just to keep your
+[00:01:24] greenhouse inflated
+[00:01:26] so that's 2000 watts and on the average
+[00:01:29] this is just for the solar not the
+[00:01:30] batteries
+[00:01:32] um
+[00:01:33] you're going to need that's going to
+[00:01:34] cost an extra 6 000 in just solar
+[00:01:37] infrastructure just to run that tiny
+[00:01:39] little bathroom fan
+[00:01:41] that doesn't include the batteries which
+[00:01:42] might cost another one to two thousand
+[00:01:44] bucks so
+[00:01:45] because it's gonna run at night time as
+[00:01:46] well right yeah you got so you've got to
+[00:01:48] collect enough energy to
+[00:01:51] keep a battery topped up just to run
+[00:01:53] that fan and and so the question that i
+[00:01:55] always come back to is like
+[00:01:58] um in engineer mechanical engineering we
+[00:02:00] look at something called coefficient
+[00:02:01] performance so how much energy am i
+[00:02:02] putting in and how much energy am i
+[00:02:04] getting out so if i'm putting in
+[00:02:07] 000 units of energy on an annualized
+[00:02:09] basis
+[00:02:10] but i'm only getting a thousand units
+[00:02:12] out as a result of that
+[00:02:14] then there's no point in doing it and so
+[00:02:16] for me it always comes back down to
+[00:02:18] there's a couple of things energy
+[00:02:20] invested on the like ongoing energy
+[00:02:22] invested and then um
+[00:02:25] the
+[00:02:26] whether it's intrinsically safe um and
+[00:02:29] so engineers as most people know are
+[00:02:31] kind of risk adverse and so if i was
+[00:02:33] living if we're talking about an
+[00:02:35] off-grid situation but even even like
+[00:02:37] where i live i'm not off grid i'm on
+[00:02:39] grid we get three to four feet of snow
+[00:02:41] per year
+[00:02:43] um
+[00:02:44] and we have regular power outages even
+[00:02:46] though we're on grid and so if we end up
+[00:02:49] with a massive snowfall
+[00:02:51] um and
+[00:02:53] my fan dies and i end up with a foot or
+[00:02:56] foot and a half of snow on top of my
+[00:02:58] poly
+[00:02:59] and if the poly doesn't fail
+[00:03:02] now i've got this huge load on my
+[00:03:05] trusses that i have to think about and
+[00:03:07] so we have to think very carefully about
+[00:03:09] how we're going to manage the snow load
+[00:03:11] in certain climates and i know
+[00:03:13] um i think in your new location that you
+[00:03:16] have a significantly higher snow regime
+[00:03:18] than um than kelowna and so that that's
+[00:03:21] going to be something that you have to
+[00:03:22] consider yeah so far it's not too bad
+[00:03:24] but yeah
+[00:03:25] okay well we'll see what happens over
+[00:03:27] the course of the winter but
+[00:03:28] i mean if it's like this the
+[00:03:30] anyways so there's there's kind of three
+[00:03:32] different options and now looking at how
+[00:03:35] my polycarbonate is shedding uh we've
+[00:03:37] had about a foot of snow already out
+[00:03:39] here
+[00:03:39] um i don't think i would use solar wrap
+[00:03:41] even in this climate um because i just
+[00:03:44] don't think that the the roughness of
+[00:03:46] the material is such that it will not
+[00:03:47] allow the snow to rapidly shed
+[00:03:50] and so for me that's a really big deal
+[00:03:52] um when i'm designing in my climate
+[00:03:55] um i do understand it's funny when we
+[00:03:58] get into cost and stuff i had a guy on
+[00:04:00] my youtube channel the other day tell me
+[00:04:01] that i was
+[00:04:02] full of beans because
+[00:04:04] um when he looked at the cost of what of
+[00:04:06] the greenhouse that i just designed that
+[00:04:08] he'd never be able to justify
+[00:04:11] he amortized it over 20 years and he
+[00:04:12] said it would be with a 20-year
+[00:04:14] amortization
+[00:04:15] it would be roughly 235 bucks a month
+[00:04:18] for my greenhouse over 20 years
+[00:04:20] so there's no way i could grow 200 of
+[00:04:22] food in that greenhouse
+[00:04:23] what
+[00:04:25] so for me it's like well okay maybe
+[00:04:28] you're just a crappy gardener but yeah
+[00:04:30] absolutely
+[00:04:31] to save money because the food that that
+[00:04:33] all three of us grow is not available in
+[00:04:35] a grocery store first of all yeah um
+[00:04:38] like it's the nutrient density is so
+[00:04:40] much higher the taste is so much better
+[00:04:43] um
+[00:04:44] like for me anyways i'll speak for
+[00:04:45] myself i do it for insurance like
+[00:04:48] absolutely that i want to be able to
+[00:04:50] grow food in a variety of different
+[00:04:52] scenarios
+[00:04:54] so i'm worth i'm willing to put the kind
+[00:04:56] of money in
+[00:05:01] [Music]

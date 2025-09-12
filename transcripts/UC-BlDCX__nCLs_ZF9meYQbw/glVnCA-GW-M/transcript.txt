@@ -1,0 +1,29 @@
+Video ID: glVnCA-GW-M
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] regarding my last video about the
+[00:00:03] off-grid system the big one I really
+[00:00:05] thought I got it all but a couple
+[00:00:07] questions came up and it made me realize
+[00:00:10] I forgot a really important part people
+[00:00:11] asking about automation of the generator
+[00:00:13] can is there a way to automate it and
+[00:00:15] yes there is in the Schneider Electric
+[00:00:17] System I use a unit called the AGS and
+[00:00:21] it connects to the connects which is the
+[00:00:24] main brain of our system and there's a
+[00:00:26] series of triggers in this
+[00:00:28] um if the and it's all measured by
+[00:00:30] voltage so if the batteries go below
+[00:00:32] 48.5 zero is 48 volts on our battery so
+[00:00:35] if they go below 48.5 for 30 seconds
+[00:00:37] generator comes on if they go below 49
+[00:00:42] for an hour generator comes on and if
+[00:00:44] they go below something like 49.5 for 24
+[00:00:48] hours generator comes on so there's
+[00:00:51] three different and there's reasons why
+[00:00:52] you would have that it would take more
+[00:00:54] than this video for me to explain but
+[00:00:55] the generator is automated and I never
+[00:00:57] have to think about it

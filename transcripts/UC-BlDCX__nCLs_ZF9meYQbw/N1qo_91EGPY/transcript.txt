@@ -1,0 +1,780 @@
+Video ID: N1qo_91EGPY
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] [Music]
+[00:00:00] foreign
+[00:00:00] [Music]
+[00:00:12] folks I wanted to do a follow-up video
+[00:00:15] about my off-grid system because there's
+[00:00:18] been a lot of interest in it and address
+[00:00:21] the key thing that I didn't talk that
+[00:00:24] much about in that video and that's the
+[00:00:26] generator so we're gonna get into that
+[00:00:29] today if you're new here my name is
+[00:00:32] Curtis Stone and my channel is all about
+[00:00:36] mostly about living off grid and sharing
+[00:00:39] you sharing with you my journey in
+[00:00:42] developing this overly ambitious
+[00:00:44] off-grid Homestead that we're two years
+[00:00:45] into and if you're curious and you want
+[00:00:48] to see the development we basically
+[00:00:50] started with raw land we have a small
+[00:00:52] cabin we moved into but if you want to
+[00:00:54] see the last two years of development on
+[00:00:56] this Homestead you can head over to
+[00:00:57] fromthefield.tv and I've
+[00:00:59] vlogged a lot there there's many many
+[00:01:02] hundreds of videos up there now with
+[00:01:05] this Homestead building everything
+[00:01:07] building this whole system behind me uh
+[00:01:10] if you if you're just tuning into this
+[00:01:12] video and you didn't watch the last one
+[00:01:14] I would suggest that you go check that
+[00:01:15] one and I'll put a link in the video
+[00:01:17] here watch that one first for the
+[00:01:19] greater context but we've got 20
+[00:01:20] kilowatts of solar and we have a
+[00:01:23] generator and we've got 96 kilowatt
+[00:01:25] hours of battery storage it's a 48 volt
+[00:01:27] system
+[00:01:28] and it's totally off grid so the one
+[00:01:32] thing
+[00:01:33] that I really wanted to show in more
+[00:01:34] detail is our generator
+[00:01:37] and I think some people may have got the
+[00:01:40] impression from the last video
+[00:01:42] where I said
+[00:01:44] you know we don't want to necessarily do
+[00:01:47] laundry on a day like this like it's
+[00:01:48] snowing right now there's some sun
+[00:01:50] there's some snow landing on the panels
+[00:01:53] and
+[00:01:54] um some people think oh well you're you
+[00:01:56] if you can't live comfortably then
+[00:01:58] what's the point well there's a lot of
+[00:02:01] things to that I mean we want to be off
+[00:02:02] grid I don't want to be on the grid I
+[00:02:05] don't want to have my power turned off
+[00:02:06] for the for the for a large part uh for
+[00:02:09] the most part us being off grid is a
+[00:02:11] choice to take responsibility and have
+[00:02:13] another step towards Freedom not saying
+[00:02:16] that everything's perfect and um we're
+[00:02:19] completely 100 self-reliant that's
+[00:02:21] that's just not the case it uh it's it's
+[00:02:24] a scale of zero to a hundred it's not
+[00:02:25] zero to one right if you're going to be
+[00:02:28] off grid people oh you have internet
+[00:02:31] yeah yeah we have Internet because how
+[00:02:33] else would you see my videos we didn't
+[00:02:34] have internet how would you know about
+[00:02:35] off-grid if nobody posted videos about
+[00:02:37] it or talked about it so
+[00:02:40] these are Holly's off-grid purists Who
+[00:02:42] Don't Do Anything
+[00:02:43] armchair quarterbacks are always really
+[00:02:45] quick to comment on these things so
+[00:02:46] anyways I I going going back to what
+[00:02:49] we're going to talk about we're going to
+[00:02:49] talk about the generator going to talk
+[00:02:51] about the features
+[00:02:52] and
+[00:02:54] um what we can do with it and how it's
+[00:02:55] actually it's it's really sweet so
+[00:02:58] I didn't mean to give the impression
+[00:02:59] that I couldn't do laundry on a day like
+[00:03:01] this I could if I wanted to I just
+[00:03:03] burned diesel so that's that's totally
+[00:03:05] doable
+[00:03:07] um we're actually with our system we're
+[00:03:08] not limited in any way and that's why
+[00:03:11] that's that was part of my ambition when
+[00:03:13] I built this system is I wanted to have
+[00:03:15] a system where we could live comfortably
+[00:03:18] and a number of people have made
+[00:03:20] comments and they're good comments a lot
+[00:03:21] of these
+[00:03:23] um about
+[00:03:24] they're kind of shocked like because we
+[00:03:26] consume about 800 watts during the day
+[00:03:29] per hour which is a lot
+[00:03:32] um and that's partly into the night too
+[00:03:33] and people make comments about you need
+[00:03:36] to have energy efficient This Not That
+[00:03:37] and it's like yeah yeah I get it yeah I
+[00:03:39] know we don't have the most energy
+[00:03:40] efficient appliances yet that's because
+[00:03:41] we're living in a cabin temporarily as
+[00:03:44] we build our house and once we finish
+[00:03:46] our house it's going to have all energy
+[00:03:48] efficient appliances so it will have a
+[00:03:50] washer and dryer the dryer will be a
+[00:03:51] heat pump dryer stuff like that will
+[00:03:53] have that but we had other stuff in here
+[00:03:56] that we're utilizing and so
+[00:03:58] I'm not in a rush to just blow money
+[00:04:01] more money we've already spent a ton of
+[00:04:02] money
+[00:04:03] on a bunch of things
+[00:04:05] um people say you got to switch to LED
+[00:04:06] lights I hate LED lights I can't stand
+[00:04:08] them so
+[00:04:10] um we consume more power as a result of
+[00:04:12] that and that's my choice that's why
+[00:04:13] it's partly why I've built a big system
+[00:04:15] is so that I don't have to nickel and
+[00:04:17] dime all the little things I do not like
+[00:04:20] LED light I hate it I don't mind it in
+[00:04:22] some places but in areas that we spend a
+[00:04:25] lot of time in I like incandescent or
+[00:04:27] halogen lights and so those are not as
+[00:04:29] efficient as LEDs but it's real light
+[00:04:31] LED is fake light and it's go look into
+[00:04:34] what LEDs are doing to people
+[00:04:37] um the excessive blue light and things
+[00:04:39] like that it's not natural and so
+[00:04:41] it follows the pattern with a lot of
+[00:04:43] things you know the food people eat the
+[00:04:46] uh
+[00:04:47] the the habits that they have you know
+[00:04:49] there's a lot of things out there that
+[00:04:51] aren't good for you and LEDs is one of
+[00:04:53] them so we don't use LED lights so
+[00:04:54] that's partly why we um
+[00:04:57] we uh we consume as much power as we do
+[00:05:00] partly I mean there's a lot of other
+[00:05:01] reasons too again it we don't have
+[00:05:03] across the board the best energy
+[00:05:05] efficient appliances but we will once we
+[00:05:07] finish the house so it's all this is all
+[00:05:09] happening in stride right everybody's
+[00:05:11] like why do you have this why do you
+[00:05:11] have that it's like well maybe I'll get
+[00:05:13] there but we're two years in and we
+[00:05:15] spend a lot of money and so that's kind
+[00:05:17] of where we're at
+[00:05:18] it all takes time and and I'm I'm done
+[00:05:22] with the DIY aspect of my life you know
+[00:05:24] there's a lot of armchair quarterbacks
+[00:05:26] out there who have endless amounts of
+[00:05:28] time to commit to
+[00:05:30] ridiculous DIY projects you know the one
+[00:05:33] that constantly comes up comes up is why
+[00:05:35] don't you pump water up the hill to pull
+[00:05:38] electricity off that well there's a lot
+[00:05:39] of reasons for that and I addressed it
+[00:05:40] in the last video or what about sand
+[00:05:43] batteries Curtis you looked into sand
+[00:05:44] batteries okay kind of you know give me
+[00:05:46] a turnkey model and I'll look at it
+[00:05:48] there's none you know what about
+[00:05:49] hydrogen why don't you generate hydrogen
+[00:05:50] it's like well have you seen a turnkey
+[00:05:52] model of that no what about rocket
+[00:05:53] rocket Master's ah there's a lot of
+[00:05:56] armchair quarterbacks out there who have
+[00:05:59] they're probably most likely single
+[00:06:00] don't have a family and are semi-retired
+[00:06:03] who have endless amounts of time to
+[00:06:05] dedicate towards DIY projects that's
+[00:06:07] that's not my context I have a family of
+[00:06:10] four
+[00:06:10] I have a career
+[00:06:13] I don't want to spend endless amounts of
+[00:06:16] time tinkering on something that will
+[00:06:19] probably not yield anything so I value
+[00:06:21] my time and I value your time and so
+[00:06:24] when I make videos I try to show you
+[00:06:26] what's working for me and if you don't
+[00:06:29] like that
+[00:06:30] I don't care a lot of people get uh
+[00:06:34] offended and this is what this is one
+[00:06:36] that really bothers me it's sort of an
+[00:06:37] example of how Americana is just done
+[00:06:40] like there's nobody people don't
+[00:06:43] celebrate greatness anymore they
+[00:06:44] complain about not getting it served on
+[00:06:46] a silver platter and why don't you why
+[00:06:49] don't you show us a real DIY example
+[00:06:51] it's like well it's because there's
+[00:06:52] literally thousands if not hundreds of
+[00:06:54] thousands of videos on off-grid DIY
+[00:06:56] solar that you can watch but that's not
+[00:06:58] what I'm doing I'm trying to make a
+[00:07:00] system so that I can build a very
+[00:07:01] comfortable life for my family and yes
+[00:07:04] we spent a lot of money and
+[00:07:06] that's how it is if you don't want to do
+[00:07:08] that then don't do it shut up stop
+[00:07:10] complaining
+[00:07:11] so anyways
+[00:07:13] back to the system so this is
+[00:07:15] our diesel generator this building is
+[00:07:18] not finished it's not cited yet or
+[00:07:20] anything but what we have is a 13
+[00:07:22] kilowatt Yanmar diesel generator here
+[00:07:25] and yes why didn't you get it bigger
+[00:07:29] I could have got it bigger I could have
+[00:07:30] spent another twenty thousand well no
+[00:07:32] this this thing cost me
+[00:07:35] I think this cost me about 14 Grand all
+[00:07:37] in Canadian
+[00:07:38] so it wasn't that bad of course some
+[00:07:41] labor to wire and hook it all up and all
+[00:07:43] that
+[00:07:45] um but it's good enough for us because
+[00:07:48] we really only use this for a month of
+[00:07:50] the year this thing hasn't turned on
+[00:07:52] since uh January 19th so we've been and
+[00:07:58] even though the weather right now is
+[00:07:59] really crappy we're getting enough
+[00:08:02] Sunshine breaking through here and there
+[00:08:04] and also our days are longer now that
+[00:08:06] even on a day like this well I won't
+[00:08:08] generate much solar today with the with
+[00:08:10] the snow accumulated on the panels but
+[00:08:13] um we haven't had to run the generator
+[00:08:15] in a while so
+[00:08:16] however this thing is automatic so this
+[00:08:19] thing is wired to our whole system
+[00:08:21] through a little console unit called the
+[00:08:23] AGS and it's basically just a fancy
+[00:08:26] trigger and it's hooked up to the whole
+[00:08:28] system and there's a number of triggers
+[00:08:31] that will turn this thing on or off and
+[00:08:34] right now my batteries are maybe about
+[00:08:36] 40 percent so depending on how much
+[00:08:39] power my wife wants to use today this
+[00:08:42] thing might just kick on
+[00:08:44] um and it's set to kick on a number of
+[00:08:47] parameters so there's basically three
+[00:08:49] triggers you could have more triggers if
+[00:08:52] you wanted but
+[00:08:53] um
+[00:08:54] it goes on it reads the voltage of the
+[00:08:56] batteries which gives the system an idea
+[00:08:59] of
+[00:09:00] how much juice there is in the battery
+[00:09:02] so my my batteries are basically zero at
+[00:09:05] 48 volts and they're probably about
+[00:09:10] five percent at about 48.5 and reading
+[00:09:13] voltage two and we just don't have a BMS
+[00:09:16] which is a battery managed system
+[00:09:18] a battery management system that's not
+[00:09:20] fully integrated into our system yet I'd
+[00:09:22] like to get it but again we're already
+[00:09:24] 130 Grand in so I've been able to run
+[00:09:27] this very well by just reading voltage
+[00:09:29] and the reason we don't have a BMS fully
+[00:09:32] integrated is because our system
+[00:09:34] he uses Schneider Electric
+[00:09:36] technology for the inverters and the
+[00:09:38] charge controllers and all that and I
+[00:09:40] did batteries that weren't
+[00:09:43] um call it synced with Schneider there's
+[00:09:47] a way to do it just haven't got there
+[00:09:49] yet so armchair quarterbacks relax we'll
+[00:09:52] get there but right now it reads voltage
+[00:09:54] so
+[00:09:56] um
+[00:09:57] this system if the batteries so some of
+[00:10:01] the the lowest trigger the sort of the
+[00:10:03] last trigger there's three triggers that
+[00:10:04] would go in sequence so the bottom
+[00:10:06] trigger is if the batteries hit 48.5
+[00:10:09] Volts for more than a minute the
+[00:10:12] generator will kick on above that if the
+[00:10:16] batteries go down to 49 Volts for an
+[00:10:20] hour
+[00:10:21] the system will kick on and then on the
+[00:10:23] top if the batteries are I believe it's
+[00:10:27] 49.5 if their batteries are sitting at
+[00:10:29] 49.5 Volts for 24 hours it'll kick on so
+[00:10:33] there's kind of three gates you'd go
+[00:10:35] through so if you were consuming say A
+[00:10:38] medium amount say I was pulling two to
+[00:10:41] four kilowatt kilowatts for around 24
+[00:10:44] hours and then in that period the
+[00:10:46] batteries sank to 49.5
+[00:10:50] then the trigger starts counting 24
+[00:10:52] hours and then if the if if
+[00:10:55] um it doesn't change in there or or if
+[00:10:58] it stays there for 24 hours then then
+[00:11:00] the generator will kick on and then the
+[00:11:02] second trigger would be if for an hour
+[00:11:05] the batteries were at 49 volts it'll
+[00:11:07] kick on and that would be sort of where
+[00:11:09] maybe my wife was firing up the laundry
+[00:11:11] and the batteries weren't near empty yet
+[00:11:14] but if it was continuing that load at at
+[00:11:16] 49 volts then the trigger would kick on
+[00:11:18] and then the last one which is the 30
+[00:11:21] seconds or a minute is so suddenly a big
+[00:11:24] load spikes in and those other triggers
+[00:11:28] didn't work because it doesn't they
+[00:11:30] don't work for that type it would be all
+[00:11:32] of a sudden the big load comes in and
+[00:11:33] whoa your batteries are draining fast
+[00:11:34] Boom the generator will kick on so so
+[00:11:37] far this whole winter it's worked really
+[00:11:38] well and um I haven't had to man I was
+[00:11:41] managing it for a while because I was
+[00:11:43] actually nervous I didn't trust the
+[00:11:45] triggers at first
+[00:11:46] and
+[00:11:48] um I just had to kind of relax and just
+[00:11:50] let it go and it's it's performed
+[00:11:52] perfectly so what happens with this
+[00:11:53] generator is when it gets triggered
+[00:11:55] it'll fire up and it'll start
+[00:11:59] um it will start warming up it takes it
+[00:12:01] has a three minute warm-up cycle and
+[00:12:03] then it'll load and what happens then is
+[00:12:07] that load goes towards the batteries and
+[00:12:10] the load so whatever's being consumed
+[00:12:13] it'll go towards and it'll go towards
+[00:12:14] the batteries and I can set it
+[00:12:16] so in my Schneider system I can set the
+[00:12:23] battery charge rate and so by default I
+[00:12:27] have it about 50 so when this kicks on
+[00:12:30] this will produce
+[00:12:33] um I find it's most efficient to let
+[00:12:35] this produce about eighty percent
+[00:12:37] somewhere between 10 to 11 kilowatts
+[00:12:40] instead of maxing it at 13 kilowatts I
+[00:12:42] can I can Max it but the fuel efficiency
+[00:12:44] goes down so I found that the fuel
+[00:12:46] efficiency is most optimal if I'm
+[00:12:49] running at about 80 so that's about 10
+[00:12:53] to 11 kilowatts so essentially let's
+[00:12:55] call it 11. so 5.5 kilowatts would go
+[00:12:58] towards charging the batteries and the
+[00:13:00] other 5.5 would go towards the load now
+[00:13:03] if my wife said to me I want to do
+[00:13:05] laundry and we don't have a very
+[00:13:07] efficient dryer right now again we will
+[00:13:09] have one when our house is finished but
+[00:13:10] our dryer if she runs it on low it'll
+[00:13:14] consume about two kilowatts if she runs
+[00:13:15] it on high it'll consume six so we found
+[00:13:17] that we can just run it low and it'll
+[00:13:19] consume about two kilowatts and so if
+[00:13:22] she wants to do laundry and maybe she
+[00:13:24] turns on the vacuum or does some things
+[00:13:26] that take an immediate load I can just
+[00:13:28] tweak I'll just go and just open up my
+[00:13:30] laptop log into my local Schneider
+[00:13:33] Electric System and I can just change
+[00:13:36] the battery charge rate so I'll just put
+[00:13:37] say 80 to the load and then 20 of the
+[00:13:41] batteries
+[00:13:42] and so then I could handle a load of you
+[00:13:44] know eight kilowatts and then the other
+[00:13:46] remaining two or three kilowatts would
+[00:13:48] just go towards the battery so I can
+[00:13:50] tweak it in that way I kind of have the
+[00:13:52] freedom to decide how I want to delegate
+[00:13:55] that energy that's a really neat thing
+[00:13:56] about that so
+[00:13:59] that's kind of what I wanted to say
+[00:14:00] about that
+[00:14:01] um
+[00:14:02] the uh another neat option we have with
+[00:14:05] the system and I'll splice an image of
+[00:14:07] it in here is inside
+[00:14:10] my main where my main Breakers are I
+[00:14:14] could bypass the whole thing so let's
+[00:14:16] say we had something happened where
+[00:14:19] somehow the inverters were damaged
+[00:14:22] uh there was something wrong with the
+[00:14:24] system the batteries were down who knows
+[00:14:27] there could be a variety of different
+[00:14:28] things that could happen
+[00:14:30] I can bypass the whole system so I have
+[00:14:33] a big switch in there
+[00:14:34] that if I want to just run the generator
+[00:14:36] and just go 100 to load forget the
+[00:14:39] batteries forget everything else I can
+[00:14:41] do that it'll still have to the energy
+[00:14:42] will still have to be where is this DC
+[00:14:44] no I think this is I think this is AC
+[00:14:48] I actually forget one of my solar
+[00:14:50] Engineers that helped me set up might
+[00:14:51] chime in the comments but either way I
+[00:14:54] can bypass all the batteries and just go
+[00:14:56] straight to load and I could I could
+[00:14:57] basically run this generator and it will
+[00:15:00] it will load itself based on the loads
+[00:15:03] and you can actually hear it it's really
+[00:15:05] neat when it runs
+[00:15:08] um it's like a motor it's like if you're
+[00:15:09] driving a vehicle up a hill you're
+[00:15:11] burning more power if you're driving
+[00:15:13] downhill you burn less power and so it's
+[00:15:15] the same with this so if I'm only if I'm
+[00:15:17] only needing four kilowatts it'll run
+[00:15:20] really light and and it won't be it
+[00:15:22] won't run very low like it'll get sort
+[00:15:24] of a low frequency it's a diesel engine
+[00:15:26] right so when you're running it hard
+[00:15:28] it's it's really it's louder there's
+[00:15:31] there's it's you hear it more whereas if
+[00:15:34] you're not running it you don't notice
+[00:15:36] it as much
+[00:15:38] um but yeah that's that's the Gen set so
+[00:15:41] it's all piped through so basically what
+[00:15:43] we did here is I built this enclosed
+[00:15:46] area for the generator because if for
+[00:15:49] the first little while last year
+[00:15:51] we set the Gen set up between those two
+[00:15:53] windows and it was my original plan to
+[00:15:55] keep it there and then I was going to
+[00:15:56] build an enclosure unit like this around
+[00:15:59] it and then it would be there but I just
+[00:16:01] found I'd be in my office like doing a
+[00:16:04] live stream or something like that and
+[00:16:05] then the generator would kick on and I
+[00:16:07] could feel it and hear it and I didn't
+[00:16:08] like that so we decided to move it
+[00:16:10] because
+[00:16:12] when I first built the system and this
+[00:16:13] is the kind of live and learn mistakes
+[00:16:16] you can make
+[00:16:18] um if you don't think everything through
+[00:16:19] perfectly at the beginning and for for a
+[00:16:23] big part of what I do I just kind of
+[00:16:24] wing it I just I'm just like let's just
+[00:16:26] go let's just do it I of course do
+[00:16:28] planning but I've done a lot of just
+[00:16:30] flying by the seat of my pants but
+[00:16:31] that's kind of how I get things done
+[00:16:32] instead of overthinking things and you
+[00:16:35] know kind of having this analysis
+[00:16:36] through paralysis through analysis I
+[00:16:38] just go at it and that's partly why I'm
+[00:16:40] here bringing you videos and I don't
+[00:16:43] have to have a day job
+[00:16:46] um
+[00:16:47] we had my first solar panel rig was here
+[00:16:50] and that was this one
+[00:16:53] and so we moved it
+[00:16:56] um because I didn't realize that it
+[00:16:59] would get as much shade as it did from
+[00:17:01] this and so it was a problem and people
+[00:17:03] might say well is it shaded isn't it
+[00:17:05] shaded Now by this building no not at
+[00:17:06] all and now we're past the winter
+[00:17:08] solstice so this panel doesn't get
+[00:17:10] shaded by this building whatsoever it's
+[00:17:12] worked out perfectly so we moved that
+[00:17:14] whole panel rig from this pad to there
+[00:17:16] which made this better because then now
+[00:17:18] I got a Southeast panel I've talked
+[00:17:20] about these in the past but they line up
+[00:17:22] better it's more aesthetically pleasing
+[00:17:24] and I get more sunlight out of it and
+[00:17:27] then I said well then let's use those
+[00:17:29] concrete pads that those panels are
+[00:17:30] sitting on and move the generator there
+[00:17:33] and I want to put my wood boiler there
+[00:17:35] so that's kind of what's going on in
+[00:17:37] this this building I've got my generator
+[00:17:40] and my tidy tank for diesel here and
+[00:17:42] then I've got my wood boiler which isn't
+[00:17:44] running yet we're still doing a lot of
+[00:17:45] Plumbing with this and then I'll have
+[00:17:47] some room for firewood in here and
+[00:17:48] that's that's how it's all set up and
+[00:17:51] over here this is the
+[00:17:55] tidy tank that's connected to the
+[00:17:57] generator so this is 600 liters of
+[00:18:00] diesel which we've burned through
+[00:18:03] we burned through a lot this year we
+[00:18:04] burned through
+[00:18:07] so far 450 liters now the reason for
+[00:18:10] that it mainly is because in November I
+[00:18:14] was still running my dump load so I have
+[00:18:17] a
+[00:18:19] a solar I'm going to have many dump
+[00:18:20] loads on the system this is actually
+[00:18:21] another thing people ask me about is
+[00:18:23] what do you do with all the excess
+[00:18:24] electricity well we do a number of
+[00:18:25] things we heat hot water
+[00:18:27] we pump water up the hill we charge the
+[00:18:30] Tesla
+[00:18:32] um
+[00:18:33] and they'll once the house is done
+[00:18:35] there'll be some more dump loads in
+[00:18:36] there but um we we're using for the
+[00:18:42] um for the summer spring and fall we
+[00:18:45] were using a hot water tank electric hot
+[00:18:47] water tank to dump sole excess Electric
+[00:18:50] solar into which is a great thing to do
+[00:18:52] because then you essentially get free
+[00:18:53] hot water
+[00:18:55] um but I have a I can toggle between my
+[00:19:00] domestic hot water tank electric and my
+[00:19:03] propane gas on demand and so we
+[00:19:05] basically we've plumbed it so that you
+[00:19:07] can either use either or once the house
+[00:19:09] is done I'm going to be Plumbing this
+[00:19:11] all together in a way where it all works
+[00:19:14] in sync at once it's very complicated
+[00:19:16] and we're still figuring out how that's
+[00:19:17] all going to work but we know it'll work
+[00:19:19] but the way we did it in the cabin just
+[00:19:21] because it's kind of temporary is
+[00:19:22] there's a domestic hot water tank and
+[00:19:25] then there's a propane on demand and I
+[00:19:28] turn on the domestic hot water tank to
+[00:19:30] use that from basically April through
+[00:19:33] October and then I'll turn the propane
+[00:19:35] back on for for the winter
+[00:19:37] the problem was is my propane tank
+[00:19:40] uh went down there was a really old one
+[00:19:44] not my propane tank but my uh my propane
+[00:19:46] on demand heater went down and it took a
+[00:19:50] while to get a replacement it's harder
+[00:19:51] to get things these days so basically
+[00:19:52] for November I was burning electricity
+[00:19:56] to heat our water and I literally burned
+[00:19:59] you know to call it uh 250 liters more
+[00:20:03] diesel that I needed to so costly
+[00:20:05] mistake for sure but not that big of a
+[00:20:07] deal in the grand scheme of things but
+[00:20:09] um
+[00:20:10] so that's a bit of a bit of a derailment
+[00:20:13] there but but so 600 liters of diesel is
+[00:20:16] should be enough to going forward get us
+[00:20:20] through a couple Winters really because
+[00:20:22] once we had our domestic hot water tank
+[00:20:25] thing sorted out and we just went to
+[00:20:28] propane and propane is so efficient uh
+[00:20:31] for heating we only used 100 liters of
+[00:20:33] diesel so I'm thinking next winter will
+[00:20:36] probably only burn about 150 maybe 200
+[00:20:39] liters of diesel to run this once we
+[00:20:42] have all that sorted out and you know
+[00:20:44] going over to the rest of this building
+[00:20:46] this is where the Gen set and the diesel
+[00:20:49] is but it's also a firewood Shack and so
+[00:20:52] my boiler is there it's not finished yet
+[00:20:54] we'll do videos on that another time
+[00:20:56] it's a it's a central boiler Classic
+[00:20:58] Edge 560. that's all getting that's
+[00:21:01] going to heat all these buildings but
+[00:21:03] these buildings also have wood stoves
+[00:21:05] and I've got a wood cook stove in the
+[00:21:07] house and
+[00:21:08] it's a complicated system and I'm not
+[00:21:10] going to get into it now because it'll
+[00:21:11] people will just be chiming in and
+[00:21:13] telling me what I should or should not
+[00:21:14] do but we've got that going along and uh
+[00:21:18] the cool thing about the boiler is it's
+[00:21:20] going to also heat everything so we have
+[00:21:23] three redundancies built into all of our
+[00:21:25] systems so
+[00:21:27] um we can heat hot water with the wood
+[00:21:28] boiler through just a water to waterless
+[00:21:31] heat exchanger that goes into a domestic
+[00:21:34] hot water tank that's also uh uses dump
+[00:21:37] loads from the electric and then it'll
+[00:21:39] all will also have propane on there too
+[00:21:41] so we can heat water and heat the house
+[00:21:43] technically because we have hydronics in
+[00:21:46] the cabin now and the house will be all
+[00:21:48] hydronic radiant concrete floors
+[00:21:50] and there's some forced air units in the
+[00:21:52] greenhouse and garage here but we'll be
+[00:21:54] able to heat essentially with wood
+[00:21:57] electricity and propane technically so
+[00:22:00] once that's all done that's how that's
+[00:22:02] going to work but um yeah so that diesel
+[00:22:05] is plumbed through here
+[00:22:07] and the rate the great thing about
+[00:22:10] having a big tank hooked up to your
+[00:22:12] your uh generator is that you don't need
+[00:22:15] to worry about filling it up you fill
+[00:22:16] that up you know maybe once a year or
+[00:22:19] something like that and then you've got
+[00:22:21] you're sitting on a lot of of diesel
+[00:22:24] that you can run
+[00:22:26] um without having to think about it so
+[00:22:28] that's what's really cool about the
+[00:22:29] system is that I don't have to think
+[00:22:31] about it at all anymore I did when I was
+[00:22:33] first setting it up because I really
+[00:22:34] wanted to understand it and I wanted to
+[00:22:35] make sure those triggers were going to
+[00:22:37] run because what if they didn't turn on
+[00:22:39] and then your batteries ran to zero it'd
+[00:22:41] be pretty it would be pretty shitty
+[00:22:43] so
+[00:22:45] um anyways we've built this in closing
+[00:22:46] around it and it again it's not finished
+[00:22:48] but what it does is this sound insulates
+[00:22:51] this thing because this generator is
+[00:22:52] quite noisy it's the low frequency I
+[00:22:55] mean it sounds like my skid steer or one
+[00:22:57] of my or my mini X or something like
+[00:22:59] that when I'm running it it's a it's a
+[00:23:01] noisy machine so this thing closes it in
+[00:23:04] keeps it quiet and it'll turn on and I
+[00:23:06] won't even know it's on I mean if I come
+[00:23:08] out here I can hear it but but but
+[00:23:10] barely barely and I can't hear it well
+[00:23:13] if I'm in there in my office or I'm in
+[00:23:15] the cabin I can't hear the generator at
+[00:23:17] all and that's what we wanted
+[00:23:18] so there's there's a muffler
+[00:23:20] there that comes out gets it away from
+[00:23:23] the building
+[00:23:24] little uh automatic enclosure there it's
+[00:23:28] all it's all sealed here so there's no
+[00:23:31] uh there's no heat transfer onto the
+[00:23:33] building it's it's really uh it's really
+[00:23:35] good for that but um yeah it's a pretty
+[00:23:39] it's a pretty cool system
+[00:23:41] and it does you know allow us to not
+[00:23:44] even think about it I'm just going to
+[00:23:45] check some of my notes here and see if
+[00:23:47] there's anything else
+[00:23:48] in this that I uh no that's pretty much
+[00:23:52] it so yeah that's
+[00:23:54] that's the big secret there you know a
+[00:23:56] lot of people
+[00:23:57] um assume that if you're off grid
+[00:24:01] you aren't going to use any petroleum
+[00:24:04] products and
+[00:24:05] and maybe that's possible and maybe
+[00:24:07] maybe I'll just Riff on a little bit
+[00:24:09] about
+[00:24:10] uh my thinking with that because
+[00:24:12] I have thought you know wouldn't it be
+[00:24:15] cool just to be able to be solar all the
+[00:24:17] time
+[00:24:18] but it just really comes down to at what
+[00:24:21] cost so
+[00:24:23] you know my whole system
+[00:24:25] like I said this costs about 130 Grand
+[00:24:27] Canadian
+[00:24:28] and uh if you were to buy this same
+[00:24:30] system today it would be a lot more just
+[00:24:32] because of
+[00:24:33] inflation and availability of things and
+[00:24:35] stuff like that
+[00:24:37] um
+[00:24:38] and uh so if I wanted to get so really
+[00:24:42] really what we have in our in our
+[00:24:44] climate here is we have about a month
+[00:24:47] solid of weather like this at the lowest
+[00:24:50] daylight times of the year so around the
+[00:24:52] winter solstice getting close to it or
+[00:24:54] whatever
+[00:24:56] um we have a period of time where
+[00:24:57] there's very minimal daylight hours and
+[00:24:59] we're socked in and the lowest point
+[00:25:02] I've seen my solar generate in a day has
+[00:25:04] been 1.8 kilowatt hours which is
+[00:25:06] incredibly low but there's really only
+[00:25:09] been a handful of days that you see it
+[00:25:10] that low and then the greatest it would
+[00:25:12] do is about 180 kilowatt hours in the
+[00:25:14] day in the summer
+[00:25:15] at your sort of best case scenario but
+[00:25:18] people say well why don't you just put
+[00:25:20] more solar ins to get you through that
+[00:25:22] time of the winter and I I could do that
+[00:25:24] it would really involve adding at least
+[00:25:28] another 16 panels and I I could do that
+[00:25:30] my charge controllers
+[00:25:32] could take I could add a little bit more
+[00:25:35] but you just have to think about what's
+[00:25:37] the cost I mean really I've priced it
+[00:25:39] out
+[00:25:40] to get
+[00:25:42] kind of bare minimum to do that I'm
+[00:25:44] looking at about another 20 grand and
+[00:25:47] I'm not a DIY guy so I'm going to hire
+[00:25:49] my electrician to come and do it and and
+[00:25:52] whatever so that's that is what it is
+[00:25:55] even if I did it myself I I couldn't be
+[00:25:57] any less than 10 grand for all the
+[00:25:58] material
+[00:26:00] um for what a hundred liters of diesel
+[00:26:03] that's really what we're looking at so
+[00:26:04] either 10 grand to make this system so
+[00:26:07] that I can get solar at the darkest and
+[00:26:10] cloudiest time of the year or I can just
+[00:26:12] spend about 100 liters in diesel which
+[00:26:15] at today's price is about 150 bucks
+[00:26:17] Canadian
+[00:26:18] so just think about that amortization
+[00:26:20] process there I mean if I what's 100
+[00:26:23] what's what's 10 let's call it let's
+[00:26:26] just be really generous and say I have
+[00:26:27] to spend ten thousand which it wouldn't
+[00:26:29] be but let's just say it's 10 grand
+[00:26:31] 10 grand divided by 150 is you know
+[00:26:33] maybe eight years so if you take about
+[00:26:36] eight years to amortize that so maybe at
+[00:26:38] some point I'll do that but right now
+[00:26:40] you know we've got a lot of other things
+[00:26:42] to do on this Homestead and I can only
+[00:26:43] dedicate so much time to these things so
+[00:26:46] um the system works very well as it is
+[00:26:48] and and I don't mind the diesel I mean I
+[00:26:51] use diesel I've got two machines that
+[00:26:52] use diesel
+[00:26:54] um I like diesel the reason I went with
+[00:26:56] diesel and not propane is that I use
+[00:26:58] diesel up here already and you can make
+[00:27:01] diesel yourself technically I am not set
+[00:27:03] up to do that but you can you can make
+[00:27:05] biodiesel so I like the resilient side
+[00:27:08] of that with diesel uh diesel is an oil
+[00:27:12] and not a
+[00:27:14] um it's different than gasoline and
+[00:27:15] propane and Diesel is diesel engine
+[00:27:18] self-lubricate in a sense too so there's
+[00:27:20] some longevity in that which I like and
+[00:27:24] uh the machine's simple diesel is a very
+[00:27:26] easy fuel to store whereas propane is
+[00:27:28] more difficult to store gasoline is
+[00:27:30] really hard to store because it doesn't
+[00:27:31] last very long but diesel you can sit on
+[00:27:34] for many years and you know we cycle our
+[00:27:36] fuel too and I have I have uh one two
+[00:27:39] three four tidy tanks on this property
+[00:27:41] so I have the ability to store a lot of
+[00:27:43] fuel
+[00:27:44] and uh
+[00:27:46] you know there's a resilient aspect to
+[00:27:48] that too but um we do use propane and my
+[00:27:51] whole
+[00:27:52] boiler system once it's all said and
+[00:27:54] done we'll have a propane backup as well
+[00:27:56] so we'll be able to burn wood which
+[00:27:58] which is my preference because I have a
+[00:28:00] lifetime of
+[00:28:02] 30 Acres of of wood here on my property
+[00:28:05] and just from thinning the forest and
+[00:28:07] doing good fire mitigation and
+[00:28:10] um
+[00:28:12] knocking down dangerous trees and things
+[00:28:14] like that is going to give me firewood
+[00:28:16] for many years to come so I prefer fire
+[00:28:18] but we do have the potential with backup
+[00:28:20] with propane but I'll do that in another
+[00:28:22] video so anyways I'll leave that here
+[00:28:24] for this one folks if you guys like this
+[00:28:26] if you want to see more videos like this
+[00:28:27] smash the like subscribe to the channel
+[00:28:29] if you haven't I'll see you in the next
+[00:28:31] one check out my site from thefield.tv
+[00:28:33] it's where I post all my Vlogs and the
+[00:28:35] vast majority of all my content alright
+[00:28:37] guys we'll see you in the next one

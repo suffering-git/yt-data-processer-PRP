@@ -1,0 +1,160 @@
+Video ID: awUFtWEd1dI
+Channel ID: UCFF20WbbyKSiYQe0J6a7HTQ
+==================================================
+
+[00:00:00] everyone welcome back to this special
+[00:00:02] episodes of tools of the trade where
+[00:00:04] we're talking about a very very
+[00:00:05] important tool on the farm and the
+[00:00:08] automated Greenhouse controller
+[00:00:11] [Music]
+[00:00:27] we're working this series with a company
+[00:00:29] that I really like ohisha they've
+[00:00:31] developed an automated Greenhouse
+[00:00:33] controller and a software
+[00:00:36] that allows you to manage all the
+[00:00:38] different parameters of your Greenhouse
+[00:00:41] with in the palm of your hand using an
+[00:00:43] iPhone we'll explore specifically their
+[00:00:46] system in the third episode of this
+[00:00:48] series but today we want to go over two
+[00:00:52] important key features that you want to
+[00:00:54] be controlling in your greenhouses which
+[00:00:56] are humidity
+[00:00:58] and irrigation the ideal growing
+[00:01:02] condition for most plants comes with a
+[00:01:06] humidity Factor also uh when there's not
+[00:01:10] enough humidity in a room plants won't
+[00:01:13] be able to really transpire and get the
+[00:01:16] photosynthesis that they need they won't
+[00:01:18] be able to really take the water from
+[00:01:20] the ground that they'll need to grow and
+[00:01:22] if there's too much humidity then it
+[00:01:25] creates condition where a lot of
+[00:01:27] diseases can quickly develop and quickly
+[00:01:30] evolve
+[00:01:31] [Music]
+[00:01:44] foreign
+[00:01:45] [Music]
+[00:01:51] so The Sweet Spot in managing your
+[00:01:54] humidity is really important for growth
+[00:01:56] and to counter balance a lot of the
+[00:02:00] dampness and the fungal and the
+[00:02:03] bacterial diseases that can developed
+[00:02:05] otherwise these are the problems that
+[00:02:07] most Greenhouse Growers faced because
+[00:02:10] they become rapidly rampant and they
+[00:02:13] take over the crop the classic way of
+[00:02:17] dehumidifying a greenhouse is to open
+[00:02:20] the Roll-Ups really early in the morning
+[00:02:22] and bring some heat and that pushes out
+[00:02:24] the humidity that has developed over the
+[00:02:27] night
+[00:02:28] that's one way to dehumidify but that
+[00:02:32] cycle can be done at different different
+[00:02:34] time of the day according to outside
+[00:02:37] temperature and according to the overall
+[00:02:40] humidity that's present in your
+[00:02:42] greenhouses so there's ways to get the
+[00:02:46] humidity out
+[00:02:47] but it becomes a real management chore
+[00:02:50] to do it the right way with the right
+[00:02:53] amount of heat the right amount of
+[00:02:55] opening and at the right time of the day
+[00:02:58] and that's where having a climate
+[00:03:00] controller really makes this really
+[00:03:03] effortless and a lot more optimal the
+[00:03:06] climate controller will have a sensor
+[00:03:08] that will read the humidity temperatures
+[00:03:11] of the greenhouse and then we'll
+[00:03:14] activate the proper combination of heat
+[00:03:17] and ventilation to reduce it
+[00:03:21] or to increase it depending on where
+[00:03:24] you're at
+[00:03:29] [Music]
+[00:03:41] if we're talking about irrigation
+[00:03:44] irrigation is more obvious for a lot of
+[00:03:47] Growers obviously all the different
+[00:03:50] plants at their different stage will
+[00:03:53] require a different amount of water when
+[00:03:56] we're watering in greenhouses we'll rely
+[00:03:58] on small sprinkler systems or more often
+[00:04:02] than not we'll run drip tapes and the
+[00:04:05] way to really optimize your irrigation
+[00:04:07] is to have Cycles so you want to
+[00:04:10] fraction the amount of water that you're
+[00:04:13] putting in the different plants at
+[00:04:15] different time of the day according to
+[00:04:17] outside temperature according to light
+[00:04:19] and according to what stage of growth is
+[00:04:23] at the plant at and because we're
+[00:04:26] growing different plants in different
+[00:04:28] greenhouses or perhaps more than one
+[00:04:31] plants in the same greenhouses it
+[00:04:33] becomes really complicated to manage all
+[00:04:36] these set points for these different
+[00:04:38] plants with all these different watering
+[00:04:40] systems that's where the climate
+[00:04:42] controller really becomes more than
+[00:04:44] handy because you can set it up with
+[00:04:47] different zones with different set
+[00:04:49] points with different cycles per Zone in
+[00:04:53] a giving day according to is it warm
+[00:04:55] outside is it sunny is it not and that
+[00:04:58] makes the whole of difference not only
+[00:05:00] for the quality of the plant but also
+[00:05:03] before your you know mental state
+[00:05:06] because it becomes like a mind softener
+[00:05:09] or or you know it avoids you becoming
+[00:05:11] crazy managing all these different set
+[00:05:13] points all these these different zones
+[00:05:15] it becomes too much information to
+[00:05:18] manage to do it correctly so all in all
+[00:05:22] there's a lot of good reasons why you
+[00:05:25] want to manage optimally the different
+[00:05:27] components of your Greenhouse that's
+[00:05:30] where the climate controller becomes
+[00:05:32] your best friend and that's the reason
+[00:05:34] why you really want to have one for the
+[00:05:37] farm and ideally one that is really
+[00:05:41] cutting edge with great technology with
+[00:05:44] great after service it needs to be a
+[00:05:47] helper for you on the farm and that's
+[00:05:50] the reason why I've been working with
+[00:05:51] this company that's been working here in
+[00:05:53] Canada developing this software orisha
+[00:05:56] and in this third video we'll be talking
+[00:05:59] specifically about this climbing
+[00:06:01] controller looking at its feature going
+[00:06:04] in details and we'll be exploring these
+[00:06:07] features with Vince that was trained
+[00:06:11] here at fqt Farm that's been using it
+[00:06:13] for the last year he was new to all of
+[00:06:16] this so he learned how to grow
+[00:06:18] Greenhouse tomatoes with the climate
+[00:06:21] controller and we'll be exploring all
+[00:06:23] these features together with him in this
+[00:06:25] next video so see you there
+[00:06:27] [Music]
+[00:06:31] so that's it everyone for this
+[00:06:32] information for greenhouses and remember
+[00:06:34] even if this is new for you or you think
+[00:06:37] this is this is way out of my league
+[00:06:39] it's not automation for Greenhouse is
+[00:06:42] where it's at and again it's all about
+[00:06:44] finding Solutions Quick Fix to help just
+[00:06:48] alleviate the mental load and and
+[00:06:50] Automation and controller like orisha is
+[00:06:53] really good for that so don't forget to
+[00:06:55] subscribe to the channel if you like
+[00:06:56] these kind of videos sharing content
+[00:06:59] about what can really help you out there
+[00:07:00] and don't forget the master class the
+[00:07:03] online course that I teach the
+[00:07:05] enrollment is open for the next two days
+[00:07:07] so if you want to join this cohort be
+[00:07:10] part of the community now's your time
+[00:07:12] check it out all the information is on
+[00:07:14] the link below if there's anything I'll
+[00:07:16] see you next week friends Jay I'm out
+[00:07:28] thank you

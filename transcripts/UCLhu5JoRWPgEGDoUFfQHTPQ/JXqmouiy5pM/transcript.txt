@@ -1,0 +1,470 @@
+Video ID: JXqmouiy5pM
+Channel ID: UCLhu5JoRWPgEGDoUFfQHTPQ
+==================================================
+
+[00:00:06] [Music]
+[00:00:14] so
+[00:00:18] [Music]
+[00:00:21] hey you all farmer jesse here special
+[00:00:23] video for you today uh in
+[00:00:25] my last video the harvest video i talked
+[00:00:27] about some improvements we've made to
+[00:00:29] the root washing
+[00:00:30] station those improvements were helped
+[00:00:32] by my buddy david ladner who is going to
+[00:00:34] join me today to talk about them
+[00:00:36] we're going to kind of break out break
+[00:00:38] down this whole washing station
+[00:00:41] including the foot pedal and all of the
+[00:00:42] things um it's going to be really
+[00:00:44] detailed we're keeping it open sourced
+[00:00:46] we could have like made a kit
+[00:00:47] out of this or something but it's not
+[00:00:48] really our style how no-till growers
+[00:00:50] rolls is we give
+[00:00:51] as absolutely as much stuff away as
+[00:00:53] possible so this is one of those
+[00:00:54] occasions uh
+[00:00:55] the first part of the video is going to
+[00:00:57] be talking about kind of why
+[00:00:59] why we went this direction and how like
+[00:01:02] it's saved us an enormous amount of time
+[00:01:04] i think it's cut our root washing in
+[00:01:06] half
+[00:01:06] um and the latter half is going to be
+[00:01:10] kind of the details of how it's put
+[00:01:11] together and all the
+[00:01:12] kind of intricate little things that you
+[00:01:14] need to know we're going to put all the
+[00:01:15] details in the show notes too so that
+[00:01:16] you can find all the pieces and parts if
+[00:01:18] you want to put
+[00:01:19] together one for yourself or if you want
+[00:01:20] to kind of customize it make it fit for
+[00:01:22] your system
+[00:01:23] yeah and true no-till growers fashion
+[00:01:25] this is totally open source so
+[00:01:27] uh we hope you appreciate that if you do
+[00:01:29] make sure to subscribe to the channel
+[00:01:30] like the channel you can support us at
+[00:01:32] no-till growers.com support you can go
+[00:01:34] to the patreon page patreon.com
+[00:01:36] no-till growers you can also pick up a
+[00:01:38] copy of my book the living soil handbook
+[00:01:39] at notogrowers.com
+[00:01:41] and if you just want to skip to the
+[00:01:42] details skip right to this time here
+[00:01:45] um otherwise watch the whole video enjoy
+[00:01:48] it and big thanks to my buddy david
+[00:01:50] ladner for joining me
+[00:01:51] and designing this amazing setup
+[00:01:54] so let's do it
+[00:01:55] [Music]
+[00:02:02] okay so a couple years ago you came to
+[00:02:05] our farm to our other farm and you
+[00:02:06] helped us with a harvest
+[00:02:08] and at the time we were doing like 200
+[00:02:10] bunches or so of carrots
+[00:02:11] like a week but it meant that we were
+[00:02:14] harvesting a lot of carrots
+[00:02:16] and then spending basically the equal
+[00:02:18] amount of time washing them
+[00:02:20] and i remember at the time you told me
+[00:02:22] like you felt like that was one of the
+[00:02:23] big inefficiencies like can you talk
+[00:02:25] about what you saw
+[00:02:26] yeah i came out to the farm i wanted to
+[00:02:28] help you harvest and
+[00:02:30] uh as an engineer i kind of can't help
+[00:02:33] but
+[00:02:33] think about optimizing a system and
+[00:02:38] i kind of walked you through a cost roll
+[00:02:40] of cost and labor
+[00:02:41] if you recall i know that you had been
+[00:02:43] talking on your videos about
+[00:02:45] carrots being very profitable and being
+[00:02:46] a great crop for you
+[00:02:48] but i'd asked you if you'd actually
+[00:02:51] crunch the numbers
+[00:02:52] and done a cost roll up so um i said
+[00:02:55] okay what are all the costs to go into
+[00:02:56] you got to buy the seed
+[00:02:58] right do you have compost for your bed
+[00:03:00] and
+[00:03:01] we broke it down by i think 100 foot bed
+[00:03:05] and then you talked about how many
+[00:03:06] bunches you could sell out of that 100
+[00:03:08] foot bed
+[00:03:09] so we were looking at getting down to
+[00:03:12] what is the cost per bunch
+[00:03:14] you have your price what's the cost and
+[00:03:16] then labor right so that's how you
+[00:03:17] really determine if something is
+[00:03:18] profitable so we walked you through
+[00:03:20] costs of the seeds how much time does it
+[00:03:23] take to
+[00:03:23] actually sow them and then how much time
+[00:03:26] to harvest
+[00:03:26] and we got to the washing station and by
+[00:03:29] enlarged
+[00:03:30] by a huge margin that was where you
+[00:03:32] spent most your time
+[00:03:33] and labor is probably the most expensive
+[00:03:37] and that's most expensive in
+[00:03:38] manufacturing
+[00:03:39] most expensive anywhere so um
+[00:03:43] in engineering or any problem solving
+[00:03:46] let's say you're trying to take cost out
+[00:03:47] or take time out you really want to
+[00:03:49] attack the biggest chunks
+[00:03:51] you know they call it a pareto chart
+[00:03:52] where you rake rank everything by their
+[00:03:55] size
+[00:03:56] or their impact to the system and so
+[00:03:59] if you're trying to take time out you
+[00:04:01] don't want to take
+[00:04:02] five seconds out of 10 seconds right you
+[00:04:05] want to
+[00:04:06] you want to take uh a minute out of
+[00:04:09] an hour right you want to attack the
+[00:04:12] biggest chunks
+[00:04:13] so um the wash station
+[00:04:16] being the largest chunk i said how can
+[00:04:19] how can we optimize this and
+[00:04:20] what i saw is you had your sprayer in
+[00:04:23] one hand
+[00:04:24] your vegetable in the other and you kept
+[00:04:26] having to spray put it down
+[00:04:28] move pick up pick up the sprayer again
+[00:04:31] and it was like you know it would be
+[00:04:32] really great if you could do that
+[00:04:34] hands-free you could have two bunches or
+[00:04:36] or maybe you could just move it faster
+[00:04:38] and so that was kind of
+[00:04:40] the the thing i wanted to help you
+[00:04:42] optimize in the system
+[00:04:43] because that was the biggest contributor
+[00:04:45] to your cost right and i brought this
+[00:04:47] over here so we could sort of look at it
+[00:04:48] because
+[00:04:49] one of the things is it's not just
+[00:04:50] getting the dirt off but you're also
+[00:04:52] like sometimes having to pick out a bad
+[00:04:54] leaf or two or like a dead leaf or a bug
+[00:04:56] or whatever it is
+[00:04:58] and so it's hard to do something like
+[00:05:00] that when you have
+[00:05:03] you know your sprayer in one hand and
+[00:05:05] you're like trying to pick that off or
+[00:05:06] like you said you have to put it down
+[00:05:08] and start picking off the leaves
+[00:05:10] and then you have to hook this sometimes
+[00:05:11] it falls off the ground off onto the
+[00:05:12] ground so yeah that was like a
+[00:05:14] that was definitely when you pointed out
+[00:05:17] a huge
+[00:05:18] labor loss for us okay so that was the
+[00:05:20] problem talk a little bit about the
+[00:05:22] solution
+[00:05:22] sure so the problem was was time this
+[00:05:25] was definitely a bottleneck
+[00:05:26] in your process it was uh your biggest
+[00:05:29] cost if you will that's hurting your
+[00:05:31] profitability
+[00:05:32] and so um how do we speed that up well
+[00:05:35] you got to get the sprayer out of your
+[00:05:37] hands right so
+[00:05:38] maybe something overhead or some some
+[00:05:41] kind of sprayer that's mounted
+[00:05:42] and then now something where you don't
+[00:05:44] have to reach down and pick it up maybe
+[00:05:46] you have
+[00:05:47] a pedal that you could step on with your
+[00:05:49] foot and so that's kind of
+[00:05:51] what led to what we have today which is
+[00:05:54] a sprayer mounted
+[00:05:55] it could be overhead it could be out in
+[00:05:57] front of you and then a pedal on the
+[00:05:58] ground
+[00:05:59] that operates the water you don't want
+[00:06:01] to leave the water going full time
+[00:06:03] it's wasteful if you recall at your old
+[00:06:06] farm you know you kind of had
+[00:06:07] a water problem as it was so we didn't
+[00:06:10] want to keep that running
+[00:06:11] even longer and muck up the ground so we
+[00:06:14] wanted something that could turn on and
+[00:06:16] turn off
+[00:06:17] and then be able to use both hands
+[00:06:20] so okay so let's start with the pedal
+[00:06:22] talk a little bit about this
+[00:06:24] sure and how it all fits in together so
+[00:06:26] for your system we wanted to find
+[00:06:28] something that was simple
+[00:06:29] that we could do a proof of concept and
+[00:06:31] we also wanted to find something that
+[00:06:33] was commercially available
+[00:06:34] like online and so um
+[00:06:38] but there wasn't anything online really
+[00:06:40] well there wasn't anything that was
+[00:06:41] already prefab
+[00:06:42] there was not a kit dedicated to farmers
+[00:06:44] or something that really marketed to
+[00:06:46] farmers
+[00:06:47] but you know in hospitals they have
+[00:06:50] pedals on the floor
+[00:06:51] um in manufacturing situations they use
+[00:06:54] pedals all the time so that people can
+[00:06:56] be hand
+[00:06:57] can use both their hands in the process
+[00:07:00] so
+[00:07:00] i knew it had to be something that was
+[00:07:02] out there so we went
+[00:07:04] i went looking and found uh this pedal
+[00:07:07] on amazon
+[00:07:08] it's uh basically if you want to search
+[00:07:10] you're looking for foot
+[00:07:12] pedal valve or um
+[00:07:15] foot pedal water valve you know those
+[00:07:17] words will those keywords will get you
+[00:07:19] to what
+[00:07:20] uh we found right and we'll put a
+[00:07:22] specific link in the
+[00:07:23] show notes for that one this is
+[00:07:25] available on amazon
+[00:07:26] it's a simple uh foot pedal that you can
+[00:07:28] step on
+[00:07:29] it's going to open a valve and then it's
+[00:07:31] spring-loaded so that it closes when you
+[00:07:33] take your foot off you can demo that too
+[00:07:35] i think it's
+[00:07:35] turned on yeah
+[00:07:40] so this this pedal valve is available on
+[00:07:43] amazon like you said we can put up the
+[00:07:44] link
+[00:07:45] i think it's uh around 25
+[00:07:48] it's got a two npt fittings
+[00:07:51] and so what we had to do is get an
+[00:07:53] adapter from ght garden hose thread
+[00:07:56] okay to npt and you want to get um an
+[00:07:59] adapter that has
+[00:08:00] a swivel uh kind of like a union that
+[00:08:02] allows you to so you don't have to spin
+[00:08:04] the hose to get it so you don't want it
+[00:08:05] in there
+[00:08:06] exactly and so then uh i like to use pex
+[00:08:10] i had some pex from when i uh
+[00:08:12] plumbed my house and so i got a pex
+[00:08:15] fitting and um a crimp ring
+[00:08:18] and for people that don't know pex is
+[00:08:19] just the type of pipe yep it's
+[00:08:21] cross-linked polyethylene that's what
+[00:08:22] pec stands for polyethylene cross-linked
+[00:08:25] okay so it's really strong um
+[00:08:28] it's very cost-effective and it's
+[00:08:30] available
+[00:08:31] you have to get a tool to yes okay so i
+[00:08:33] had the tool
+[00:08:34] um i do have that tool that that we can
+[00:08:37] show
+[00:08:38] and so you need a fitting that goes to
+[00:08:41] the pecs
+[00:08:42] run the pecs up another pex fitting with
+[00:08:45] a 90 degree
+[00:08:47] you know we could have brought this out
+[00:08:49] farther with some different uh
+[00:08:51] fittings and i think we may eventually
+[00:08:53] bring it out probably about eight or ten
+[00:08:55] inches
+[00:08:56] to just because you end up wanting to
+[00:08:58] wash barrels and stuff underneath there
+[00:09:00] or like harvest bins
+[00:09:02] it'd be nice to have it a little bit
+[00:09:03] further out sure i wanted to get
+[00:09:05] a fan spray of water
+[00:09:09] kind of like a wall of water so when you
+[00:09:11] put the vegetable in and out
+[00:09:12] it would um wash it kind of like those
+[00:09:15] dyson blades in the bathroom
+[00:09:17] except with water we didn't want it too
+[00:09:19] wide because that would be wasteful
+[00:09:23] we didn't want too much flow rate
+[00:09:26] because that would
+[00:09:29] also be wasteful but one thing that we
+[00:09:31] haven't mentioned is
+[00:09:32] water management on the ground right so
+[00:09:35] if you don't have
+[00:09:37] um some type of uh drainage tile to get
+[00:09:40] the water away you could have mud issues
+[00:09:43] that develop at your wash station so
+[00:09:45] yeah that's what happened on our other
+[00:09:46] farm
+[00:09:47] yeah so we can talk about uh the flow
+[00:09:50] rate this is approximately
+[00:09:51] uh two gallons per minute at 40 psi
+[00:09:56] uh which is pretty standard for uh
+[00:09:58] garden hose
+[00:09:59] i recommend that or lower and then
+[00:10:03] you know a lot of people talk about
+[00:10:04] pressure but really what you're seeing
+[00:10:07] is the water velocity the bigger the
+[00:10:09] opening size and the nozzle
+[00:10:11] the more is going to come out but the
+[00:10:13] slower the velocity water
+[00:10:15] and the less it will actually push away
+[00:10:18] so you want that high velocity which is
+[00:10:21] going to be caused by
+[00:10:22] not only good pressure but a small
+[00:10:24] opening size right
+[00:10:26] in the nozzle you mentioned having
+[00:10:28] drainage tile or something like that
+[00:10:30] what about people who are in more arid
+[00:10:32] conditions
+[00:10:33] need to preserve their water want to
+[00:10:35] preserve their water uh and maybe
+[00:10:36] recycle it
+[00:10:37] absolutely like what kind of options do
+[00:10:39] you think people could do because for us
+[00:10:41] we have a drain going underneath here
+[00:10:43] and pushing it away
+[00:10:44] because we have way too much water on
+[00:10:46] this property um but
+[00:10:48] for people who need to want to preserve
+[00:10:50] their water what's like what are some
+[00:10:52] options you think
+[00:10:53] sure you could easily have a catchment
+[00:10:55] system whether you're catching it and
+[00:10:57] then funneling it over to a tank
+[00:10:59] or whether the tank is just right below
+[00:11:01] you and then
+[00:11:02] you could pump it or carry it with a
+[00:11:06] spigot and bucket somewhere else but
+[00:11:07] yeah i think that's a great idea
+[00:11:09] to reuse that water obviously there's
+[00:11:12] going to be a lot of sediment and dirt
+[00:11:14] in it that you're going to may need to
+[00:11:15] filter out if you're running it through
+[00:11:16] a pump
+[00:11:17] yeah yeah yeah and it keeps it pretty
+[00:11:20] concentrated that fan so you're not
+[00:11:22] you're not spraying too much out here
+[00:11:23] too far out there so having a basin
+[00:11:26] right of some sort right underneath it i
+[00:11:27] don't think that would be that difficult
+[00:11:29] we first started out with a nozzle that
+[00:11:31] has a deflector on it so the water was
+[00:11:33] coming out hitting the deflector and
+[00:11:35] coming down
+[00:11:36] and that was just spraying all over you
+[00:11:38] and so what we ended up and it also
+[00:11:39] wasn't tight enough
+[00:11:40] it wasn't tight enough i couldn't find
+[00:11:42] one of those deflector nozzles with
+[00:11:44] the tight enough opening or small enough
+[00:11:45] opening so
+[00:11:47] we went with a 90 degree angle and then
+[00:11:49] a straight nozzle yeah and this one has
+[00:11:51] a smaller
+[00:11:52] opening it has a v cut in the nozzle so
+[00:11:55] that as the water
+[00:11:56] uh comes out it's really creating that
+[00:11:59] fan
+[00:11:59] of spray yeah so for the project
+[00:12:02] uh with the mpt fittings you will need a
+[00:12:06] pair of crescent wrenches
+[00:12:08] or a pair of channel locks if you're
+[00:12:11] using
+[00:12:12] uh pex you need to get the pex crimp
+[00:12:15] rings
+[00:12:16] and the crimp tool this goes right in
+[00:12:18] here and then as you crimp it
+[00:12:21] it tightens this around the pecs you
+[00:12:24] also need teflon tape
+[00:12:27] you wrap it around clockwise
+[00:12:30] one challenge with mpt fittings is that
+[00:12:33] they are an interference fit and it's
+[00:12:36] not a repeatable interference so each
+[00:12:38] time you tighten a different fitting
+[00:12:40] it may turn to a different place so you
+[00:12:43] need to know ahead of time
+[00:12:45] where you you want that fitting to stop
+[00:12:48] right and so sometimes
+[00:12:52] you tighten it past the point and your
+[00:12:54] only option is to go all the way around
+[00:12:56] to the next one
+[00:12:57] so one thing that helps with that is
+[00:12:59] make sure you have a couple of good
+[00:13:00] layers of
+[00:13:02] teflon tape so that you could
+[00:13:04] potentially stop
+[00:13:06] uh before it's a little bit shy of it a
+[00:13:08] little bit shy of being
+[00:13:09] uh really tight and of course like
+[00:13:12] there's so many options with this you
+[00:13:14] could modify this in so many ways i was
+[00:13:16] just thinking like instead of just
+[00:13:18] having this spray
+[00:13:20] you know have that fan spray you could
+[00:13:21] have a valve here that switches over to
+[00:13:23] this
+[00:13:24] and then you have another one that maybe
+[00:13:26] comes out further and you can wash bins
+[00:13:27] or barrels
+[00:13:28] uh you know any any of your harvest bins
+[00:13:30] um
+[00:13:31] what what about some others like what
+[00:13:33] other thoughts you have in terms of
+[00:13:35] you know this is a prototype we wanted
+[00:13:36] to get a proof of concept see how much
+[00:13:38] it benefited you
+[00:13:40] see uh what worked and didn't um
+[00:13:43] so there could be improvements changes
+[00:13:46] that we see in the coming year as you
+[00:13:48] use it
+[00:13:49] you know we talked about it possibly
+[00:13:51] coming overhead and then spraying
+[00:13:53] down away from you uh you obviously
+[00:13:55] don't want to get soaked during the
+[00:13:56] process
+[00:13:58] um right that could be improved too in
+[00:14:00] terms of like i wear my grundens when i
+[00:14:02] use this because
+[00:14:02] it's inevitable that when you're hitting
+[00:14:04] a beat it's gonna
+[00:14:05] or a carrot or whatever it's gonna
+[00:14:07] reflect back onto you sure
+[00:14:09] and we're really interested in seeing
+[00:14:11] how people modify it and come up with uh
+[00:14:13] iterations of it and what ideas they
+[00:14:15] have yeah that's part i mean that's
+[00:14:17] partly why we wanted to keep it open
+[00:14:18] source and just
+[00:14:19] see what people do with it it's a cool
+[00:14:21] idea and uh yeah
+[00:14:22] thanks david absolutely all right
+[00:14:24] hopefully you enjoyed that content if
+[00:14:26] you did
+[00:14:27] hit the like button hit the subscribe
+[00:14:28] button and also let us know in the
+[00:14:29] comments if you want
+[00:14:31] perhaps david to come back and do some
+[00:14:32] more modifications or do some more
+[00:14:34] designs
+[00:14:34] uh if you have any ideas for things that
+[00:14:36] you would like improvement on let us
+[00:14:38] know
+[00:14:38] um it'd be great to have david do more
+[00:14:40] of these he's an engineer he's really
+[00:14:42] good at it
+[00:14:43] he understands small-scale farming so i
+[00:14:45] really appreciate a huge shout out to
+[00:14:47] david
+[00:14:47] thank you all for watching we'll see you
+[00:14:50] next week all right
+[00:14:51] bye
+[00:14:55] having an engineer on your farm is
+[00:14:56] incredibly valuable yeah i
+[00:14:58] i enjoy helping you improve your systems
+[00:15:01] and and be as successful as you can be
+[00:15:14] [Music]
+[00:15:22] you

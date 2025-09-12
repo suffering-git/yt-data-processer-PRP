@@ -1,0 +1,544 @@
+Video ID: kW2S7PI4TfA
+Channel ID: UCLhu5JoRWPgEGDoUFfQHTPQ
+==================================================
+
+[00:00:00] Hey nerds, farmer Jesse here. Welcome to
+[00:00:02] Growers Daily, your daily dose of
+[00:00:03] ecological farming insight. It is
+[00:00:05] Tuesday, April 29th, 2025, and today
+[00:00:09] we're going to talk about crops to grow
+[00:00:11] in shadier areas, how to determine if a
+[00:00:14] crop is worth growing, and why those
+[00:00:16] weeds you are fighting weren't always
+[00:00:18] weeds. So, let's do it.
+[00:00:21] [Music]
+[00:00:32] All right. Well, happy Tuesday,
+[00:00:33] everyone. I hope you are having a lovely
+[00:00:36] start to your weeks. I got a handful of
+[00:00:39] things done yesterday, including
+[00:00:40] planting a big bed of uh basil in the
+[00:00:42] tunnel. Wouldn't be putting it outside
+[00:00:44] right now just in case of a frost, but
+[00:00:46] uh I have one account that has said they
+[00:00:48] will buy several pounds per week of
+[00:00:49] basil. So, as long as that holds true, I
+[00:00:51] will be good to go there. Otherwise, I
+[00:00:53] will just have way more basil and pesto
+[00:00:56] than I could ever use. Also got our
+[00:00:58] parsley in and some other things that
+[00:01:01] I'm not quite remembering at the moment
+[00:01:02] done, but I'm should I'm sure they were
+[00:01:04] awesome. Uh, looking at the forecast,
+[00:01:06] I'm not seeing blackberry winter, which
+[00:01:07] concerns me a little bit that it's uh
+[00:01:09] it's a trick, but that would mean no
+[00:01:11] frost for the latter half of April. Uh,
+[00:01:14] this job would just be easier if the
+[00:01:15] weather would just, you know, like tell
+[00:01:17] me what it was up to or be consistent.
+[00:01:19] But, you know, maybe one day, probably
+[00:01:22] never. Anyway, so I was thinking the
+[00:01:24] other day about how to help someone uh
+[00:01:27] narrow down the list of crops that they
+[00:01:28] should grow after their first year, but
+[00:01:31] maybe just in general. And I realized
+[00:01:33] that the answer is pretty simple, but
+[00:01:34] it's going to require me to talk about
+[00:01:36] soccer for a minute for analogy sake. Uh
+[00:01:39] I promise this will hurt me more than it
+[00:01:40] hurts you. I'm going to love it. So, I
+[00:01:42] was recently listening to this uh soccer
+[00:01:44] coaching podcast and and the host, who I
+[00:01:46] honestly never really like, but I
+[00:01:48] generally learned something from them.
+[00:01:49] Uh was going on and on about how much he
+[00:01:52] hates research and that he hates when
+[00:01:53] someone who isn't a full-time coach is
+[00:01:55] presenting him with numbers that suggest
+[00:01:57] coaches should be doing X or Y with
+[00:01:59] their teams to improve performance. Uh
+[00:02:02] he said effectively, "I've been doing
+[00:02:04] this for 20 years. What do these guys
+[00:02:05] know? When people send me research
+[00:02:07] papers, I just throw it away." And that
+[00:02:09] view completely bums me out. Sure,
+[00:02:11] researchers may not be full-time
+[00:02:13] coaches, and certainly they may not
+[00:02:14] always be right, but one, you can learn
+[00:02:16] something from basically anyone. And
+[00:02:19] two, the research he was talking about
+[00:02:21] was using uh numbers. And unless you
+[00:02:24] yourself keep your own data, which it
+[00:02:26] seemed like this host did not, uh then
+[00:02:28] all you have to go on is vibes. And to
+[00:02:30] be sure, vibes aren't worthless.
+[00:02:32] Sometimes a coach just knows their team
+[00:02:34] and has a feel for what the right
+[00:02:36] decision is uh at that moment and it
+[00:02:38] works out. But we are also uh emotional
+[00:02:41] creatures and full of hubris. So when we
+[00:02:43] want to do something that the numbers
+[00:02:45] tell us isn't the right thing to do, we
+[00:02:46] tend to trust our gut instead for better
+[00:02:48] or worse. And then sometimes it works
+[00:02:50] out and we think we're geniuses or the
+[00:02:52] numbers don't back up how we feel about
+[00:02:54] something and we think they're idiots.
+[00:02:56] But numbers, specifically statistics,
+[00:02:58] don't tell us exactly what will or won't
+[00:03:01] work. That's not their job. Numbers
+[00:03:03] suggest what would give us the highest
+[00:03:05] probability of success in a given
+[00:03:07] context. So, circling back to farming,
+[00:03:10] knowing what to grow or keep growing
+[00:03:12] cannot itself be a vibes thing or again,
+[00:03:14] at least not wholly. It should be backed
+[00:03:16] up by some amount of numbers, some kind
+[00:03:19] of numbers, something that tells you
+[00:03:21] this worked well and this did not.
+[00:03:23] Indeed, even if you're just a
+[00:03:24] homesteader and want to grow your own,
+[00:03:26] some things make more sense than others
+[00:03:28] to take up your limited space. And the
+[00:03:30] numbers will tell you what those things
+[00:03:32] are. Those numbers would be things like,
+[00:03:35] I planted this much of Xcrop. it took me
+[00:03:38] this long to grow it. It cost me this
+[00:03:39] much in seed and I earned this amount of
+[00:03:41] money or got this yield. That is an
+[00:03:44] exceedingly simple spreadsheet to put
+[00:03:46] together that will effectively give you
+[00:03:48] the data you need to decide if a certain
+[00:03:50] crop is right for you so you're not just
+[00:03:52] going on vibes. Now, let's say you like
+[00:03:55] cucumbers, but the yields weren't great.
+[00:03:57] You definitely do not have to drop a
+[00:03:59] crop that didn't work. Uh, not at all.
+[00:04:01] But it's good to know that one, you like
+[00:04:03] growing that crop or your customers
+[00:04:05] really like eating it, but also two,
+[00:04:07] it's good to know how it did so you can
+[00:04:09] pinpoint the crops that need to be
+[00:04:10] improved upon efficiency-wise or that
+[00:04:13] maybe you can let go of. So maybe over
+[00:04:14] the next couple seasons, you work on
+[00:04:16] improving your production of that
+[00:04:18] particular crop. Then you can look back
+[00:04:20] at those numbers and see uh that you
+[00:04:22] were able to or not able to improve the
+[00:04:24] production and decide if it's still
+[00:04:26] worth putting that energy into that or
+[00:04:28] putting it into something else. On the
+[00:04:30] opposite side, maybe a crop you didn't
+[00:04:32] love growing does produce well for you.
+[00:04:34] And you can then decide, okay, well,
+[00:04:36] this is a crop that my family or
+[00:04:37] customers clearly like and grows well
+[00:04:39] here. What are the things about it that
+[00:04:42] make me dislike growing it and I can
+[00:04:45] improve on those? So, in that way, uh,
+[00:04:47] vibes are important, but it starts with
+[00:04:49] the numbers, right? Because our
+[00:04:50] perceptions of the world are not
+[00:04:52] necessarily indicative of reality.
+[00:04:54] That's kind of the value of science and
+[00:04:56] the value of data is that it quantifies
+[00:04:59] what we perceive to be true. Put simply,
+[00:05:01] of course, there is a way to take this
+[00:05:04] idea too far that using the numbers you
+[00:05:05] arrive at uh you know like just growing
+[00:05:07] microgreens and lettuce and arugula
+[00:05:09] because those are the most profitable
+[00:05:11] crops that could lead you to just
+[00:05:13] dropping every other crop and just
+[00:05:14] focusing on those which to me is sounds
+[00:05:16] especially boring but to others may be
+[00:05:18] exactly what they're looking for. those
+[00:05:19] may create the profitability and
+[00:05:20] lifestyle that you are after. That I
+[00:05:23] guess in some to some extent is a vibes
+[00:05:25] thing as well. Conversely, maybe you are
+[00:05:26] willing to grow uh some of the less
+[00:05:28] profitable or productive crops because
+[00:05:31] uh you just enjoy them. That's me and
+[00:05:32] peppers. Honestly, not a profitable crop
+[00:05:34] on our end, but one of my favorites to
+[00:05:36] grow and eat in the garden and just look
+[00:05:38] at. I love pepper plants. They're the
+[00:05:39] best. Um and that's okay, but the
+[00:05:41] numbers will tell you which of those
+[00:05:43] crops will work and which of them need
+[00:05:45] improvement or just don't fit your
+[00:05:46] context. Anyway, all that to say, data
+[00:05:49] will set you free. All right, thoughts
+[00:05:50] on that idea. How has data helped or
+[00:05:53] possibly hurt your production? Let us
+[00:05:55] know. And up next, how a lot of our
+[00:05:58] weeds were once just crops. BRB. Today's
+[00:06:01] episode is brought to you by Farmra.
+[00:06:04] Still using QuickBooks for your farm's
+[00:06:06] bookkeeping? You're wasting time and
+[00:06:08] losing money. Farm finances can be
+[00:06:10] overwhelming, but they don't have to be.
+[00:06:12] Farmra Tracks is the all-in-one tool
+[00:06:15] built just for farmers. Manage expenses,
+[00:06:17] prep for taxes, run payroll and plan for
+[00:06:20] the future without spreadsheets or
+[00:06:21] stress. Just clear, organized insights
+[00:06:24] to keep your operation thriving.
+[00:06:26] Thousands of farmers trust tracks to
+[00:06:27] make smart financial decisions all year
+[00:06:29] long. It's time you did, too. Use code
+[00:06:32] no till20. That's all caps, no spaces,
+[00:06:35] no till 20 for 20% off the life of your
+[00:06:38] membership at
+[00:06:40] farmra.com. All right, back to the show.
+[00:06:43] If you, the listener, are enjoying this
+[00:06:45] content, getting even a small amount of
+[00:06:46] value from it, consider supporting our
+[00:06:48] work over at
+[00:06:51] patreon.com/notillgrowers. Does this
+[00:06:52] show bring you $2 worth of value every
+[00:06:55] month? Five. Uh, you can chip in. Just
+[00:06:58] go over to
+[00:06:59] patreon.com/notilgrowers and sign up. I
+[00:07:01] will try to get to questions from
+[00:07:02] everywhere that questions come in, but I
+[00:07:04] will always get to your Patreon
+[00:07:05] questions. Now, today's Patreon topic
+[00:07:08] suggestion, which I love these. Feel
+[00:07:10] free to put in more topic suggestions.
+[00:07:12] Um, comes from Patreon member Alex
+[00:07:14] Smith, who writes, quote, "Uh, not a
+[00:07:17] question per se, but with several
+[00:07:18] conversations around indigenous
+[00:07:19] agricultural practices, I thought you
+[00:07:22] may find this interesting. I know there
+[00:07:23] are several quote unquote weeds that are
+[00:07:25] perfectly edible, and I never considered
+[00:07:27] that they may have been cultivated or
+[00:07:28] domesticated for food production in the
+[00:07:30] past before the advent of maze and later
+[00:07:33] colonization. Enjoy." End quote. And
+[00:07:36] thanks Alec uh who attached a YouTube
+[00:07:38] video which I will link in the show
+[00:07:40] notes. Thus the enjoy at the end of that
+[00:07:41] quote. Uh it's about a variety of crops
+[00:07:43] that researchers are discovering used to
+[00:07:45] be a big part of indigenous diets and
+[00:07:47] were bred that way. And indeed Alec this
+[00:07:50] is right up my alley. I have talked
+[00:07:52] before about the great perhaps ironic
+[00:07:54] thing about pigeed for instance as a
+[00:07:56] weed is that it was effectively
+[00:07:57] cultivated by indigenous people for
+[00:07:59] thousands of years. Thus the tremendous
+[00:08:01] vigor and thousands of seeds on the seed
+[00:08:04] head because they used the seeds.
+[00:08:06] Indeed, amaranth was a major grain crop
+[00:08:08] of the Aztecs and many others all over
+[00:08:10] the continent and it still is for many.
+[00:08:12] Another one, lamb's quarters, cousin of
+[00:08:13] quinoa, is another crop like that uh an
+[00:08:16] enemy of the modern gardener, but was
+[00:08:18] bred and spread and eaten widely by
+[00:08:20] indigenous people both as fresh green,
+[00:08:22] delicious both raw and sauteed, but also
+[00:08:24] as a grain. Chickweed was and is an
+[00:08:27] important cultural food native to Europe
+[00:08:28] that is known not just for its
+[00:08:30] incredible array of pharmarmacological
+[00:08:33] uh uses, but it's also quite tasty in a
+[00:08:35] salad. And for that reason, chickweed
+[00:08:37] has been cultivated and encouraged for
+[00:08:38] thousands of years. Ditto ow tons of
+[00:08:40] other crops, many of which have gone
+[00:08:42] extinct or are in very small numbers now
+[00:08:44] or hard to find. But on the other side
+[00:08:46] of that are what we commonly refer to as
+[00:08:48] weeds. Violets are one that I've uh had
+[00:08:51] a lot of trouble with in recent years. A
+[00:08:52] plant used by indigenous people for
+[00:08:54] everything from headaches and joint
+[00:08:56] pains to dysentery. I mean the list
+[00:08:59] honestly is quite endless because unlike
+[00:09:02] today where plants we don't want to grow
+[00:09:04] are considered uh nuisances weeds uh at
+[00:09:06] a time before pharmaceuticals and cold
+[00:09:08] food storage, plants were viewed much
+[00:09:11] more as opportunities.
+[00:09:13] all of them. Certainly plants were
+[00:09:15] controlled and and certain plants were
+[00:09:17] removed from certain fields to encourage
+[00:09:19] uh others throughout history, but a much
+[00:09:21] greater uh diversity of plants were
+[00:09:23] cultivated and encouraged. Modern
+[00:09:25] society has latched on to a few of those
+[00:09:26] plants like corn and squash etc. while
+[00:09:29] abandoning and even fighting with many
+[00:09:30] others. One of the great losses in this
+[00:09:32] switch of thinking isn't just a loss of
+[00:09:35] diversity in our diets, but just pure
+[00:09:37] potential. Maybe you're outside right
+[00:09:39] now, or you will be shortly today. Uh
+[00:09:42] but every single plant you see has many
+[00:09:44] many uses. Medicinal maybe or
+[00:09:46] nutritional or perhaps fiber or some
+[00:09:49] combination. Every single plant, tree,
+[00:09:53] shrub, leaf, stem, root, flower, fruit,
+[00:09:56] all of it has some use. And for
+[00:09:59] thousands of years, people recognized
+[00:10:00] that even if they didn't know them all.
+[00:10:03] But much of that knowledge was
+[00:10:04] eradicated and discouraged in colonial
+[00:10:05] pursuits. And a lot of that knowledge
+[00:10:07] disappeared. And so now we call all of
+[00:10:10] these useful plants weeds. The end. Just
+[00:10:14] kidding. I think it's important that we
+[00:10:16] not only acknowledge that reality, but
+[00:10:17] that history. And as I've said before,
+[00:10:20] that incredible loss. Certainly, there
+[00:10:22] are still indigenous people keeping
+[00:10:23] these things going, but what a loss.
+[00:10:25] What a loss of knowledge and
+[00:10:26] understanding and potential. There are
+[00:10:28] of course uh people working to preserve
+[00:10:30] that knowledge. Uh but especially here
+[00:10:32] in America where the colonists were both
+[00:10:35] incapable of recognizing the vast
+[00:10:36] collective wealth of knowledge of the
+[00:10:38] country but also even when they did were
+[00:10:40] unconcerned with preserving that
+[00:10:41] knowledge. So uh now much of it is gone.
+[00:10:44] And so yeah, circling back, one of the
+[00:10:46] uh reasons so many of these crops are so
+[00:10:48] prevalent today is that they are
+[00:10:50] remnants of a time when humans wanted
+[00:10:51] and needed them to be that way out of
+[00:10:54] safety, health, and sustenance and
+[00:10:56] spread the things that we are now
+[00:10:57] continuing to fight throughout the land,
+[00:10:59] which is kind of incredible. Uh anyway,
+[00:11:01] thoughts on that? Other examples that
+[00:11:02] you enjoy? Does this change your view on
+[00:11:05] weeds, like pigeed, on food, on nature
+[00:11:08] in general, on medicine? Uh check out
+[00:11:10] that video that has a few more examples
+[00:11:11] as well. Let me know your thoughts. Up
+[00:11:13] next, we'll take a quick break and then
+[00:11:15] talk about what to do with that shady
+[00:11:17] part of your garden. Be right back.
+[00:11:19] Today's episode is also brought to you
+[00:11:21] by Farmhand. I started a CSA to grow
+[00:11:24] food and build community, not to drown
+[00:11:27] in admin work. Spreadsheets, emails, and
+[00:11:29] packlists take up too much time. If I
+[00:11:32] could spend less time at my desk and
+[00:11:34] more in the field, that would be a win.
+[00:11:36] Enter Farmhand. Farmhan automates
+[00:11:38] billing, newsletters, websites, and
+[00:11:40] member support, saving CSA farmers 20
+[00:11:43] plus hours a week. Focus on farming, not
+[00:11:45] paperwork. See how Farmhand can help.
+[00:11:48] Book a one-on-one demo with founder Ari
+[00:11:50] at
+[00:11:52] farmhand.partners/notill. That's
+[00:11:55] farmhand.partners/notill. All right,
+[00:11:57] back to the show. All right, so maybe
+[00:11:59] you have a shadier part of your garden
+[00:12:01] for at least part of the year. Uh, so
+[00:12:03] what the heck should you do with said
+[00:12:05] area? or more precisely, how can I make
+[00:12:07] the most out of the spot and not waste
+[00:12:10] it? And I'm going to give you a hint
+[00:12:12] right here at the top. It's less about
+[00:12:14] which crops can be grown and more about
+[00:12:16] understanding the type of shade you're
+[00:12:17] dealing with. So, uh, the first thing I
+[00:12:19] will say is that there are a few
+[00:12:20] different types of shade. Shade from a
+[00:12:22] building that ain't really going
+[00:12:23] anywhere. Uh, shade from a greenhouse or
+[00:12:26] high tunnel where, uh, it is shade, but
+[00:12:28] a little light makes it through like the
+[00:12:30] plastic or whatever. And then shade from
+[00:12:32] things like deciduous trees that isn't
+[00:12:34] fully shade until part of the way into
+[00:12:36] the spring and even then lets some light
+[00:12:38] through and over winter may not be much
+[00:12:40] shade at all uh when the leaves aren't
+[00:12:42] on. All of those areas can be used and
+[00:12:44] but should be used a little differently
+[00:12:46] or at different times of the year. Some
+[00:12:49] other things to think about when uh when
+[00:12:51] we're talking about shadier areas is
+[00:12:52] that the soil will generally be cooler
+[00:12:55] for longer than your sunnier spots in
+[00:12:57] shadier areas obviously. So any
+[00:12:59] expectation to plant those areas at the
+[00:13:00] same time should be met with an
+[00:13:02] understanding that say beets planted in
+[00:13:04] the ground that has been shaded for a
+[00:13:05] while will not grow as fast as the
+[00:13:07] ground that was in full sun. Beans for
+[00:13:10] instance which uh germinate at a lower
+[00:13:12] percentage in cooler soil may not
+[00:13:14] germinate as well. So you may have to
+[00:13:15] sew them more densely. That sort of
+[00:13:17] stuff. Also during peak summer the sun
+[00:13:19] will be traveling straight overhead. So
+[00:13:21] shadier areas won't be quite as shady
+[00:13:24] then which opens up the potential to use
+[00:13:26] them for cover crops over the winter
+[00:13:28] perhaps and then summer crops when the
+[00:13:30] sun is straight overhead like if you're
+[00:13:32] watching on YouTube you can see that we
+[00:13:33] have a spot next to one of our high
+[00:13:35] tunnels where we will plant things like
+[00:13:36] corn uh in the summer because it's
+[00:13:38] getting plenty of sunlight whereas in
+[00:13:40] the spring that tunnel shades those two
+[00:13:42] beds. So it's cover crops over the
+[00:13:44] winter and then corn during the summer
+[00:13:46] or we did pumpkins there one year too.
+[00:13:47] Of course, it is a good idea this year
+[00:13:49] to just map the shade and when it hits
+[00:13:51] where and for how long. Because if
+[00:13:52] you're in Northern Europe, for instance,
+[00:13:54] where you get 17 hours of sunlight a day
+[00:13:56] in the peak of summer, what you can grow
+[00:13:58] in the full sun or shady areas may be
+[00:14:01] different from what you can get away
+[00:14:02] with in other areas with more balanced
+[00:14:04] sunlight distribution throughout the
+[00:14:06] season or throughout the year. Like it
+[00:14:08] is not dark until uh 10 or 11:00 in
+[00:14:10] Florida, even in the middle of the
+[00:14:11] summer. So, uh all right. So, what crops
+[00:14:13] can make sense for a shady area? Well,
+[00:14:15] very few pure food crops love all shade
+[00:14:18] all the time. If you have an area that
+[00:14:19] gets almost no sun and not even diffused
+[00:14:21] light like through leaves, uh then
+[00:14:23] that's an area for shade loving
+[00:14:25] perennials perhaps like flowers and
+[00:14:26] shrubs and maybe even some medicinal
+[00:14:28] herbs like jensen or black kohash or
+[00:14:30] something like that. A small amount of
+[00:14:32] shade though, especially in hot regions,
+[00:14:34] you can grow basically any non-fruiting
+[00:14:36] crop and even many fruing crops like
+[00:14:39] cucumbers and tomatoes. You will see
+[00:14:41] large expanses of shade houses in aid
+[00:14:43] and hot regions where fruing crops are
+[00:14:45] grown on farms. Lettucees and greens can
+[00:14:47] also work. And although I find the
+[00:14:48] results to be lovely and tender, I do
+[00:14:50] find the yield under shade to be lower
+[00:14:53] on those sorts of crops. They're just
+[00:14:54] not as heavy. Beet greens are amazing
+[00:14:57] with a small amount of shady diffuse
+[00:14:58] light in the middle of the summer.
+[00:15:00] Though I will sometimes find that the
+[00:15:01] beet itself will be smaller. Culinary
+[00:15:03] herbs are generally good to go uh in
+[00:15:05] small amounts of shade. If the shade
+[00:15:07] doesn't come on until like late April,
+[00:15:09] like maybe under certain oak trees that
+[00:15:12] put on their leaves late, then that
+[00:15:13] could be a great spot for things like
+[00:15:14] rhubarb and asparagus and or
+[00:15:16] overwintered crops in warmer regions. I
+[00:15:19] probably would not put garlic there, but
+[00:15:21] maybe other aliums like leaks or green
+[00:15:23] onions or walawala types that could be
+[00:15:24] planted in the, you know, August the
+[00:15:26] year before and then harvested, I don't
+[00:15:28] know, early in whatever that would be
+[00:15:30] like June, depending on where you are.
+[00:15:32] Uh, again, in hot regions that shade may
+[00:15:34] not be as shady. So, it's good to figure
+[00:15:37] out uh exactly what you're working with
+[00:15:39] in terms of direct sunlight hours. And
+[00:15:42] no doubt there is more I could dive into
+[00:15:44] with this particular topic, but I'll let
+[00:15:45] you all in the comments steer it a bit
+[00:15:47] while I wrap it up here with one last
+[00:15:49] word from our friends at Rimmel Green
+[00:15:51] Houses. Whether you're growing tomatoes
+[00:15:53] for market, flowers in the spring, or
+[00:15:54] vegetables for your family, growing in a
+[00:15:56] high tunnel protected from the weather
+[00:15:58] provides the right environment for a
+[00:15:59] harvest you can count on. Rimmel green
+[00:16:01] houses are strong, durable, and easy to
+[00:16:04] assemble, offering the quality you need
+[00:16:06] to grow productively year round. The
+[00:16:08] team of experts at Rimmel Greenhouse
+[00:16:10] Systems will be your trusted partners to
+[00:16:12] ensure you get exceptional value from
+[00:16:14] your greenhouse or high tunnel
+[00:16:16] investment. Visit rimel.com today to get
+[00:16:18] growing. Don't forget, we here at Noel
+[00:16:20] Growers are now officially a 501c3, so
+[00:16:23] your donations are taxdeductible and
+[00:16:25] greatly appreciated. You can learn more
+[00:16:26] about how to do that in the uh show
+[00:16:28] notes. Please make sure to like and
+[00:16:30] subscribe and or follow wherever you're
+[00:16:32] getting this podcast. That's an easy way
+[00:16:33] to help us out. Just share it with
+[00:16:35] friends. Let them know you're you're
+[00:16:36] listening. Enormous thank you to all of
+[00:16:38] our show sponsors. And if you'd ever
+[00:16:39] like to sponsor the show, you can reach
+[00:16:40] out to farmer Michelle at
+[00:16:42] noillgrowers.com. Huge shouts to Willie
+[00:16:44] Breeding for the theme music, Mike
+[00:16:45] Hilbert for the production help and
+[00:16:47] editing and the team at Noel growers.
+[00:16:49] Also shouts to epidemic sound for the
+[00:16:50] background music that you can hear.
+[00:16:54] pick up a copy of the living soil
+[00:16:55] handbook or the seed farmer at
+[00:16:57] nobrowers.com to support our work. Big
+[00:16:59] big thank you to everyone over at
+[00:17:01] patreon.com/notelgrowers where at a
+[00:17:03] certain level or if you just bump up
+[00:17:04] from one level to another or you sign up
+[00:17:06] in the month of April Thursday it's
+[00:17:09] going to be May you get a shout out on
+[00:17:11] the show. So big shout outs today to Dan
+[00:17:14] Bera. So uh all right so yesterday we
+[00:17:18] learned of this group that was having
+[00:17:19] trouble finding farmland in their area.
+[00:17:22] So they decided instead to build uh you
+[00:17:24] know some floating gardens out on a
+[00:17:26] nearby lake. And the town's people were
+[00:17:28] furious. But technically there was a
+[00:17:30] loophole in the law that allowed it. But
+[00:17:32] while that was getting worked out in
+[00:17:34] town hall meetings and calls to and from
+[00:17:36] the mayor, another inhabitant, it's a
+[00:17:38] hard word to say, of the lake was taking
+[00:17:40] issue as well with the new residents or
+[00:17:43] at least becoming curious. You see, a
+[00:17:45] hundred or so years before this
+[00:17:47] happened, a special cave was discovered
+[00:17:49] at the bottom of the lake that had
+[00:17:50] oxygen and plants and abundant fish. And
+[00:17:53] so, a group of folks uh escaping the
+[00:17:55] town's people went to live there and had
+[00:17:57] over the past 100 or so years changed a
+[00:18:01] little bit. How? Well, that's tomorrow.
+[00:18:04] If we get some Patreon members, that's
+[00:18:06] tomorrow. On the
+[00:18:09] Mariners, I added the I added the S.
+[00:18:12] Actually, I can't remember if I had the
+[00:18:13] ass in there yesterday, but it's the
+[00:18:14] Mariners now. Anyway, thanks for
+[00:18:17] watching and or listening. We will see
+[00:18:18] you tomorrow for Wednesday.
+[00:18:23] Nice. Bye.
+[00:18:26] [Music]
+[00:18:35] [Music]

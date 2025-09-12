@@ -1,0 +1,215 @@
+Video ID: 5k8u6laTaQ4
+Channel ID: UCFF20WbbyKSiYQe0J6a7HTQ
+==================================================
+
+[00:00:00] I don't know if you've ever heard me say the word 
+heirloom but it's the name of a software that the
+[00:00:06] market Garder Institute has just launched it's 
+epic it's 3 years in the making it's a really
+[00:00:13] robust and complete crop planting software and 
+today I want to show you what it [Music] is so
+[00:00:25] heirloom is now alive wow my God this is It's 3 
+years in the works to create this uh project but
+[00:00:33] it's amazing it's amazing and it's going to get 
+even better with time but just quickly to have a
+[00:00:39] first glance at it if you open uh your heirloom 
+software the first thing that you'll see is your
+[00:00:46] dashboard and I'm not going to go over everything 
+today but I just want to show you the quick things
+[00:00:51] and you'll see some of the insights that are built 
+in that is really helpful already so this is uh
+[00:00:56] crop planning that I'm about 3/4 done with the 
+Old Mill and the market Garden that we have here
+[00:01:03] for the restaurant so there's a lot of crops that 
+are selected a lot of crops that are already uh
+[00:01:09] placed in the garden and the first thing that you 
+see is the number of planting and the estimated
+[00:01:15] revenue and the tasks that go with that so just 
+seeing that what's great is that every time you
+[00:01:24] plan something it comes with a trail a trail of 
+other chores and tasks that are there and then
+[00:01:31] eventually you can have an overview of everything 
+that's going on first thing that I see is that my
+[00:01:37] there's a spike in Revenue in August September and 
+October which isn't that extraordinary in itself
+[00:01:43] but it's a pretty steep Spike that's my first 
+indicator that perhaps I could kind of lower the
+[00:01:51] curve you see all my bed occupancy by month okay 
+which is really great and then that's all the crop
+[00:01:59] distribution you see to the right so that's kind 
+of the the first dashboard that you'll see when
+[00:02:04] you open it okay uh when you're actually doing the 
+planting the first thing that you'll do is select
+[00:02:10] all your crops and when you select a crop let's 
+say I'm selecting asparagus uh you'll also have
+[00:02:18] in many instances you'll have different cultivars 
+that you can choose from okay and we're going to
+[00:02:23] be adding a lot of cultivars with time this is the 
+beta version so we're kind of just launching it so
+[00:02:29] that people can use it and get give us feedback 
+but that's where you'll select your crops and
+[00:02:34] eventually and then the next step is that for 
+each crop you'll determine your sequence do I want
+[00:02:40] this crop to be planted once twice every second 
+week every third week you know spring and fall
+[00:02:48] you decide that but then you have a visual that 
+allows you to see when the crop is planted when
+[00:02:53] it's transplanted when it's harvested this is all 
+kind of pre-programmed with numbers that you can
+[00:02:59] can change if you have a different different specs 
+for your crops but that gives you a program for
+[00:03:06] all of your crops so the reason why we have this 
+here is to make sure that everything just falls in
+[00:03:14] the right order so that you have Harvest continual 
+harvests and that you're never having holes in the
+[00:03:20] garden so that allows you to make sure that you 
+have again continuous supplies of many crops okay
+[00:03:27] and it's a really neat visual so let's say I click 
+here okay so again we're with artichokes then you
+[00:03:35] have your planting dates and you can edit it you 
+can you you you can change the cultivar you can
+[00:03:41] change the spacing uh but it's all prepopulated 
+with the information that we have from the master
+[00:03:47] class so that's really cool uh you can decide 
+to put it uh in in the caterpillar in the high
+[00:03:54] tunnel in the greenhouse so there's a lot of neat 
+features with the plan then there's obviously the
+[00:04:00] row spacing just talked about it if you change the 
+row spacing let's say change it here and I decide
+[00:04:05] to grow it on two rows which is possible with ar 
+chokes so two rows let's say two rows every 24
+[00:04:14] um every 20 every 18 so you see the spacing here 
+okay spacing between the rows oh that's why it did
+[00:04:26] that so that would be 10 and then I go let's say 
+two every 20 every 28 it just changes the spacing
+[00:04:36] and then it's going to change a lot of the data 
+that you'll have with regards to yield it's going
+[00:04:42] to automatically change you know let's say your 
+transplant numbers according to how many beds you
+[00:04:47] want to make because you change the spacing so 
+the fact that it's all synced really is helpful
+[00:04:54] in that way so you don't need to be looking at 
+numbers making any mistakes and again that's
+[00:05:00] that's something that we take for granted but it's 
+really cool that it's all integrated then you know
+[00:05:05] once you have your game plan you've selected your 
+crop you have your program of what you're going
+[00:05:10] to be growing in sequence then you have your map 
+and the crop map is in my opinion the best tool
+[00:05:18] here and I haven't done I haven't finished mine 
+but what it is is that you'll have all your beds
+[00:05:26] and you see them from an narial view uh with uh 
+space and time and space space and time space and
+[00:05:35] time so that allows you to move your crop around 
+and decide that this planting will go there this
+[00:05:43] planting oh I'll put it here so all your crops 
+are groups in number of beds and they all have
+[00:05:50] a start n and a finished n that you can adjust 
+but it's it's again it's prepopulated with the
+[00:05:56] information that we have from the master class and 
+now the work is to make sure that all the crops
+[00:06:01] that you have uh need fit in okay so you have all 
+your plantings to the right here archs basil beads
+[00:06:10] whatever and then what you're doing is that you're 
+putting these plantings into the garden and what
+[00:06:18] that does that's really the game Cher is that 
+it allows you to optimize all your plantings to
+[00:06:26] find them The Sweet Spot in the garden make sure 
+that you can grow everything and that there's a
+[00:06:31] timely fashion to everything that happens in the 
+garden the beta version doesn't have this but the
+[00:06:38] next one coming up we'll have ai uh helping you 
+figure out the best puzzle to maximize space in
+[00:06:47] your garden considering different uh assignments 
+that you'll give him I want to have three years
+[00:06:53] between this crop because it's in the alium 
+family I want to have you know before car I
+[00:06:59] want to have four weeks of uh you know tarping 
+you can add all these variables and then it's
+[00:07:07] going to figure out uh for you what's the best 
+configuration for your season that's going to be
+[00:07:14] really epic I'm really looking forward to that but 
+quickly if I if I scroll down uh you know once you
+[00:07:20] have all your plantings and you've determined how 
+many beds you'll be growing of what then the next
+[00:07:26] that automatically calculates the number of seeds 
+that you'll be needing which saves you a lot of
+[00:07:34] time and then you can shop around with specific 
+numbers um eventually you'll be able to order
+[00:07:41] seeds directly from it but we're not there yet 
+but it's a great way to just make sure that you
+[00:07:47] have exactly the seeds you need not more not less 
+and then you'll save on orders and if you're with
+[00:07:54] the Master Class A lot of the seed companies we 
+have discounts so if you have a big volume of a
+[00:08:00] seed order you have 10 15% discount that's a great 
+way to save money so that's exciting and then the
+[00:08:07] last uh the last part is the tasks so for all of 
+your crops let's say you're planting basil then
+[00:08:15] it needs to be started in the nursery it needs 
+to be it needs to be there for a certain amount
+[00:08:19] of time then it needs to be transplanted then 
+it's going to be Harvest you might want to put
+[00:08:24] an insect net over it at one point um let's say 
+you're growing broccolis you might want to apply
+[00:08:30] Boron every 3 weeks after the planting so all 
+of these things they're pre-populated for each
+[00:08:37] of the crops that you grow and that gives you a 
+weekly task lists of everything that needs to be
+[00:08:44] uh seated in the nursery everything that needs 
+to be direct seated in the garden everything
+[00:08:50] that needs to be transplanted you have a list 
+of to-dos for that week and that really is the
+[00:08:56] game Cher also because it allows you to just take 
+something that's super complex breaks it down into
+[00:09:02] to-do list for the week for the day for the month 
+and we've also added the feature that anything
+[00:09:09] that you want to uh addition to a crop let's 
+say Boron on your broccolis it's going to go
+[00:09:15] in your to-do list okay so there's uh you have 
+the visual for the whole list then you have a
+[00:09:21] visual of the week list and then you can move your 
+chores around in your weekly list to to organize
+[00:09:28] your week according to weather according to you 
+know if it's a harvest day so that's really how
+[00:09:35] to do it and that's how I've been doing it for 
+all these years that to that feature the task
+[00:09:39] list again that's another big part of heirloom uh 
+and then lastly you'll have a workload graph and
+[00:09:48] the workload graph is really really really handy 
+that's something that I developed over the years
+[00:09:55] because I was always finding myself in situation 
+where there's just too many things to do in a
+[00:10:00] given week and sometimes this can be just kind 
+of declined either before or after and and just
+[00:10:09] that's that's a visual of I have a few weeks in 
+in that my year that there's too many things going
+[00:10:16] on so you can change some of these plantings or 
+you could decide to prepare in advance and hire
+[00:10:22] people for these weeks but at least you know 
+everything that's going on according to your
+[00:10:28] plan in a weekly workload graph so that's for me 
+that's something that's really really useful so
+[00:10:36] that's there uh in the beta version then you 
+know what we seeing here is the map uh the
+[00:10:43] Farm map is taken from Google Map that's that's 
+that's your farm you draw your field blocks you
+[00:10:50] draw your beds here you can create locations you 
+can add blocks change blocks put green houses you
+[00:10:56] can really design your farm uh on on this part of 
+the software so that's really great and then you
+[00:11:02] have your charts you have all your direct seating 
+charts they're all there transplant charts they're
+[00:11:08] all there you know it's good that you take your 
+numbers and put them in but you also have those
+[00:11:14] of the master class that are built in that you 
+can you know write over if needs be Nursery
+[00:11:21] chart it's there there's a lot of information 
+in this for all of the crops and uh there's also
+[00:11:27] crop yields so so you know obviously crop eel 
+is very important because that's how you plan
+[00:11:32] your season so all in all it's just a complete 
+uh it's the most complete uh software for crop
+[00:11:41] planning and we're really excited about it and 
+I hope you'll be excited about it [Music] too
+[00:11:59] w

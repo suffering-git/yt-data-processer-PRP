@@ -1,0 +1,533 @@
+Video ID: cNeHJJZw9Pc
+Channel ID: UCLhu5JoRWPgEGDoUFfQHTPQ
+==================================================
+
+[00:00:00] Hey nerds, Farmer Jesse here. Welcome to
+[00:00:01] Growers Daily, your daily dose of
+[00:00:03] ecological farming insight. It is
+[00:00:05] Monday, April 28th, 2025, and today
+[00:00:08] we're going to talk about nematode
+[00:00:09] control, what no till means for crops
+[00:00:12] that require digging like potatoes, and
+[00:00:14] the bees are dying at an alarming rate
+[00:00:17] again. So, let's do it.
+[00:00:19] [Music]
+[00:00:30] All right. Well, uh, happy Monday
+[00:00:32] everyone. I hope you all had a nice
+[00:00:33] weekend. I did. On Friday, I actually
+[00:00:36] took most of the day to go on a field
+[00:00:38] trip with my kiddos's school down to
+[00:00:40] Fort Herod, which is the uh, first
+[00:00:42] colonist uh, settlement in Kentucky in
+[00:00:45] 1774, although what is standing now is
+[00:00:48] like a replica that they built. They
+[00:00:50] kind of rebuilt it in the 1920s. And uh
+[00:00:52] setting aside my general feelings about
+[00:00:54] colonialism, it was fascinating to see
+[00:00:56] the ingenuity involved and how they
+[00:00:58] produced food and clothing, making fiber
+[00:01:01] out of flax and stinging nettle and
+[00:01:03] running a blacksmithing operation, all
+[00:01:05] the things. Very interesting stuff. I
+[00:01:07] would have liked to hear a lot more from
+[00:01:09] the indigenous perspective, but the
+[00:01:10] guides were nice, thoughtful folks. I've
+[00:01:13] always said that I I could see myself
+[00:01:14] working in a national park as a
+[00:01:16] retirement gig one day. Uh it sounds
+[00:01:18] like a blast. seems like a good group of
+[00:01:20] nerdy uh individuals who always occupy
+[00:01:22] those roles. So, I could see myself
+[00:01:24] doing that. Saturday and Sunday were a
+[00:01:26] lot of soccer and Hannah and I went to
+[00:01:27] Louisville to visit our friend Andy's
+[00:01:29] new restaurant called M Peppers or Miss
+[00:01:31] Your Peppers, which was amazing. Then
+[00:01:34] went to the L City FC game that night,
+[00:01:36] which was also amazing with our friends
+[00:01:38] Brian and Jana. So, shouts to that. So,
+[00:01:40] altogether relaxing and busy all at the
+[00:01:42] same time. Now, this week, it's back to
+[00:01:44] work because the gardens are about to
+[00:01:47] explode. So yeah, uh anyway, changing
+[00:01:50] gears a little bit. One thing that has
+[00:01:51] been on my mind to talk about on the
+[00:01:53] show is that there has been another
+[00:01:56] nationwide collapse of honeybee
+[00:01:57] populations over the last year. That is
+[00:01:59] researchers both puzzled and concerned.
+[00:02:02] Basically, at least one recent study
+[00:02:03] showed that around 1.7 million hives
+[00:02:05] have been lost between June 2024 and
+[00:02:08] February 2025, with many commercial
+[00:02:10] beekeepers reporting losses on the
+[00:02:12] average of 62% of their colonies. The
+[00:02:15] survey conducted by a nonprofit group
+[00:02:17] called Project Apism M gathered uh data
+[00:02:20] from 842 beekeepers who account for
+[00:02:22] around 72% of the bees in the country.
+[00:02:25] So not exactly a small sample size. Uh
+[00:02:28] but also it's just not the the solely
+[00:02:30] the big guys that they recorded.
+[00:02:31] According to that report, hobbyist
+[00:02:33] beekeepers with 1 to 49 colonies uh lost
+[00:02:36] an average of 51% of their colonies. uh
+[00:02:39] sideliner operations, think people with
+[00:02:40] a side hustle of beekeeping and average
+[00:02:43] between like 50 and 500 colonies lost an
+[00:02:46] average of 54% of their colonies and
+[00:02:49] commercial beekeepers, so more than 500
+[00:02:51] colonies lost an average of 62% of their
+[00:02:53] colonies, a reversal, says the survey of
+[00:02:55] quote typical trends where commercial
+[00:02:57] beekeepers generally experience lower
+[00:02:59] losses due to their scale, resources,
+[00:03:01] and skilled management practices. End
+[00:03:03] quote. Which I thought was kind of
+[00:03:04] interesting. So, the trend is higher in
+[00:03:06] bees that are moved around, but not
+[00:03:08] non-existent with bees that are just
+[00:03:10] kept by hobbyists. But what's going on
+[00:03:12] here? Well, uh, no one really knows for
+[00:03:14] certain yet. There are a lot of groups
+[00:03:16] analyzing honey and bees and comb for
+[00:03:18] clues, but right now, uh, the prime
+[00:03:20] suspects are things like veroamites,
+[00:03:22] which are tiny mites that infect bee
+[00:03:23] colonies. So, that's one. Also,
+[00:03:25] pesticides uh, use and in particular
+[00:03:28] fungicide residues that have been shown
+[00:03:30] to have long-term effects on bees. So,
+[00:03:32] that's not great. And then potentially
+[00:03:33] changes in weather patterns that may
+[00:03:35] affect pollination timing and forage.
+[00:03:37] Plus, when a lot of these colonies are
+[00:03:39] migrating across the nation, so too are
+[00:03:41] diseases. So that may as play a factor
+[00:03:44] as well. Of course, it's also possible
+[00:03:46] that things like veroamites are not a
+[00:03:48] cause of this collapse as much as a
+[00:03:50] symptom perhaps of weakened immune
+[00:03:52] systems from exposure to chemicals,
+[00:03:53] specifically neonicoids. as some
+[00:03:56] research has suggested basically that
+[00:03:58] exposure uh to these pesticides makes
+[00:04:00] honeybees more susceptible to the mites.
+[00:04:03] Find links to all of that stuff of
+[00:04:04] course in the show notes if you're
+[00:04:05] interested. Obviously to the beekeepers
+[00:04:08] this will have a devastating economic
+[00:04:10] effect and no doubt huge percentages of
+[00:04:12] our agriculture rely on these bees for
+[00:04:14] pollination from sunflowers to almonds
+[00:04:15] to canola, blueberries, melons, apples,
+[00:04:18] grapes, citrus uh and many many more
+[00:04:20] things. So uh yield losses could be
+[00:04:22] rough in the coming year. Uh estimates
+[00:04:24] for losses from this most recent and
+[00:04:27] ongoing collapse are over half a billion
+[00:04:28] dollars right now. Uh it is of course
+[00:04:31] harder to estimate the loss of native
+[00:04:33] bee populations, but recent research has
+[00:04:35] found significant declines in their
+[00:04:37] populations as well with declines in the
+[00:04:39] 43% range in areas with high pesticide
+[00:04:42] use. According to a study published in
+[00:04:43] the journal Nature Sustainability, a lot
+[00:04:45] is still unknown, but we do know that
+[00:04:47] pesticides are a likely culprit. And
+[00:04:50] I've said this a thousand times and
+[00:04:51] we'll say it a thousand more times if
+[00:04:53] need be, but farming with sprays
+[00:04:54] intended to kill something generally
+[00:04:56] also kills other things which kills
+[00:04:57] other things which kills other things.
+[00:04:59] It's a cascade effect. Farming with
+[00:05:00] death effectively spreads death.
+[00:05:03] Conversely, farming with life spreads
+[00:05:05] life. So, uh, no doubt there is a lot
+[00:05:07] wrong with a system that requires people
+[00:05:08] to ship in bees across the country to
+[00:05:10] ensure pollination. But at some point we
+[00:05:12] are going to have to put ferocious
+[00:05:15] energy into convincing large-scale a to
+[00:05:17] turn away from pesticide usage and
+[00:05:19] encourage more good guy habitat. Uh it
+[00:05:21] is hard to make the argument that
+[00:05:22] organic agriculture would result in
+[00:05:24] substantially lower yields when
+[00:05:26] obviously so too at least eventually and
+[00:05:28] in much more uh dramatic ways does
+[00:05:31] conventional agriculture quantifiably
+[00:05:33] so. And that means for everyone
+[00:05:35] especially if pollination dives like
+[00:05:37] that. Anyway, I thought I would open up
+[00:05:39] this one for discussion to hear your
+[00:05:41] all's thoughts because I know I have
+[00:05:42] some passionate beekeepers and the like
+[00:05:43] who follow us as well as those like
+[00:05:45] myself who love them some native
+[00:05:47] pollinators but can't keep honey bees
+[00:05:49] because of a mild allergy where I swell
+[00:05:51] up pretty good upon the stings.
+[00:05:53] Otherwise, we're going to take a quick
+[00:05:54] break and when we come back we'll talk
+[00:05:56] about nematodes. It's going to be a very
+[00:05:58] nerdy day today. BRB. Today's episode is
+[00:06:01] brought to you by Farmhand. I started a
+[00:06:03] CSA to grow food and build community,
+[00:06:06] not to drown in admin work.
+[00:06:08] Spreadsheets, emails, and packlists take
+[00:06:10] up too much time. If I could spend less
+[00:06:13] time at my desk and more in the field,
+[00:06:15] that would be a win. Enter Farmhand.
+[00:06:17] Farmhand automates billing, newsletters,
+[00:06:20] websites, and member support, saving CSA
+[00:06:22] farmers 20 plus hours a week. Focus on
+[00:06:25] farming, not paperwork. See how Farmhand
+[00:06:27] can help. Book a one-on-one demo with
+[00:06:29] founder
+[00:06:31] Arifand. parters/notill. That's
+[00:06:35] farmhand.partners/notill. All right,
+[00:06:37] back to the show. If you, the listener,
+[00:06:40] are enjoying this content, getting even
+[00:06:41] a small amount of value from it,
+[00:06:42] consider supporting our work over at
+[00:06:45] patreon.com/notillers. I will try to get
+[00:06:46] to questions from everywhere that
+[00:06:47] questions come in, but I will always get
+[00:06:49] to your Patreon questions. Now, today's
+[00:06:51] Patreon question comes from Patreon
+[00:06:53] member Mark Hair, who writes, quote,
+[00:06:55] "Hey, Jesse, I have become addicted to
+[00:06:57] your daily show. More than once I have
+[00:06:58] listened to it while I make breakfast
+[00:07:00] for my family and then I go to work and
+[00:07:03] apply something that I learned. So, wow.
+[00:07:05] I coordinate a community garden in the
+[00:07:07] central plateau of Costa Rica outside of
+[00:07:09] downtown San Jose, but still very much
+[00:07:12] urban. I have a lot of questions. I'll
+[00:07:14] start with the big one. We are dealing
+[00:07:15] with several pathogenic nematodes. The
+[00:07:18] easy one to identify is the root not
+[00:07:19] nematode. We are using several different
+[00:07:21] control methods. The line of defense
+[00:07:23] we've been using for the longest is
+[00:07:24] maragolds. Until recently, we weren't
+[00:07:27] sure whether leaving the roots in was
+[00:07:29] better or not for control, but some
+[00:07:32] articles we found last year make that a
+[00:07:34] solid win. So, we are interplanting with
+[00:07:36] maragolds, finishing the crop and
+[00:07:38] leaving the maragolds as a cover crop.
+[00:07:40] Or we also just use them, the maragolds
+[00:07:42] as a cover crop. We also use products we
+[00:07:45] buy from Biop Fabrica of Costa Rica
+[00:07:47] University, including one that contains
+[00:07:49] the fungus P liilicanis. Uh, do you have
+[00:07:52] any experience using these sorts of
+[00:07:53] biological controls? What do you think
+[00:07:55] about them? Also, we recently grew a
+[00:07:57] good crop of broccoli and cabbage. And
+[00:07:59] there also is some good evidence that
+[00:08:00] digging in the residues of chopped
+[00:08:03] cabbage releases a gas as it rots that
+[00:08:05] also controls these nematodes. Can you
+[00:08:07] find out or do you believe that a plant
+[00:08:09] gas that destroys root not nematodes
+[00:08:12] would also be detrimental to all the
+[00:08:14] good microbial life that we have built
+[00:08:16] up in our soils? Trap crops is also a
+[00:08:18] technique that apparently is used for
+[00:08:20] the root not neatodes. I kind of hate
+[00:08:21] the trap crop concept because it seems
+[00:08:23] like it eliminates all the good along
+[00:08:26] with the bad. Am I being too dogmatic? I
+[00:08:28] have so many other questions. You are
+[00:08:30] really going to regret, I think,
+[00:08:31] encouraging us to pile them on, but
+[00:08:33] thank you for anything you can offer.
+[00:08:34] P.S. I realize that you are in clay
+[00:08:36] soils. Nematodes are probably not a
+[00:08:38] problem. So, thanks for answering as
+[00:08:39] best you can and for digesting any of
+[00:08:41] the research available." End quote.
+[00:08:43] Okay, so uh lot to tackle there, Mark,
+[00:08:45] but I have no problem with you piling on
+[00:08:47] the questions. I do one of these every
+[00:08:49] day, so all good. And I have summarized
+[00:08:51] your question a little bit here. Uh but
+[00:08:53] let's just take it a little bit by bit.
+[00:08:55] So as you suggested Mark, I don't have
+[00:08:57] direct experience with root not
+[00:08:59] nematodes because here here in Clay
+[00:09:00] Rich, Kentucky, they're not super
+[00:09:02] common, but it's something I've looked
+[00:09:03] into before. Uh for others for just how
+[00:09:06] incredibly prolific and harmful this
+[00:09:08] particular pest can be to agriculture.
+[00:09:10] sandy warm soils in the tropics is
+[00:09:12] definitely prime for not only the four
+[00:09:15] main and more harmful types of root not
+[00:09:17] nematodes but for many of the 90ish
+[00:09:19] known species. So like you alluded to
+[00:09:21] you are likely dealing with several
+[00:09:23] types of nematodes uh good and bad. So
+[00:09:25] in terms of plants and like maragolds
+[00:09:28] but also various uh chrysanthemums and
+[00:09:30] chingula etc that are linked to nematode
+[00:09:34] suppression are linked most commonly
+[00:09:36] when incorporated into the soil versus
+[00:09:38] when they are growing. This is a blanket
+[00:09:40] statement of course but uh many of them
+[00:09:42] are resistant to suppressant nematodeses
+[00:09:44] but not necessarily for other plants
+[00:09:46] around them until their foliage and
+[00:09:49] roots are incorporated. Does that make
+[00:09:50] sense? Uh there are actually quite a few
+[00:09:53] of these sorts of crops like pianies uh
+[00:09:56] some legumes cinnamon and others that
+[00:09:58] have been linked to nematode suppression
+[00:10:00] but again the suppression seems to be
+[00:10:01] linked most heavily when the foliage and
+[00:10:04] roots are actually incorporated into the
+[00:10:06] soil. In fact, even plants that don't
+[00:10:08] have any obvious nematicidal uh
+[00:10:11] biochemicals produced like in their
+[00:10:13] plants while growing can produce some of
+[00:10:15] those chemicals in degradation like the
+[00:10:17] broccoli you mentioned, but brascosas in
+[00:10:19] general are good for this. To your
+[00:10:21] questions about that, I'm less concerned
+[00:10:23] with the negative soil life effects of
+[00:10:25] biofumigation. For instance, growing a
+[00:10:27] mustard crop u and tilling it into the
+[00:10:29] soil to suppress nematodeses and or
+[00:10:31] pathogenic fungi or whatever it is. uh
+[00:10:33] because although yes it is incorporating
+[00:10:35] some biofumigation chemicals into the
+[00:10:37] soil, it can increase the microbial
+[00:10:39] diversity in the soil which effectively
+[00:10:41] crowds out the nematodes as opposed to
+[00:10:43] uh just straight killing everything or
+[00:10:45] killing them. Uh what a lot of the
+[00:10:47] research seems to point to often
+[00:10:48] directly is that higher soil organic
+[00:10:51] matter, a soil property that tends to be
+[00:10:52] lower in sandy tropical soils is often
+[00:10:55] directly correlated with pathogenic
+[00:10:57] nematode populations. So indeed,
+[00:10:59] incorporating cover crops, crop residue,
+[00:11:01] manure/compost, these will have a
+[00:11:03] positive effect on the soil's ability to
+[00:11:05] suppress these punks because it will
+[00:11:07] have a positive effect on the soil's
+[00:11:09] organic matter content, microbial
+[00:11:11] diversity, and so on. I'll post a few
+[00:11:13] links in the show notes, but it sounds
+[00:11:15] uh to me like you are doing all the
+[00:11:17] things right that you need to do. I
+[00:11:18] would just maybe consider doubling down
+[00:11:20] on practices that increase soil organic
+[00:11:21] matter like cover cropping. Uh but add
+[00:11:24] some more diversity in there as well and
+[00:11:25] maybe just focus more on those things
+[00:11:27] that do great things for soil. Uh make
+[00:11:29] some good compost as well and involve
+[00:11:30] those in your practices. And as for the
+[00:11:33] P lilyconis uh question, I don't
+[00:11:35] necessarily have any issue with this I
+[00:11:36] guess but I will say that that
+[00:11:38] particular fungi is also considered a
+[00:11:40] human pathogen. So although the risk is
+[00:11:42] low with a commercial product like that,
+[00:11:43] just follow the application directions
+[00:11:45] uh really really well on the trap crops
+[00:11:48] part of the question. There are uh ways
+[00:11:50] to use trap crops effectively, but by
+[00:11:52] and large I would focus on the soil
+[00:11:54] health first and only use those if all
+[00:11:56] else fails. Anyway, I hope that was
+[00:11:58] helpful and I appreciate the challenging
+[00:12:00] uh but also very interesting questions.
+[00:12:02] All right, we're going to take uh one
+[00:12:03] more quick break and when we return, are
+[00:12:05] there crops that cannot be no tilled
+[00:12:08] because they require disturbance? Be
+[00:12:10] right back. Today's episode is also
+[00:12:12] brought to you by Farmra. Still using
+[00:12:15] QuickBooks for your farm's bookkeeping?
+[00:12:17] You're wasting time and losing money.
+[00:12:20] Farm finances can be overwhelming, but
+[00:12:22] they don't have to be. Farmra Tracks is
+[00:12:24] the all-in-one tool built just for
+[00:12:26] farmers. Manage expenses, prep for
+[00:12:28] taxes, run payroll and plan for the
+[00:12:30] future without spreadsheets or stress.
+[00:12:33] Just clear, organized insights to keep
+[00:12:35] your operation thriving. Thousands of
+[00:12:37] farmers trust tracks to make smart
+[00:12:38] financial decisions all year long. It's
+[00:12:41] time you did, too. Use code noil 20.
+[00:12:43] That's all caps, no spaces. No till 20
+[00:12:46] for 20% off the life of your membership
+[00:12:51] atfarmmra.com. All right, back to the
+[00:12:53] show.
+[00:12:54] All right. So, when No Till Growers was
+[00:12:56] a baby, little baby was cute back in
+[00:12:58] 2018, one of the things we ran into a
+[00:13:00] lot was people, mostly older school
+[00:13:01] growers, who would be like, "No is
+[00:13:03] impossible because all growing requires
+[00:13:05] some amount of disturbance." Like, you
+[00:13:08] have to disturb the soil to plant uh a
+[00:13:10] lettuce plant or to get tomatoes deep
+[00:13:12] enough into the ground or potatoes, you
+[00:13:14] literally have to dig those up.
+[00:13:16] Therefore, it cannot be no till. And I
+[00:13:18] still get these comments today, but I
+[00:13:19] think what has to be understood about
+[00:13:20] tillage versus no tillage is that
+[00:13:22] although tillage is a type of
+[00:13:23] disturbance, disturbance is not
+[00:13:25] inherently tillage. So to back up, one
+[00:13:27] of the first things I do when I do
+[00:13:29] public talks on our practices, I almost
+[00:13:32] always start with defining tillage and I
+[00:13:34] do a similar thing in the living soil
+[00:13:36] handbook, but basically tillage is an
+[00:13:38] old old word that effectively means to
+[00:13:40] prepare the soil for growing crops.
+[00:13:42] Because back in the day when people were
+[00:13:44] using bone plows or sticks or fire or
+[00:13:46] even horses uh and iron plows to prepare
+[00:13:49] the soil, they were limited in what they
+[00:13:50] could do. So tillillage had a relatively
+[00:13:53] positive connotation, just getting the
+[00:13:54] soil ready to plant. But as machinery
+[00:13:57] came along and tractors replaced animals
+[00:13:58] and steel replaced iron and synthesized
+[00:14:01] nitrogen replaced manure and compost,
+[00:14:02] the ability to really prepare a lot of
+[00:14:05] soil on a wide swath of land changed.
+[00:14:07] Suddenly what it meant to prepare the
+[00:14:09] soil for growing crops, i.e. large-scale
+[00:14:11] tillage grew exponentially which meant
+[00:14:13] exposing uh more soil to erosion and
+[00:14:16] degradation. So effectively over time
+[00:14:18] tillage started to take on a lot of
+[00:14:20] those negative connotations associated
+[00:14:21] with farming fence row to fence row
+[00:14:23] erosion uh pollution habitat destruction
+[00:14:26] all those things. Dictionaries are often
+[00:14:28] uh you know notoriously slow to catch up
+[00:14:30] to modern definitions. So although you
+[00:14:33] may not see those negative connotations
+[00:14:34] in the current definitions you hear them
+[00:14:36] in conversations about tillage. And so
+[00:14:38] for that reason, I often propose a new
+[00:14:40] definition to the effect of tillage is
+[00:14:42] any level of disturbance that causes
+[00:14:44] long-term harm to the soil. In that
+[00:14:46] case, with that definition, what to me
+[00:14:48] does no till mean? Well, to me, no
+[00:14:50] tillillage then refers to practices that
+[00:14:52] not only avoid long-term harm, but also
+[00:14:54] actively promote long-term soil health.
+[00:14:57] So in that way not all disturbances are
+[00:15:00] tillage because some you know
+[00:15:01] disturbances like uh shoving a living
+[00:15:03] plant in the soil but also potentially
+[00:15:05] broad forking to decompact the soil and
+[00:15:07] make it more capable of sustaining plant
+[00:15:09] life and microbial life. Those are
+[00:15:11] disturbances that benefit your soil for
+[00:15:14] a long time to come. So yes uh you have
+[00:15:16] to dig up a potato or sweet potato or
+[00:15:18] ginger root. But if you are following
+[00:15:20] the other soil health principles then
+[00:15:22] you should not fret about that
+[00:15:24] disturbance. It's a requisite and it
+[00:15:26] doesn't have to be harmful. Uh
+[00:15:27] disturbance, everything from large
+[00:15:29] projects like terracing to small
+[00:15:31] disturbances like using a stick to shove
+[00:15:33] a seed in the ground have been a part of
+[00:15:35] growing food since the beginning of
+[00:15:36] humanity. And for good reason. When done
+[00:15:39] right, we can grow great food and
+[00:15:40] improve our soils at the same time.
+[00:15:42] That's what no till is all about. It's
+[00:15:44] about growing food in a way that makes
+[00:15:46] it easier to grow food next year and the
+[00:15:49] year after that. All right, I think I'm
+[00:15:51] going to wrap it up there and I look
+[00:15:52] forward to hearing your thoughts on all
+[00:15:54] this. Before we go, a quick word from
+[00:15:56] our friends at Rimmel Green Houses.
+[00:15:58] Whether you're growing tomatoes for
+[00:15:59] market, flowers in the spring, or
+[00:16:01] vegetables for your family, growing in a
+[00:16:02] high tunnel protected from the weather
+[00:16:04] provides the right environment for a
+[00:16:05] harvest, you can count on. Rimmel green
+[00:16:08] houses are strong, durable, and easy to
+[00:16:10] assemble, offering the quality you need
+[00:16:11] to grow productively year round. The
+[00:16:14] team of experts at Rimmel Greenhouse
+[00:16:15] Systems will be your trusted partners to
+[00:16:16] ensure you get exceptional value from
+[00:16:18] your greenhouse or high tunnel
+[00:16:20] investment. Visit rimel.com today to get
+[00:16:22] growing. Don't forget that no growers is
+[00:16:25] now officially a 501c3, so donations are
+[00:16:28] taxdeductible and greatly appreciated.
+[00:16:30] You can find those deets in the show
+[00:16:31] notes. Please make sure to like and
+[00:16:33] subscribe and or follow wherever you're
+[00:16:34] getting this podcast. That's an easy way
+[00:16:36] to help us out. Enormous thank you to
+[00:16:38] all of our show sponsors. And if you'd
+[00:16:39] ever like to sponsor the show, you can
+[00:16:41] reach out to Farmer
+[00:16:44] Michellegrows.com. Huge shouts to Willie
+[00:16:46] Breeding for the theme music, Mike
+[00:16:47] Hilbert for the production help and
+[00:16:49] editing, and the team at Noel Growers.
+[00:16:51] Also, shouts to Epidemic Sound for the
+[00:16:53] background music that you can
+[00:16:56] hear. Pick up a copy of the Living Soul
+[00:16:58] Handbook or The Seed Farmer at
+[00:17:00] NoTillgrowers.com to support our work.
+[00:17:02] Big big thank you to everyone over at
+[00:17:04] patreon.com/nottoolgrowers where at a
+[00:17:06] certain level or if you just bump up
+[00:17:08] from one level to another or you sign up
+[00:17:10] in the month of April for a few more
+[00:17:12] days you get a shout out on the show. So
+[00:17:14] big shout outs today
+[00:17:17] to Mariner. Mariner is our weekend sign
+[00:17:20] up. All right. So, um, let's see. This
+[00:17:23] week's novel, right, is inspired by
+[00:17:25] Mariner and is the story of a group of
+[00:17:27] growers who, frustrated by their lack of
+[00:17:29] affordable land options, decide to, uh,
+[00:17:32] build a garden community right on a lake
+[00:17:34] and farm there. And there's, you know, a
+[00:17:36] fair amount of push back, uh, you know,
+[00:17:38] from the the local community, but based
+[00:17:40] on their local laws, there is a loophole
+[00:17:42] that suggests this isn't technically
+[00:17:44] illegal. The town's people aren't happy.
+[00:17:46] Uh, but it isn't only the town's people
+[00:17:48] who take issue with this new venture.
+[00:17:50] Something in the water has a problem
+[00:17:51] with it, too. And that's tomorrow on The
+[00:17:54] Mariner.
+[00:17:57] Thanks for watching andor listening. We
+[00:17:58] will see you then. It'll be great. It'll
+[00:18:00] be Tuesday as well. It's a win-win. Bye.
+[00:18:05] [Music]
+[00:18:12] been.
+[00:18:15] [Music]

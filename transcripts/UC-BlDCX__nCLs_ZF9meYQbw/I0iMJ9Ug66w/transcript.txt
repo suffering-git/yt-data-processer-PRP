@@ -1,0 +1,2551 @@
+Video ID: I0iMJ9Ug66w
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] e
+[00:00:50] there we go
+[00:00:52] aha okay there's
+[00:00:56] that hello hello welcome welcome um um
+[00:01:01] yeah I can't see the chat for some
+[00:01:02] reason that's
+[00:01:07] weird hey folks how you doing let me
+[00:01:09] know if you can hear
+[00:01:11] me there we go okay that's good
+[00:01:15] now I am doing a stream
+[00:01:17] tonight and uh I'm actually I was gonna
+[00:01:21] just do a Twitter space but I decided to
+[00:01:24] just tack on a stream at the same time I
+[00:01:29] might as well and uh yeah let me know if
+[00:01:31] you guys can hear me say hello in the
+[00:01:33] chat or whatever um for some reason the
+[00:01:35] chat on my end isn't showing up though I
+[00:01:37] don't know why this has done this to me
+[00:01:39] before and maybe I need to open my other
+[00:01:42] browser actually that's probably what it
+[00:01:43] is and then I'll be able to see it so
+[00:01:46] yeah welcome it's been a while since
+[00:01:47] I've done a a stream um I've been more
+[00:01:51] on Twitter these days actually and uh I
+[00:01:54] enjoy it
+[00:01:56] um so I've been a little less on YouTube
+[00:01:58] though I've you know post things from
+[00:02:00] time to time but life has also been busy
+[00:02:02] ah here we go success I just got to open
+[00:02:05] it on Brave browser which is a better
+[00:02:08] browser and um yeah I've been cranking
+[00:02:11] on the homestead I've been really really
+[00:02:13] busy I've had a lot of time to think
+[00:02:14] about things I have been uh Hey folks
+[00:02:18] hey Dan hey Johnson I have been doing a
+[00:02:21] lot of Consulting these days and you
+[00:02:25] know when you're a consultant you you're
+[00:02:27] just having to oh man somebody spamming
+[00:02:29] the chat hard um you're just solving
+[00:02:32] people's problems all the time helping
+[00:02:35] people solve problems and it really
+[00:02:36] gives you a cool perspective on life
+[00:02:38] because you see the world through a
+[00:02:40] bunch of people's eyes and
+[00:02:43] um this
+[00:02:45] whole you know a lot of this Consulting
+[00:02:48] I've been doing has been just it makes
+[00:02:49] me think about macro
+[00:02:51] issues and
+[00:02:53] um and some of the Consulting I do is in
+[00:02:56] law most of it is in law but not in the
+[00:02:59] in the way you would normally have a
+[00:03:00] lawyer do something like that
+[00:03:02] but um you get a a real perspective on
+[00:03:06] the way things are and the way that uh
+[00:03:10] people engage with the state and one
+[00:03:12] thing I've observed I've talked about
+[00:03:14] this maybe in past live streams but one
+[00:03:16] thing I've observed is that there's kind
+[00:03:18] of three ways you engage with the state
+[00:03:21] uh one is politically which is kind of
+[00:03:23] neat doesn't need much explanation but
+[00:03:25] that's the rhetoric that's the the the
+[00:03:27] politics the [ __ ] that that if you
+[00:03:29] ever listen to the House of Commons in
+[00:03:31] Canada that um and it's the it's the
+[00:03:34] campaign rhetoric and all that and then
+[00:03:36] you've got the administration the second
+[00:03:38] thing which is the apparatus of the
+[00:03:39] state and that's the people that's the
+[00:03:42] buildings the infrastructure the
+[00:03:43] programs and then you have the law and
+[00:03:47] the law dictates what the administration
+[00:03:49] and thus politics does and I've just
+[00:03:51] found over the years you know you get
+[00:03:53] you can get so pissed off about issues
+[00:03:55] and things but when you um just learn
+[00:04:00] the law and why things are the way they
+[00:04:03] are and you look into the actual reasons
+[00:04:05] you can actually find that there's
+[00:04:07] Solutions and i' I am of the opinion
+[00:04:10] that the legal system is just a big
+[00:04:14] swiss cheese it's just a big um thing
+[00:04:17] full of holes much like an when you
+[00:04:21] compare an analog signal to a digital
+[00:04:23] signal so when you're talking about
+[00:04:25] music for example or sound have you ever
+[00:04:27] see sound on a on a you see a sound wave
+[00:04:31] when it's a peer sine wave it's it's um
+[00:04:34] it's got this pattern like this um but
+[00:04:37] what a digital copy is of something is a
+[00:04:39] sampling so you have lines on a sine
+[00:04:43] wave going up and down and the
+[00:04:45] polarities really and then you have
+[00:04:48] snapshots in between now the higher the
+[00:04:49] resolution the more realistic things get
+[00:04:52] and I kind of use that analogy for the
+[00:04:53] Matrix or and or the legal system and um
+[00:04:57] once you start looking into things and
+[00:04:59] you see
+[00:05:00] that there are answers it's it's quite
+[00:05:02] fascinating it actually gives me a lot
+[00:05:04] of optimism really with
+[00:05:07] um with where things are going because
+[00:05:10] it doesn't Fe seem so bad when you can
+[00:05:12] find solutions to so many things that
+[00:05:14] burden so many people and that's it's
+[00:05:17] been an interesting Journey for me and
+[00:05:19] um tonight I'm going to share some
+[00:05:20] thoughts with you guys that I have about
+[00:05:22] that but what I'm going to do now is I'm
+[00:05:25] going to and this is going to be a bit
+[00:05:27] of a technical thing so you'll have to
+[00:05:29] bear with me I might have to just jump
+[00:05:32] ship on it and then come back in another
+[00:05:34] way so I'm talking about I'm join I'm
+[00:05:35] going to join the Twitter
+[00:05:38] space and I'm going to do this while I'm
+[00:05:41] streaming so I have to be kind of
+[00:05:44] careful so I've got this muted I'm going
+[00:05:46] to bring in my
+[00:05:47] sound and I'm hoping that I can share it
+[00:05:52] and then you guys can watch it and or
+[00:05:55] and listen to it and so I don't hear
+[00:05:58] anything yet in it though what's going
+[00:06:00] on
+[00:06:04] here okay it says I'm
+[00:06:13] joined it doesn't seem to be
+[00:06:18] working maybe it hasn't started
+[00:06:20] yet see if I can hear it on my phone so
+[00:06:24] bear with me guys there's going to be
+[00:06:26] some technical things and I and I'll and
+[00:06:29] this is why
+[00:06:30] generally don't like doing this is
+[00:06:31] because then it gets it gets annoying as
+[00:06:33] I flber fumble around on this thing uh I
+[00:06:37] don't have a whole tech support team
+[00:06:39] with me uh doing this kind of stuff for
+[00:06:41] me so I just do it
+[00:06:42] myself and uh and
+[00:06:45] sometimes it's annoying but if you just
+[00:06:48] bear with me I'll try to see if I can
+[00:06:51] why can't I see it on my Twitter page
+[00:06:52] there it is
+[00:06:54] okay uh and how we talk about things
+[00:06:56] that we normally are that's what I'm gon
+[00:06:57] to do but while we wait for I'm going to
+[00:06:59] bring up a friend of mine I see Mr Wolf
+[00:07:02] in here uh who I'm I'm currently working
+[00:07:05] with to schedule a
+[00:07:08] space so can you guys hear that in the
+[00:07:11] chat because I'm gonna start talking to
+[00:07:14] Twitter and what I'm going to do on this
+[00:07:17] is uh I'm GNA turn that down for a
+[00:07:19] second what I'm GNA do with this is I'm
+[00:07:21] gonna kill this the um the Twitter the
+[00:07:25] the the YouTube stream's only going to
+[00:07:26] go to a certain point and then I'm just
+[00:07:28] going to completely go over onto X
+[00:07:31] spaces because we're probably going to
+[00:07:33] talk about some things that I can't talk
+[00:07:36] about on YouTube and so you have to join
+[00:07:37] on X I shared the link in the show notes
+[00:07:39] of this video um if you guys want to see
+[00:07:43] that okay what's going on
+[00:07:46] here hey sorry how you
+[00:07:52] doing say so you guys are gonna listen
+[00:07:55] to this space listen at the same time
+[00:07:58] okay here we go
+[00:08:00] love that and uh I'm gonna forward this
+[00:08:02] uh this space on to some of the other
+[00:08:05] folks that were anticipating from the
+[00:08:09] moderator side gonna kind of do this and
+[00:08:11] hope that it
+[00:08:12] works Mr Curtis while I do I know that
+[00:08:16] that a lot of my audience is very
+[00:08:18] familiar with with the truth tell um who
+[00:08:20] we should have in here and uh maybe less
+[00:08:23] or so with with Zach logos but but
+[00:08:26] probably more so than yourself um and
+[00:08:29] and so while you're a pretty regular in
+[00:08:32] some of the space that we've been
+[00:08:33] holding and and
+[00:08:36] I uh
+[00:08:47] oh wow that was bizarre yeah that was
+[00:08:49] bizarre uh are we
+[00:08:52] back I think so can you hear me okay
+[00:08:55] yeah they they uh the whole app just
+[00:08:57] just crashed there maybe I'll tell you
+[00:08:59] Curtis I'm just glad we got you up here
+[00:09:01] as co-host or the whole Space would have
+[00:09:03] just crashed we would have had to start
+[00:09:04] a new one all together so yeah so hey GL
+[00:09:06] that didn't Happ quick technical thing
+[00:09:07] what do we do when that happens do we
+[00:09:09] when you say cycle somebody what does
+[00:09:11] that
+[00:09:12] mean yeah so so a little bit of um I
+[00:09:15] guess first time on the on the co-host
+[00:09:17] here and like I said we'll get truth up
+[00:09:19] here as as well momentarily but um so so
+[00:09:22] the good news is if the app crashes and
+[00:09:25] you only have a host the entire space
+[00:09:27] immediately ends um X has been playing
+[00:09:30] some real strange games the last 48
+[00:09:32] hours uh the space that I was in with
+[00:09:34] truth teller got nuked it must have been
+[00:09:37] three or four different times where
+[00:09:39] everything just suddenly crashed for
+[00:09:40] everybody um I I don't know if that's
+[00:09:43] what was just happening but uh when it
+[00:09:45] comes to cycling what sometimes will
+[00:09:47] happen is if we bring up a speaker like
+[00:09:49] we've got wolf up here right now speaker
+[00:09:52] um sometimes it seems to happen more in
+[00:09:54] in our spaces than others but um hosts
+[00:09:57] or co-hosts or sometimes speakers can't
+[00:09:59] hear one another and sometimes by just
+[00:10:02] removing them from speaker which pushes
+[00:10:04] them back down to the listener category
+[00:10:06] and then bringing them back up as a
+[00:10:07] speaker sometimes just um it clears
+[00:10:11] whatever little bug is in there and so
+[00:10:13] too much of that but um thank goodness
+[00:10:16] like I said you were up here as a
+[00:10:17] co-host and and for what it's worth
+[00:10:19] you'll notice at the bottom of the
+[00:10:21] screen since you're on the co-host role
+[00:10:23] you should have the mute everyone
+[00:10:24] functionality Y and then also as we have
+[00:10:27] individuals start requesting to speak
+[00:10:30] you'll see another little bubble down
+[00:10:31] there you can easily bring Folks up uh
+[00:10:34] or open that panel up and just click an
+[00:10:36] X and it'll send it back down to
+[00:10:38] listeners um and and while on that front
+[00:10:41] uh I just want to say to everybody we're
+[00:10:42] certainly this is going to be an
+[00:10:44] interactive and engaging space and so if
+[00:10:46] you do want to come up and and ask some
+[00:10:48] questions certainly feel free to request
+[00:10:50] the microphone but what we're we're
+[00:10:52] going to do certainly is probably for
+[00:10:53] the first 60 to 90 minutes um is to
+[00:10:56] allow Curtis to walk through uh his take
+[00:10:59] on this idea of kind of the new social
+[00:11:01] and political pack um that could be made
+[00:11:05] and the thing that I'm really excited
+[00:11:06] about here is that he's looking at this
+[00:11:08] from a technical and a tactical
+[00:11:11] perspective you know oftentimes we kind
+[00:11:13] of we come into these spaces and folks
+[00:11:15] like myself we can illustrate the
+[00:11:17] problem we can discuss the problem we
+[00:11:18] can clearly identify the problem um but
+[00:11:21] you know then we got to figure out what
+[00:11:23] what could we do and there's some
+[00:11:25] individuals with some radical approaches
+[00:11:28] some that you know maybe maybe have
+[00:11:30] violent approaches I I always uh I
+[00:11:34] reject all of those because I think what
+[00:11:36] we need is a conversation that leads to
+[00:11:39] a a national movement and I think that
+[00:11:41] would become an international movement
+[00:11:43] frankly because this is something that
+[00:11:44] plagues the entire Western world uh if
+[00:11:46] not the World At Large frankly um and
+[00:11:48] then it would need to have some kind of
+[00:11:50] peaceful legal political remedy and that
+[00:11:54] could take shape many different ways but
+[00:11:57] one of those would be to say we need a
+[00:11:58] new set of agreements and laws
+[00:12:01] restrictions because we can't get back
+[00:12:03] in the situation that we're in right now
+[00:12:05] um and and so Curtis has been thinking a
+[00:12:07] lot about what that might look like he's
+[00:12:09] a guy with a really pragmatic approach
+[00:12:11] he's a guy who has basically
+[00:12:12] disconnected himself from a lot of the
+[00:12:15] ills of modernity you know a
+[00:12:17] self-sufficient individual who is
+[00:12:19] certainly very competent he's
+[00:12:21] economically you know able to to to to
+[00:12:24] live off the land so I I I think of him
+[00:12:27] as a Canadian John Dutton for any body
+[00:12:29] that watches Yellowstone show uh very
+[00:12:32] successful individual in his own rights
+[00:12:34] but also one that that comes with a lot
+[00:12:36] of of political takes um and and kind of
+[00:12:39] approaches to to libertarianism in the
+[00:12:42] traditional sense so really excited for
+[00:12:44] him uh to walk through this and I just
+[00:12:46] suggest that because I want to make sure
+[00:12:47] that we give him ample time um he's also
+[00:12:50] put together some visualizations that
+[00:12:52] he'll be sharing here on X and also for
+[00:12:54] his audience like I mentioned on YouTube
+[00:12:56] so um with that being said Curtis do you
+[00:12:58] want to kind of introd yourself to
+[00:12:59] anybody and everybody that you're new to
+[00:13:02] totally and then we'll kick this off
+[00:13:03] totally so yeah a lot of people know me
+[00:13:06] as um Curtis Stone the Urban Farmer
+[00:13:09] that's kind of how I became known in the
+[00:13:11] internet world at at about 2014 I
+[00:13:15] launched my YouTube channel and at that
+[00:13:17] point I'd been farming on this Urban
+[00:13:19] farming operation for about three years
+[00:13:22] and um yeah got on YouTube you know kind
+[00:13:26] of got YouTube famous I guess you could
+[00:13:27] say to some degree I got a channel that
+[00:13:29] has 600,000 subscribers though I'm
+[00:13:31] significantly shadowbanned on YouTube
+[00:13:32] and that's partly why I don't post there
+[00:13:34] so much anymore once because i' I've
+[00:13:36] discovered as many of you have is that
+[00:13:38] once you start telling the truth they
+[00:13:40] throttle you right and um I I'll also
+[00:13:43] say I'm also live I'm also uh simal
+[00:13:46] casting this on my YouTube channel so uh
+[00:13:49] I'm just kind of sitting there in front
+[00:13:50] of the camera talking to you on the
+[00:13:51] phone I tried to do this on the computer
+[00:13:52] but it wasn't working for me um and uh
+[00:13:56] yeah that's how people know me um all of
+[00:13:59] that time and before that as well I was
+[00:14:02] a truther I was my dad told me about the
+[00:14:05] Federal Reserve in 2020 on a drive to
+[00:14:08] was driving me to University or college
+[00:14:11] and I was going to study music
+[00:14:12] composition and on on that drive he told
+[00:14:15] me about the banking cartel he told me
+[00:14:17] about the whole thing and I I I just the
+[00:14:19] whole Drive I kept going Dad I just
+[00:14:21] don't get how this small group of people
+[00:14:23] can just print money and then then that
+[00:14:25] means everything to everybody else but
+[00:14:26] for them it's just this frivolous thing
+[00:14:28] they can just
+[00:14:29] spend on whatever they want and then I
+[00:14:31] started to really unravel over many many
+[00:14:34] years what that actually meant and I
+[00:14:35] mean at the time too he sent me on all
+[00:14:37] kinds of conspiracy theory rabbit holes
+[00:14:39] with the rosac cruin and the Illuminati
+[00:14:41] and the Freemasons and the Knights of
+[00:14:43] Malta and the Vatican and you know the
+[00:14:45] city of London and and all that stuff
+[00:14:48] and I spent a lot of time on pointless
+[00:14:51] rabbit holes that didn't go anywhere um
+[00:14:54] so I guess Rush forward a little bit
+[00:14:56] into my career uh during Co
+[00:15:00] uh or up until Co I had and and still
+[00:15:03] make content but that was uh a big part
+[00:15:06] of my life up until then and I kept
+[00:15:08] doing it during covid um but I moved off
+[00:15:11] grid and so my my life changed a lot in
+[00:15:14] during the covid show my my my family
+[00:15:17] and I bought a rural piece of property
+[00:15:19] that was off- grid and and we've been on
+[00:15:20] on that ever since uh developing a very
+[00:15:23] ambitious off-grade Homestead that has
+[00:15:25] you know all the fundamentals of food
+[00:15:27] water energy and shelter um and during
+[00:15:30] that time my life changed a lot you know
+[00:15:32] certain things happen to my family I
+[00:15:34] have
+[00:15:35] children um being out in nature all the
+[00:15:39] time one thing I found with that is it
+[00:15:41] really changes your perspective on the
+[00:15:43] whole world uh and my my world view now
+[00:15:47] is pretty much shaped by when the time
+[00:15:50] the the few times a year that I travel
+[00:15:52] and I I do travel you know maybe once a
+[00:15:54] month now um and also just going on
+[00:15:58] Twitter other than that I'm in a forest
+[00:16:01] in nature I have a beautiful property
+[00:16:04] and view every morning and unbelievable
+[00:16:06] Pro U privacy with that but just the
+[00:16:09] being surrounded by Nature changes you
+[00:16:11] and I think how I like to put it as it's
+[00:16:14] being surrounded by God's
+[00:16:16] creation allows you to see the nature of
+[00:16:19] God more in my opinion that's what I can
+[00:16:21] observe and I know people who live in
+[00:16:23] rural areas often share the same
+[00:16:25] sentiment but it's really changed me and
+[00:16:28] and given me this Broad perspective on
+[00:16:29] the whole world if you will because I've
+[00:16:32] had time away from it for many many
+[00:16:34] years I was very Metropolitan I lived in
+[00:16:36] a big city Montreal for many years uh
+[00:16:39] and also traveled around in my Urban
+[00:16:41] farming stuff I've traveled around the
+[00:16:42] world I've been to many different
+[00:16:43] countries and been to most of the US
+[00:16:45] states you got a pretty good perspective
+[00:16:47] on things but kind of like you know up
+[00:16:51] my my opinion started to change I I had
+[00:16:54] always been a left calling myself left
+[00:16:56] leaning I grew up that way my mother was
+[00:16:59] was a a campaign organizer for the ND
+[00:17:01] the NDP which is this the the Canada
+[00:17:04] Socialist Party the new Democrats and uh
+[00:17:07] I grew up in politics in a way because
+[00:17:09] my mom's friends were all politicians
+[00:17:12] not not L all politicians more political
+[00:17:13] activists some politicians that she
+[00:17:15] helped campaign for but mostly political
+[00:17:18] activists and I grew up with all these
+[00:17:19] lefties and I grew up with this opinion
+[00:17:21] that the grass is greener on the other
+[00:17:23] side because somebody else took
+[00:17:25] something from you and it's this sort of
+[00:17:27] myth of this zero some game
+[00:17:29] there's some truth to zero sum for sure
+[00:17:32] especially in an economy like we have
+[00:17:34] but it's not really the way the world is
+[00:17:36] at large and I started to figure that
+[00:17:38] out when I became an entrepreneur and I
+[00:17:39] started to kind of realize that just
+[00:17:42] working hard and being a good person can
+[00:17:44] really get you far in life when I always
+[00:17:46] thought you know according to the way we
+[00:17:48] were raised as socialists was that it
+[00:17:50] had to involve taking from somebody
+[00:17:52] because that's what you know Marxism
+[00:17:54] fundamentally wants to do and maybe
+[00:17:56] tonight we'll get into some of the
+[00:17:57] National Socialist stuff that that guys
+[00:17:59] like uh Zach talk about and and some of
+[00:18:02] the in your spaces um but so out of that
+[00:18:06] I kind of I kind of became an anarchist
+[00:18:07] actually and I've sh shared that sort of
+[00:18:09] political philosophy for many many years
+[00:18:12] and I during all the time that I was
+[00:18:15] being a content creator and doing all
+[00:18:17] this kind of stuff on the back end I I
+[00:18:20] had always been Consulting and I I I'd
+[00:18:22] been Consulting mostly in with Farms it
+[00:18:26] was a it was a it was a great way for me
+[00:18:28] to travel around the world and get paid
+[00:18:30] to do it um also develop great
+[00:18:33] relationships with people online but the
+[00:18:35] traveling is great because I could say I
+[00:18:36] was going to go and be a YouTuber and
+[00:18:38] make videos I would always I I would
+[00:18:40] always stack in Consulting trips and and
+[00:18:43] things like that I'm very
+[00:18:44] entrepreneurial um but I've really
+[00:18:47] started to learn how the New World Order
+[00:18:51] actually operated on the boots and the
+[00:18:52] ground sense so in my truther Journeys I
+[00:18:56] read um Agenda 21 one a long time ago I
+[00:18:59] have a physical copy of it uh I started
+[00:19:02] to read legal documents just out of
+[00:19:05] Interest be like what are these [ __ ]
+[00:19:06] writing about um but then on my
+[00:19:08] Consulting side I would also see these
+[00:19:11] things these policies implemented on
+[00:19:13] local levels around the world whether
+[00:19:16] it's New Zealand Canada the US Australia
+[00:19:19] Mexico even in in some instances not not
+[00:19:22] quite the same as they are in North
+[00:19:23] America but all over Europe and I
+[00:19:27] started to see that there was this
+[00:19:29] concerted effort
+[00:19:31] to um
+[00:19:34] immobilize people basically just put up
+[00:19:37] roadblocks for people so instead of
+[00:19:40] having a society where you know we
+[00:19:42] encourage people to do well and succeed
+[00:19:44] and and Thrive right and and create
+[00:19:46] abundance like the how we are as
+[00:19:48] creators I believe that's how we
+[00:19:50] naturally are but our system just
+[00:19:52] continuously throttles us and throttles
+[00:19:55] our human potential and and then
+[00:19:57] degenerates it to a point where you get
+[00:19:59] to say Yar Republic or today for example
+[00:20:02] when I'm sure we'll get into some of
+[00:20:03] that stuff later but um I started to see
+[00:20:06] it on the farming level and there was a
+[00:20:08] trip in 20 what was it uh 2016 I was do
+[00:20:13] on a Consulting trip I was on Vancouver
+[00:20:15] Island farming Consulting and I was um
+[00:20:19] sitting around with a group of farmers
+[00:20:20] in the area and it was sort of just like
+[00:20:22] a round table that the people that I was
+[00:20:24] working for uh invited me to come and
+[00:20:27] sit and listen to these farmers and and
+[00:20:29] help and just try to understand what's
+[00:20:30] going on with the agricultural land
+[00:20:32] commission which is this sort of
+[00:20:35] marxist land grab strategy from the NDP
+[00:20:38] that was put in in the 70s um it's just
+[00:20:41] a way of collectivizing land and
+[00:20:43] immobilizing people in a in a real broad
+[00:20:44] sense but I went there to listen to
+[00:20:46] these guys and I just they're all
+[00:20:49] telling me these stories every single
+[00:20:51] one of these far there was nine
+[00:20:52] different people nine different families
+[00:20:55] and um all their stories were the same
+[00:20:58] they had a family farm and they just
+[00:21:01] wanted to live on their land and and and
+[00:21:05] they wanted to retire on their land
+[00:21:07] build a secondary home so the
+[00:21:09] grandparents can move into the smaller
+[00:21:11] home and then the children can move into
+[00:21:14] the family home with their kids like
+[00:21:16] what an idea right what a beautiful
+[00:21:18] thing but what a Nightmare in terms of
+[00:21:21] policy and these policies continuously
+[00:21:24] would grind families and farmers and and
+[00:21:28] split them up so essentially what was
+[00:21:30] happening on the localized level was the
+[00:21:33] was the degradation of the Family Farm
+[00:21:36] And if you've ever listen to anybody
+[00:21:37] like Joel Salon who's who's a friend of
+[00:21:38] mine uh and read any of his books he's a
+[00:21:41] prolific author he's been talking about
+[00:21:42] this for a long time but the thing that
+[00:21:44] I really started to see in my Consulting
+[00:21:45] is that I saw it everywhere in every
+[00:21:48] country and uh in every Western Country
+[00:21:51] at least and I started to get really
+[00:21:53] pissed and I went home after that trip
+[00:21:55] and I read the agricultural land act
+[00:21:57] which is the act for the agricultural
+[00:21:59] land commission and it's just a bunch of
+[00:22:01] word solid legal ease but I immediately
+[00:22:03] started asking questions because when I
+[00:22:05] looked in the definitions there would be
+[00:22:07] like um a definition of a person in
+[00:22:10] their definitions in this document says
+[00:22:12] includes a first nation's government and
+[00:22:14] I'm sitting there going what the hell
+[00:22:16] that doesn't make any sense because if
+[00:22:17] you know legales the word includes in
+[00:22:19] legales doesn't mean what social justice
+[00:22:21] Warriors say it means includes in legal
+[00:22:24] ease means the inclusion of one is the
+[00:22:26] exclusion of everything else so when you
+[00:22:28] see in legal language that says so and
+[00:22:30] so um is is included and it'll say
+[00:22:35] something that's all it's included
+[00:22:36] unless it says included but not limited
+[00:22:38] to which is often what they'll use in
+[00:22:39] contracts and stuff like that but
+[00:22:41] includes in legal language means that
+[00:22:42] and only that like so I I started then
+[00:22:45] it l me on this this this Rabbit Trail
+[00:22:47] where I started to be get get really
+[00:22:49] obsessed with reading legal documents
+[00:22:50] because I found myself laughing every
+[00:22:53] time I'd go into the definitions I'd be
+[00:22:55] like you've got to be [ __ ] kidding me
+[00:22:56] this is what this means uh of Canada for
+[00:22:59] example in the interpretations act says
+[00:23:02] for greater certainty Canada includes
+[00:23:04] the Territorial and internal Waters in
+[00:23:06] and around the land mass NOS Canada
+[00:23:07] something like that and and you're just
+[00:23:09] going what and then and then you start
+[00:23:11] looking up the definition of person a
+[00:23:13] person's a corporation blah blah blah
+[00:23:15] you go through all this legal stuff and
+[00:23:16] you find there's just all this weird
+[00:23:21] stuff that doesn't make sense and to
+[00:23:23] make a real long story short on this
+[00:23:25] legal Journey what I found is that all
+[00:23:29] of those inconsistencies that we find
+[00:23:31] are actually little bits of Remedy and I
+[00:23:35] believe there is something on a macro
+[00:23:38] level I'm going to get a little bit
+[00:23:39] esoteric here so take it for what it's
+[00:23:41] worth but I think your space will will
+[00:23:43] dig it is that on a macro level what's
+[00:23:46] has really happened in the world is that
+[00:23:49] we live in a dichotomy where you have
+[00:23:52] the World created by God and is as as
+[00:23:57] that world is embodied in law in the
+[00:23:59] western world it's through the King
+[00:24:01] James Bible and that's why there's still
+[00:24:02] a Bible in every court today for the
+[00:24:04] most part in Western
+[00:24:05] countries and then so that's the world
+[00:24:07] of God the the the world that God
+[00:24:10] created for man to have dominion over
+[00:24:14] but we have this inverted side of it
+[00:24:16] which is the legal side of it which is I
+[00:24:20] believe the devil's realm which is the
+[00:24:23] administrative system of the state and
+[00:24:25] the state basically being the paper
+[00:24:28] world that all comes down from the
+[00:24:31] Vatican through the city of London and
+[00:24:33] then it's it's policed through
+[00:24:35] Washington DC and so on a legal the
+[00:24:39] legal World The Matrix if you will is
+[00:24:42] the world of paper it's your paper
+[00:24:44] against my paper it's the all caps name
+[00:24:46] it's the registration number it's the
+[00:24:48] securitization it's the bond it's the
+[00:24:50] trust it's the agent it's the trustee
+[00:24:53] all of these things and and that's and
+[00:24:56] that's the world that we're kind of
+[00:24:57] stuck in but the thing is is that God
+[00:25:02] doesn't we don't have to stay in that
+[00:25:04] world per se we can walk out anytime but
+[00:25:08] there's a reason to stay in it sometimes
+[00:25:10] and mostly that comes down to
+[00:25:11] convenience because this world of
+[00:25:13] convenience it's all based on money has
+[00:25:14] been created for us and we can use that
+[00:25:17] to our advantage or we can just let it
+[00:25:20] railroad us and and my opinion is is
+[00:25:22] that that they're just going to they
+[00:25:24] just want to Railroad so I'm kind of I
+[00:25:26] kind of railroad my my story bit there
+[00:25:28] let's kind of go back to my journey here
+[00:25:29] with this so I started just reading
+[00:25:32] legal language like crazy and in 2017 I
+[00:25:36] was tested I'm just going to take a
+[00:25:37] quick sip of water
+[00:25:39] here I was tested and I was I was at the
+[00:25:43] height of my farming career my farm was
+[00:25:44] doing very well I had one and a half
+[00:25:46] full-time employees and for a small farm
+[00:25:48] like mine an urban farm it's a it it was
+[00:25:50] a really great thing business was great
+[00:25:51] I wrote a book about it you can check it
+[00:25:53] out it's called the Urban Farmer um
+[00:25:55] really profitable small business that
+[00:25:57] was easy to run and and and didn't take
+[00:25:59] a ton of time from my life but uh the
+[00:26:01] government came after me so the Canadian
+[00:26:03] food inspection agency came after me and
+[00:26:06] this is the only remedy story I tell
+[00:26:08] publicly but I'm going to tell because
+[00:26:09] it it really takes you into this journey
+[00:26:12] that I've that I've begun that we're
+[00:26:14] going to go into and share some bigger
+[00:26:15] ideas I have um but it gets us there so
+[00:26:18] they sent me this letter saying you need
+[00:26:20] to do XYZ because article this says this
+[00:26:24] and article that says that and that's
+[00:26:26] really all you need to know and I said
+[00:26:29] okay well I'm not going to sit over and
+[00:26:30] roll I'm not going to roll over on this
+[00:26:32] one I'm just GNA I'm just going to ask
+[00:26:34] some questions because at the end of the
+[00:26:36] day they're sending me a piece of paper
+[00:26:38] that wants me to do something and if um
+[00:26:43] if what I do fails well then all I have
+[00:26:45] to do is what I had to do to begin with
+[00:26:47] was to do the thing they want me to do
+[00:26:49] and that I really had no downside and so
+[00:26:50] I kind of kind of dropped my fear from
+[00:26:52] it though I'll tell you I did have a bit
+[00:26:53] of fear I won't I won't deny that so I
+[00:26:56] responded in a letter and I basically
+[00:26:57] just asked some three things now three
+[00:26:59] things of these aren't all that
+[00:27:01] important but they're funny and they're
+[00:27:02] interesting if you understand a little
+[00:27:03] bit about Canadian law so the first
+[00:27:05] thing I said is uh I'd be happy to um
+[00:27:08] they they what they did is they wanted
+[00:27:10] me to they wanted to do an inspection on
+[00:27:11] my farm at this date and according to
+[00:27:14] article this and this and this I have to
+[00:27:16] do that so what I did was is called a
+[00:27:19] conditional Acceptance in law and this
+[00:27:21] goes into a way bigger conversation
+[00:27:23] about ways you communicate with the
+[00:27:25] state in in legal writing and all that
+[00:27:27] but this was called the conditional
+[00:27:29] acceptance and basically what I did is I
+[00:27:31] accepted their offer for inspection
+[00:27:34] because that's what it is in The Matrix
+[00:27:36] is just corporations it's all
+[00:27:37] corporations doing business and
+[00:27:38] everything has to be on consent and they
+[00:27:40] they ultimately they need your signature
+[00:27:42] or written consent either tedly or
+[00:27:44] written to to do something unless it's
+[00:27:47] criminal or something like that and you
+[00:27:49] can get into specifics on that as well
+[00:27:50] but more or less that's what they need
+[00:27:52] so I asked for three things I said I'd
+[00:27:54] be happy to have you to do this
+[00:27:56] inspection at this date upon these three
+[00:27:58] conditions I said the first condition is
+[00:28:00] I want a copy of the act that shows me
+[00:28:04] uh that the the act the ACT had been
+[00:28:06] granted Royal ascent and now that's a
+[00:28:08] thing in Canadian history that with the
+[00:28:11] lieutenant Governors and the governor
+[00:28:12] general and the way acts and bills are
+[00:28:13] passed in the House of Commons they have
+[00:28:15] to get what's called royal ascent and it
+[00:28:17] used to be done with a signature from
+[00:28:19] the um governor general or lieutenant
+[00:28:22] governor or originally the queen but the
+[00:28:24] governor general lieutenant governor are
+[00:28:25] the authorities of the queen in Canada
+[00:28:27] and they have the sign in Authority but
+[00:28:29] after the statute of
+[00:28:31] Westminster they stopped doing it in
+[00:28:33] Canada and the reason is is because the
+[00:28:35] statute of Westminster and go look it up
+[00:28:37] and go read it was the end of the
+[00:28:38] Dominion and and what we have in Canada
+[00:28:40] now is just a deao corporate State there
+[00:28:42] has no it actually no real ties to the
+[00:28:44] the monarchy at all except just money
+[00:28:47] and appearance uh Canada has the full
+[00:28:50] authority to just end that at any moment
+[00:28:53] but it's it's held there in an
+[00:28:54] appearance it's just a big dog and pony
+[00:28:56] show so I asked for that and they said
+[00:28:58] said secondly I said I want a copy of
+[00:28:59] her oath to her majesty and you and that
+[00:29:01] you promis to operate in good faith and
+[00:29:03] then I said thirdly I want $250 an hour
+[00:29:04] for my time and I said and you can
+[00:29:06] compensate my staff for being available
+[00:29:08] we'll make uh Sops for you available and
+[00:29:10] such and so this guy came back at me
+[00:29:12] this bureaucrat and this guy's head was
+[00:29:14] spinning and he wrote me a a response
+[00:29:17] that was like pages long about oh well
+[00:29:20] this and this and this and this and all
+[00:29:22] I did at that point and he basically
+[00:29:24] said sorry I can't give you what you
+[00:29:26] need to to make a long story short we
+[00:29:28] unfortunately we don't have a budget
+[00:29:30] there is no there is no certified true
+[00:29:31] copy and I don't have an oath and so I
+[00:29:34] basically just walked away and what
+[00:29:36] happened in what happened with that
+[00:29:38] legally and it's taken me years to to
+[00:29:40] unwind this and what what actually
+[00:29:42] happened is that
+[00:29:46] um he gave me an offer and he it's the
+[00:29:51] law is like a court uh imagine a
+[00:29:53] basketball court or a court of law in a
+[00:29:55] way they're the same things is that the
+[00:29:57] balls in my court I write some paper and
+[00:29:59] then I I ceue it up to you now it's in
+[00:30:01] your court and then you got to ceue it
+[00:30:02] back up to me until one of us is in
+[00:30:06] dishonor and what happened was I put him
+[00:30:09] in he put himself in dishonor by not
+[00:30:11] accepting my offer because I accepted
+[00:30:13] his offer but then he didn't accept my
+[00:30:16] offer which was conditional to his and
+[00:30:18] so he was in default and so he basically
+[00:30:21] disappeared and and and that was a huge
+[00:30:25] moment for me I I will be honest for six
+[00:30:26] months after it I didn't sleep much but
+[00:30:28] they never came back to me and ever
+[00:30:30] since then I've realized this whole
+[00:30:32] system is this this big dog and pony
+[00:30:34] show of words and some these words have
+[00:30:38] power there's no question about it uh in
+[00:30:40] 2014 I did a what was called a notice of
+[00:30:42] liability this is before this one I just
+[00:30:44] explained 2014 I did this thing with a
+[00:30:46] guy named Cal Washington and we sent a
+[00:30:48] notice of liability to the CEO of foris
+[00:30:50] which is the big Energy company in
+[00:30:52] British Columbia and they were trying to
+[00:30:54] put smart meters on everybody's house we
+[00:30:55] had 200 people send registered mail to
+[00:30:57] this guy
+[00:30:58] and in 24 hours he resigned okay it
+[00:31:01] didn't end the smart meter thing but I
+[00:31:04] did see at that moment the power of
+[00:31:06] paper and it kind of blew my mind and so
+[00:31:09] ever since then I've been on this
+[00:31:10] journey and after Co I definitely got
+[00:31:12] but during Co I got pulled more into it
+[00:31:15] and in the last year I've been pulled a
+[00:31:17] lot more into it where I'm actually just
+[00:31:19] kind of working as a cowboy lawyer in a
+[00:31:21] way who just who just basically solves
+[00:31:24] problems on an individual basis and I
+[00:31:25] focus on just you know some real weak
+[00:31:28] links in people's um experience in life
+[00:31:31] and basically you know what are the
+[00:31:33] things that are causing you the most
+[00:31:33] amount of friction and I and I just
+[00:31:35] address those things I'm not like a
+[00:31:37] lawyer in any traditional sense
+[00:31:38] whatsoever I what I tell people is I'm a
+[00:31:40] conspiracy theorist with 25 years of
+[00:31:42] experience and that's it and I've read
+[00:31:45] some law but anyways on this
+[00:31:48] journey I have been learning a lot of
+[00:31:51] things about the law and one thing that
+[00:31:54] is probably the biggest thing that is
+[00:31:57] the most empowering to people um is that
+[00:32:01] everything needs your
+[00:32:02] consent and if you remember during the
+[00:32:05] covid
+[00:32:06] scam um the things that were done if you
+[00:32:09] were paying attention to the media
+[00:32:11] around the world and you were listening
+[00:32:13] to what was going on in in countries
+[00:32:15] here and there it was all consent and
+[00:32:20] there was and and and you know what I
+[00:32:21] can't say I won't say that it's all
+[00:32:22] consent because some might come back and
+[00:32:23] me say well in this place and this place
+[00:32:25] it wasn't okay maybe but by and large in
+[00:32:27] the Western World they gave us notice on
+[00:32:30] everything they were going to do and
+[00:32:31] they often put the remedies on the first
+[00:32:33] page of the Mandate so for example the
+[00:32:35] BC mask mandate that came out uh the
+[00:32:39] media did a really um sneaky thing and
+[00:32:42] they still do this all the time is the
+[00:32:44] media obis skates what the law says so
+[00:32:47] there's so during covid it was all these
+[00:32:50] these Health authorities and the
+[00:32:52] government who aren't elected come out
+[00:32:53] and say all this stuff and then the
+[00:32:54] media kind of spins it and when the BC
+[00:32:57] mask mandate came came out it said you
+[00:33:00] got to wear a mask for all the same
+[00:33:01] reasons everybody else said it but right
+[00:33:03] in article 4 it said right in the first
+[00:33:05] page it said if you have a medical
+[00:33:07] exemption you don't have to wear a mask
+[00:33:09] full stop it didn't say you need to get
+[00:33:11] a doctor's note blah blah blah so point
+[00:33:14] in point here is that the remedy was
+[00:33:16] right at the front door it's just that
+[00:33:18] nobody [ __ ] reads the law nobody
+[00:33:22] understands anything about it like by
+[00:33:24] and large I would say easily 99% of
+[00:33:27] people
+[00:33:28] uh know very much about the law at all
+[00:33:30] and maybe like you know there's 10% of
+[00:33:32] people that are somewhat educated that
+[00:33:34] might know more than the rest but when
+[00:33:36] it comes to the real [ __ ] that really
+[00:33:38] delivers for people that solves the
+[00:33:40] problem the remedy is as I call it that
+[00:33:44] comes from knowing this [ __ ] and there
+[00:33:48] are sort of three things that I've
+[00:33:51] identified in remedy on on on how we get
+[00:33:55] remedy in the law and I'll just kind of
+[00:33:57] talk them broadly and then we can get
+[00:33:59] into this other stuff and I get more
+[00:34:00] specific um but there is uh jurisdiction
+[00:34:05] so jurisdiction can get you out of
+[00:34:09] something if the act that somebody's
+[00:34:12] coming after you for so say some uh
+[00:34:14] County or municipality is coming at you
+[00:34:17] for article this because you put you you
+[00:34:19] didn't uh get a building permit or
+[00:34:21] whatever it is um if you find a law
+[00:34:26] above that so in law there's stages of
+[00:34:29] jurisdictions right so say at the bottom
+[00:34:31] we have corporate law Tor law contract
+[00:34:33] law just basic law for
+[00:34:35] companies stuff like that then you have
+[00:34:37] municipalities then you have state or
+[00:34:39] provincial then you have Federal then
+[00:34:41] you have international and so on and so
+[00:34:42] forth then you have courts of appeals
+[00:34:44] and and all that is that if you can find
+[00:34:46] a statute in a higher jurisdiction that
+[00:34:49] makes a lower jurisdictional statute
+[00:34:50] repugnant to it it's null and void but
+[00:34:53] here's the catch only if you claim it
+[00:34:56] remedy isn't there to be just put out
+[00:34:59] for you hey guys here's all the answers
+[00:35:00] and the keys to the kingdom have at it
+[00:35:02] doesn't work that way you have to claim
+[00:35:04] it and so one thing I say is the only
+[00:35:05] Equitable rights you have in law are the
+[00:35:07] ones that you claim and so so there's
+[00:35:09] jurisdiction the second one is principal
+[00:35:12] and with principle that means that
+[00:35:15] there's a loophole in the Articles
+[00:35:17] somewhere that gets you
+[00:35:19] through something like for example
+[00:35:22] article four the MK mandate remedy right
+[00:35:24] there boom just right in the dirt right
+[00:35:25] in the Matrix just give me the remedy
+[00:35:27] and then the third thing is money where
+[00:35:30] if all contracts come down to consent
+[00:35:33] there has to be fundamental compensation
+[00:35:36] for work and we can look we're going to
+[00:35:38] look at some articles uh in the iccpr
+[00:35:42] that kind of explain that that you can't
+[00:35:44] just ask somebody to perform performance
+[00:35:46] requires something so with those three
+[00:35:49] things we can do a lot in law so that
+[00:35:52] kind of brings me up to where I want to
+[00:35:54] start talking about some ideas that I
+[00:35:56] have um but uh just kind of checking in
+[00:35:59] with you Ian how are we
+[00:36:02] doing I mean I think you're doing
+[00:36:05] fantastic and this this approach that
+[00:36:07] you're taking I I think is so
+[00:36:09] fascinating Curtis because this this
+[00:36:10] idea of consent and you're exactly right
+[00:36:13] like the consent of the people whether
+[00:36:15] it's voting in an election that may or
+[00:36:17] may not be fraudulent or Faked or staged
+[00:36:20] whatever you want to call it might be
+[00:36:21] theater um or whether it was the
+[00:36:23] situation with covid I mean every
+[00:36:25] individual that got one of the Jaz
+[00:36:28] uh they they went into a clinic they
+[00:36:30] signed a piece of paper that said I
+[00:36:32] hereby sign away all my rights to sue
+[00:36:35] the manufacture of this vaccine the
+[00:36:37] administrator of this vaccine uh the
+[00:36:39] clinic that is issuing the vaccine Etc
+[00:36:41] everybody just agreed to those rules
+[00:36:44] before they could inject anything into
+[00:36:45] your arm and the wildest part about it
+[00:36:48] is and and I saw this firstand I I I
+[00:36:50] didn't believe it uh but the any drug
+[00:36:54] you can go into any pharmacy and you can
+[00:36:56] get any over the counter prescription
+[00:36:58] they will give you 15 pages of all sorts
+[00:37:02] of of ingredients for it of of um
+[00:37:06] potential side effects of of whatever
+[00:37:08] they're giving you of the the way in
+[00:37:10] which you should take those things that
+[00:37:12] they're giving you Etc when you went and
+[00:37:14] asked for those for the covid vaccine it
+[00:37:16] was literally blank pieces of paper yes
+[00:37:20] exactly the document that you could sign
+[00:37:22] your name next to saying yep put this
+[00:37:24] inside of me and I hereby give away any
+[00:37:26] rights to sue you for whatever goes
+[00:37:28] wrong in the process and and so that
+[00:37:30] idea of consent I think is extremely
+[00:37:32] important and essentially everybody
+[00:37:35] every day whether it's paying your taxes
+[00:37:37] or all these other things we are
+[00:37:38] consenting to this tyranny that is
+[00:37:41] oppressing everybody and so where you're
+[00:37:42] going to go with that consent how it can
+[00:37:44] be potentially removed or or you know
+[00:37:47] taken back and then what could it could
+[00:37:49] be replaced with a very curious St
+[00:37:50] you're going with this yeah yeah TR real
+[00:37:53] quickly also truth teller just to get
+[00:37:55] you involved uh in the mix any initial
+[00:37:57] thoughts on kind of the way that Curtis
+[00:37:58] has walked through this so
+[00:38:01] articulately no I'm looking forward to
+[00:38:03] hearing more about how he's able to gain
+[00:38:06] his uh well not just Financial Freedom
+[00:38:08] but you know autonomy from the current
+[00:38:11] establishment and systems in place that
+[00:38:13] essentially impede your ability to
+[00:38:16] control your own destiny and what how it
+[00:38:17] is you want to lead your life and now
+[00:38:19] he's managing it with wife and kids
+[00:38:21] managing a business guess he set up his
+[00:38:24] own energy grid as well his own food
+[00:38:26] supply so he's prepared you I guess he's
+[00:38:29] living in a rural area too so he's
+[00:38:31] prepared in the events of well God
+[00:38:34] forbid that's a war against good Evil
+[00:38:36] apocalypse or whatever it is the powers
+[00:38:38] that we have planned for us that we're
+[00:38:40] not aware of I guess this way if there
+[00:38:42] is another scam demic which he alluded
+[00:38:44] to he can avoid having to you know be
+[00:38:47] subjected to possible lockdowns and also
+[00:38:51] well mandatory javs which obviously are
+[00:38:54] violate informed consent laws which I
+[00:38:56] think he's quite familiar with because
+[00:38:57] that's believe the law of the landing
+[00:38:59] Canada there that you know they do have
+[00:39:01] to provide informed consent before they
+[00:39:03] can force you to take a job even though
+[00:39:05] not they sort of backtrack backtracked
+[00:39:07] back pill from that and they blamed
+[00:39:09] those who took the jab and injured
+[00:39:10] themselves it was their choice when in
+[00:39:13] fact it wasn't a choice really because
+[00:39:14] you have to essentially decide between
+[00:39:16] keeping your job staying employed and
+[00:39:18] getting jobs so couldn't have it both
+[00:39:21] ways yeah for many because 90% of people
+[00:39:23] are employees right it's about less than
+[00:39:25] 10% they can you know
+[00:39:28] have the liberty of deciding but no I've
+[00:39:29] been enjoying the talk so far and uh and
+[00:39:31] we're just getting started here and
+[00:39:33] Curtis has spent many years I guess
+[00:39:35] getting to the stage that he's at so
+[00:39:37] he's got some incredible wisdom to share
+[00:39:39] so it should be a great talk thanks uh
+[00:39:41] for hosting the space and look forward
+[00:39:42] to more ctis thanks truth of course my
+[00:39:45] friend and Stephanie just wanted to call
+[00:39:46] out I I see you down there we'll
+[00:39:47] definitely go you first when we go to
+[00:39:48] the Q&A but we'll save that portion for
+[00:39:50] for after Curtis walks through all this
+[00:39:52] I just want to let you know yeah we'll
+[00:39:54] be a bit um hey hey Ian it's kind of
+[00:39:57] hard for me with all that I'm doing to
+[00:40:00] share stuff in the nest but would you
+[00:40:02] mind if I just could I DM you this and
+[00:40:06] then could you I just sent you a
+[00:40:07] screenshot of article one of the iccpr
+[00:40:10] would you mind throwing that in the nest
+[00:40:12] while I kind of talk through stuff
+[00:40:13] because it's so hard for me to multitask
+[00:40:15] and I'll do that like I I'll just
+[00:40:17] basically drag screenshots uh into our
+[00:40:21] um messages and you could just could you
+[00:40:23] just put them in the
+[00:40:25] nest I sure will and just keep sending
+[00:40:27] them as uh as messages as long as it's
+[00:40:29] not like a link or something to a yeah
+[00:40:30] no it won't be link it'll just be
+[00:40:31] screenshots that I just drag in there
+[00:40:33] basically like slides and what just put
+[00:40:35] them up
+[00:40:36] there cool so um I I wantan to I want to
+[00:40:41] Ian's gonna pull this up in in the nest
+[00:40:42] but I want to point to a document called
+[00:40:46] the iccpr this is called the
+[00:40:48] international Covenant on civil and
+[00:40:50] political rights and this document is
+[00:40:55] almost the same as the United Nations
+[00:40:58] human rights declaration it's almost the
+[00:41:00] same and some of the articles are
+[00:41:02] exactly the same um and and the un uh
+[00:41:06] human rights declaration is a good one
+[00:41:07] as well but I've been you I I like this
+[00:41:10] one um because it is a bit more specific
+[00:41:15] and so if we look at so so what what you
+[00:41:17] got to understand about laws we talked
+[00:41:19] about jurisdiction and jurisdictions go
+[00:41:23] down from International to local and so
+[00:41:28] so international law is actually the as
+[00:41:31] far as the Matrix is concerned
+[00:41:33] international law is at the top of the
+[00:41:35] heat Heap there are things above that no
+[00:41:38] question and I don't know what all of
+[00:41:39] them are this this stuff can get really
+[00:41:41] [ __ ]
+[00:41:42] esoteric and it can really actually lead
+[00:41:44] to really dark places and how it all
+[00:41:46] links together but I try to just come at
+[00:41:49] all this stuff from a real Layman's
+[00:41:51] perspective just like sort of as as I am
+[00:41:53] a farmer and an entrepreneur just kind
+[00:41:55] of thinking about things like you know
+[00:41:57] what do I got to do to get this thing
+[00:41:58] done you know like I got I got to put
+[00:42:00] this this Implement on my tractor and
+[00:42:02] get out there and do this thing in the
+[00:42:03] field you know like I think about things
+[00:42:04] that way and because I've done so many
+[00:42:07] so much Consulting for so many years
+[00:42:09] with Farmers it kind of just BR that
+[00:42:12] that attitude came into my legal and
+[00:42:14] lawful Journey but um back to
+[00:42:17] jurisdiction is that this this this
+[00:42:19] document the iccpr the international
+[00:42:22] Covenant on civil and political rights
+[00:42:24] has been signed on by every Western
+[00:42:26] nation that includes the United States
+[00:42:28] that's Canada like every Western
+[00:42:30] European country most of the major
+[00:42:32] countries in the world have signed on to
+[00:42:34] this now what that means is that that is
+[00:42:39] that is the highest law in the land
+[00:42:41] because it's a treaty so you have
+[00:42:42] treaties and you have federal laws state
+[00:42:44] laws and so on and so forth treaties are
+[00:42:45] the most Superior laws so if if if a
+[00:42:48] country is in violation of a treaty that
+[00:42:51] country can actually be held in an
+[00:42:53] international court now I'm not going to
+[00:42:55] sit here and and and and and say the
+[00:42:58] courts are this that and the other and
+[00:43:00] they're all great that that's not the
+[00:43:02] case at all um my my my way in law has
+[00:43:06] has never been to just go and fight in
+[00:43:08] court that's a that's the judges are
+[00:43:11] corrupt they're mostly Freemasons you
+[00:43:12] know there's there's all kinds of stuff
+[00:43:14] to it but it's to just win in the
+[00:43:16] paperwork in that there's kind of this
+[00:43:19] this analogy that I use in law is like
+[00:43:21] imagine you're in a high school locker
+[00:43:24] room and you're you're a teenage boy
+[00:43:26] you're 13 years old old like grade grade
+[00:43:28] eight or nine and you're just you just
+[00:43:30] want to go along to get along but the
+[00:43:32] the high school Alpha bully who's
+[00:43:34] probably abused by his father comes into
+[00:43:36] the change room and he's [ __ ]
+[00:43:37] smacking everybody in the side of the
+[00:43:39] head and the the thing with the bully
+[00:43:42] because I I've there was a period of
+[00:43:44] time in my life when I was a bully and
+[00:43:45] then I was there was a period of time
+[00:43:46] where I was bullied and so I'd kind of
+[00:43:47] seen it on both sides but a bully is
+[00:43:50] really just looking for a victim bullies
+[00:43:51] aren't really looking for a fight and
+[00:43:54] that's actually the same as the state
+[00:43:56] byy and large
+[00:43:57] though sometimes the state will want to
+[00:43:58] fight no question but by and large they
+[00:44:01] just want you to roll over and so the
+[00:44:03] bully's coming in the change room and
+[00:44:04] he's he's smacking all these guys nuts
+[00:44:07] he's like flicking their nuts he's
+[00:44:08] [ __ ] hitting them in the back of the
+[00:44:09] head whatever teenage bullies would do
+[00:44:11] back in those days and when he comes to
+[00:44:14] you instead of just taking it you
+[00:44:16] [ __ ] Hammer him across the head as
+[00:44:18] hard as you can and the he's completely
+[00:44:21] flabbergasted and stunned and I know a
+[00:44:24] lot of young men that had this exact
+[00:44:25] same experience in school and that bull
+[00:44:27] never touches you again so that is to
+[00:44:29] set up this article in the iccpr this is
+[00:44:32] what this kind of stuff does if you can
+[00:44:35] take it to them and call them on it and
+[00:44:39] and I'm not going to get into too many
+[00:44:41] specific I don't want to get into any
+[00:44:42] specific remedies in this discussion
+[00:44:45] tonight because it remedy is so powerful
+[00:44:49] that it actually doesn't serve most
+[00:44:50] people because most people won't benefit
+[00:44:51] from it anyways but if we [ __ ] these
+[00:44:54] things up they can change for us cuz
+[00:44:56] they can change laws so I won't get into
+[00:44:58] specific remedies but I'm going to talk
+[00:44:59] about things in a broad enough way that
+[00:45:01] I think it'll be it'll be obvious kind
+[00:45:02] of where things can go with this but so
+[00:45:05] we look at article one in the nest there
+[00:45:07] and again this is of the iccpr this this
+[00:45:10] document is higher than any federal
+[00:45:12] document in the United States or Canada
+[00:45:15] okay and they both signed on to this so
+[00:45:16] article one says all and this this
+[00:45:18] [ __ ] article is article one for a
+[00:45:20] reason because this says everything
+[00:45:23] about the way things are in The Matrix
+[00:45:25] okay listen and in legal language words
+[00:45:28] are very specific All Peoples have the
+[00:45:31] right of self-determination period okay
+[00:45:34] that sentence on alone is significantly
+[00:45:36] powerful by virtue of that right they
+[00:45:39] freely determine their political status
+[00:45:42] and freely pursue their economic social
+[00:45:46] and cultural development period that
+[00:45:49] article alone almost says everything you
+[00:45:52] need to know about your remedy is that
+[00:45:55] it's almost all right there yes it gets
+[00:45:57] more specific and we'll look at some
+[00:45:58] other articles but this article alone we
+[00:46:02] have the right to self-determination
+[00:46:04] what do you think 1776 was that was
+[00:46:08] exactly self-determination now the iccpr
+[00:46:10] wasn't written then this the iccpr came
+[00:46:13] after the so-called revolution in the
+[00:46:15] United States but what in 1776 what
+[00:46:18] essentially was happening is people in
+[00:46:21] the United States of America not the
+[00:46:23] United States as the corporate fiction
+[00:46:24] in Washington DC but in the land of the
+[00:46:27] many states of America said we've had
+[00:46:30] enough with these British [ __ ] take
+[00:46:32] controlling our [ __ ] our resources we
+[00:46:35] want to we want to start our own bank
+[00:46:36] and print our own money and lo and
+[00:46:37] behold big big scop that people in your
+[00:46:40] spaces are very familiar with um but it
+[00:46:44] starts with something like that and and
+[00:46:47] where I'm going to go with a lot of the
+[00:46:48] stuff because we're going to look at
+[00:46:49] some things that I've written and I I
+[00:46:51] don't even spend that much time on the
+[00:46:53] iccpr but we're going to look at things
+[00:46:54] that I've written based on what out
+[00:46:57] there and and and newer things but the
+[00:47:00] fact that we have the right to
+[00:47:02] self-determination says everything you
+[00:47:04] need to know okay we could go down
+[00:47:06] deeper on this and maybe we will in the
+[00:47:08] conversation um but that alone says that
+[00:47:11] we have the right and and you'll notice
+[00:47:13] this says All Peoples have the right so
+[00:47:16] all peoples is very specific it's not
+[00:47:18] all persons all residents all citizens
+[00:47:21] right uh it's all peoples meaning all
+[00:47:24] the people in a geographical area and
+[00:47:27] where I want to go with this as you know
+[00:47:29] a guy who's an off-grid Homesteader who
+[00:47:31] lives in a very rural area um you know
+[00:47:34] I'm I'm very set up as far as you know
+[00:47:37] the the the [ __ ] hitting the fan if you
+[00:47:38] will but my context becomes a little
+[00:47:41] different out here because my what I
+[00:47:44] need out here is Resources with people
+[00:47:47] we're lacking that in a rural area
+[00:47:49] whereas in in a metropolitan area you
+[00:47:51] have a lot of that but it's also one of
+[00:47:53] these double-edged swords where people
+[00:47:56] and many people can be your greatest
+[00:47:58] resource or they can be your greatest
+[00:47:59] liability because if you're say you know
+[00:48:02] it won't be a shocker to say it to this
+[00:48:04] your audience but if you're a white guy
+[00:48:07] um living in Atlanta Georgia you know
+[00:48:10] you're
+[00:48:11] not you're not as as good off as far as
+[00:48:15] crime being done to you as certain other
+[00:48:17] places in the world that are maybe like
+[00:48:19] say in Idaho for example um so people
+[00:48:22] can be your your biggest asset but they
+[00:48:24] can also be your biggest liability so
+[00:48:26] one I think needs to happen with people
+[00:48:29] just like we did in 1776 or attempted to
+[00:48:33] is we need to separate ourselves from
+[00:48:36] the state through
+[00:48:39] self-determination through people coming
+[00:48:41] together and basically saying instead of
+[00:48:44] instead of trying to change say let's
+[00:48:47] say in in in imagining we're America
+[00:48:49] trying to separate from the Brits is is
+[00:48:53] um instead of trying to win an election
+[00:48:57] in their House of
+[00:48:59] Commons they just separated by a
+[00:49:01] declaration of independence and saying
+[00:49:03] we're done that we can essentially do
+[00:49:06] the same thing there's no reason we
+[00:49:08] can't people live in geographical
+[00:49:11] regions and we live if you're in North
+[00:49:14] America we have a ton of space despite
+[00:49:16] the amount of of migrants being dumped
+[00:49:18] into this country uh into both countries
+[00:49:20] Canada and the US we still have a ton of
+[00:49:22] space people can move in the United
+[00:49:25] States you still have the freedom to
+[00:49:26] move around and I don't think you'll
+[00:49:28] ever lose that freedom but they'll make
+[00:49:29] it economically unsustainable in some
+[00:49:31] ways but people can move so with that
+[00:49:34] what I think is a is a big solution for
+[00:49:36] people is to start getting to
+[00:49:40] geographical regions and and
+[00:49:43] writing a declaration of independence a
+[00:49:46] sort of a constitution and a Bill of
+[00:49:49] Rights and the reason I'm not suggesting
+[00:49:51] that we do this through elections is
+[00:49:53] that I think you can all see
+[00:49:56] especially your audience Ian or anybody
+[00:49:58] who follows truth or wolf or any of the
+[00:50:01] guys that are on your regular spaces um
+[00:50:04] the Zionist uh Jewish establishment has
+[00:50:08] complete control and actually that might
+[00:50:10] get me kicked off YouTube we'll see
+[00:50:13] hasn't yet um has complete control of
+[00:50:17] trump and his administration and and and
+[00:50:20] and and with all this hopes and dreams
+[00:50:22] stuff that's coming down through the
+[00:50:24] rhetoric of Trump and and RFK and Maha
+[00:50:29] and then there's that latest image where
+[00:50:31] they're all eating McDonald's like which
+[00:50:32] mean look to me looks like absolute
+[00:50:34] blatant gaslighting is that this thing's
+[00:50:37] in the bag this thing is in the bag for
+[00:50:39] the establishment and they're just gonna
+[00:50:42] they're just GNA swing it back to the
+[00:50:43] right so we we came out of many years of
+[00:50:46] woke liberal neoliberalism stuff now
+[00:50:50] we're just going to burn the woke stuff
+[00:50:52] as an effigy and it won't make any
+[00:50:54] difference and then we're going to go to
+[00:50:56] right-wing
+[00:50:57] neoconservatism with is just War Mong
+[00:51:00] green and everybody and they're going to
+[00:51:01] Virtue signal about it the whole way
+[00:51:03] because these these people have control
+[00:51:06] of everything and I have a whole other
+[00:51:08] story on on my Awakening to that maybe
+[00:51:11] we can get into it later but I think
+[00:51:13] what we have to realize fundamentally is
+[00:51:16] is people who are created by God and I I
+[00:51:19] really do believe that a belief in God
+[00:51:21] is necessary to to get to take for us to
+[00:51:24] go or we need to go is that you have to
+[00:51:27] have to you have to realize that we are
+[00:51:30] the ones that we've been waiting for
+[00:51:32] that that we are the creations of the
+[00:51:35] Creator and we are the ones that create
+[00:51:38] and all of this establishment all they
+[00:51:41] do to to make a new world order as they
+[00:51:43] have done is they get us to do the work
+[00:51:46] that's how their scam works is they get
+[00:51:48] us to do the work and we do the work
+[00:51:52] either through tcid agreement which
+[00:51:54] means we didn't reply to the letter that
+[00:51:56] said if you don't um agree if you don't
+[00:51:59] reply within 21 days you're going to
+[00:52:01] accept or you accepted it in some way or
+[00:52:04] another we got noticed in public notice
+[00:52:07] we never we never responded we never
+[00:52:09] cared we basically got to the place
+[00:52:11] where we are because people stopped
+[00:52:13] giving a [ __ ] because the corporate
+[00:52:15] establishment made the world so
+[00:52:18] comfortable for us that we've traded all
+[00:52:21] of our rights and responsibilities for
+[00:52:25] privileges and benefits
+[00:52:27] through conveniences and we're out of
+[00:52:29] state now where and this is another
+[00:52:32] reason why I think politics is hopeless
+[00:52:34] is that you might think that you know
+[00:52:37] the rhetoric sounds nice you might think
+[00:52:39] that you know there's going to be some
+[00:52:41] change but then you go to
+[00:52:44] Walmart okay and and you look at the
+[00:52:47] people there and you go holy
+[00:52:50] [ __ ] this is insane a and you could go
+[00:52:54] to any Walmart anywhere and yeah it's
+[00:52:57] going to be a little different in rural
+[00:52:58] Alberta than it is in say Atlanta
+[00:53:00] Georgia a lot different actually but by
+[00:53:04] and large what you find is that the
+[00:53:07] Common Man the common individual in our
+[00:53:10] society is out of shape unhealthy um
+[00:53:14] can't even process thoughts goes along
+[00:53:17] with everything The Establishment wants
+[00:53:18] them to do and you might be able to sway
+[00:53:21] some of them here and there but with
+[00:53:23] great cost with great cost to your
+[00:53:25] reputation with great cost to your
+[00:53:28] economic well-being like we saw during
+[00:53:29] the co scam um that sticking your neck
+[00:53:33] out to wake up the masses isn't really
+[00:53:37] that lucrative when you look at time
+[00:53:40] spent for return it it's it's it's
+[00:53:43] return on investment economically is
+[00:53:45] very poor and so what I say is [ __ ] it
+[00:53:51] you're not g to convince these people of
+[00:53:53] anything what you're better off doing is
+[00:53:57] getting together with other like-minded
+[00:53:59] people who are hardcore who have the
+[00:54:02] same values as you and are actually
+[00:54:04] willing to step forward and form some
+[00:54:07] kind of economic relationship with you
+[00:54:10] and I think this is where the rubber has
+[00:54:13] to meet the road is people have to start
+[00:54:15] coming together geographically you have
+[00:54:18] and that's a tough thing to do because
+[00:54:19] people are like well how do I move and
+[00:54:20] what do I do and there's all kinds of
+[00:54:21] logistics to consider with that but if
+[00:54:24] we don't and we get caught up in these
+[00:54:27] liberal hell holes we will be burnt at
+[00:54:30] the stake now all you have to do is look
+[00:54:33] at history to see how that goes is that
+[00:54:37] in every communistic or uh authoritarian
+[00:54:41] rise to power the people that fled the
+[00:54:44] cities actually did better than the
+[00:54:47] others now people say oh what about the
+[00:54:49] kulacs and all that yeah they did go
+[00:54:50] around and collect a farms and all that
+[00:54:52] but those are even in the farmer farming
+[00:54:54] areas I'm talking about people need to
+[00:54:55] move to rural areas get out of all these
+[00:54:57] types of areas but uh where
+[00:54:59] there's large scale Agriculture and such
+[00:55:02] but people that were outside of it fared
+[00:55:04] better and you know you hear this term
+[00:55:06] white flight and all that and yeah if
+[00:55:10] people don't start getting out of these
+[00:55:11] areas and start having economic
+[00:55:15] relationships with individuals um they
+[00:55:18] can't form an economy of any scale
+[00:55:20] because if you live in an apartment and
+[00:55:23] you don't have any [ __ ] reason to
+[00:55:25] know your neighbors except for maybe the
+[00:55:27] guy who lives across the hall from you
+[00:55:29] because one time your blender broke and
+[00:55:31] you needed to borrow his blender to make
+[00:55:32] some gravy or something you know what I
+[00:55:34] mean you have no reason to know them
+[00:55:36] whereas when you live in a rural area
+[00:55:38] you actually will get to know the people
+[00:55:39] who live closest to you very well
+[00:55:42] because you have a reason to you know if
+[00:55:44] you're in a cold climate um sometimes
+[00:55:46] you're sharing the duties of of managing
+[00:55:48] the snow on the road below like that's
+[00:55:50] what it is up here uh you might trade uh
+[00:55:53] vegetables or eggs with them you might
+[00:55:55] have help a GU get his truck stuck out
+[00:55:57] of the mud you know there's a there's
+[00:55:58] hundreds of reasons that you'll get to
+[00:56:00] know people who live around you in rural
+[00:56:02] areas and that's actually important
+[00:56:04] because if we don't have reasons to have
+[00:56:07] economic relationships with with one
+[00:56:09] another we we we can't really coexist
+[00:56:12] we're just going to be siloed out in
+[00:56:14] these Twitter spaces and and these
+[00:56:16] spaces are good right don't don't get me
+[00:56:18] wrong I'm I'm not saying let's throw the
+[00:56:19] baby out with the bath water but but you
+[00:56:22] need to have reasons
+[00:56:24] to um get together with people and and I
+[00:56:28] think starting to geographically move
+[00:56:31] into places is key like uh and I won't
+[00:56:33] rail on this too much longer and I'll
+[00:56:34] start getting into some of these points
+[00:56:35] that I want to make about things that we
+[00:56:36] need to do but um Ian you had a great
+[00:56:39] space not too long ago and maybe you
+[00:56:41] want to chime in for a second to tell
+[00:56:42] people who that was but you had a guy
+[00:56:45] who had was was going on about ozaria
+[00:56:48] and there's a bunch of people in the
+[00:56:49] Missouri Ozarks and maybe parts of
+[00:56:51] Arkansas that were coming together and
+[00:56:53] and and doing a similar thing do you
+[00:56:54] want to say something about that
+[00:56:57] yeah go back and see if I can't find
+[00:56:59] that space and and put it up into the
+[00:57:01] nest as well um totally it was Texas vet
+[00:57:06] Billy rooper or Tom's I I want to say
+[00:57:09] it's
+[00:57:10] kazari but I think I'm mispronouncing
+[00:57:13] his last name uh but the three of them
+[00:57:15] uh I've done spaces with them
+[00:57:18] collectively and then I've done I think
+[00:57:19] two or three spaces with Tom U and Tom
+[00:57:22] has written multiple books on this
+[00:57:24] subject of kind of the balcan of a
+[00:57:26] future uh United States what it might
+[00:57:29] look like uh between those three
+[00:57:31] individuals they've all got different
+[00:57:33] takes on what that might look like but
+[00:57:35] all of them kind of agree with you that
+[00:57:37] that it seems almost inevitable that
+[00:57:40] there's going to be a break at some
+[00:57:42] point that people are going to move away
+[00:57:44] and as they do they're going to need to
+[00:57:45] figure out how they collectivize uh and
+[00:57:48] normalize this new world outside of of
+[00:57:51] this big machine um and and that's why
+[00:57:54] I'm you know I think all three of them
+[00:57:55] if they were here in this space right
+[00:57:57] now I think they'd be extremely
+[00:57:58] interested in the way that you're
+[00:57:59] approaching you know kind of this like
+[00:58:01] political or ideological embodiment of
+[00:58:03] what what might serve as a framework for
+[00:58:06] what they more described which was kind
+[00:58:08] of the physical manifestation of of what
+[00:58:11] that division might look like totally
+[00:58:14] and and but you know even in US history
+[00:58:17] we've seen bulcan isation right we've
+[00:58:19] seen we've seen groups um uh try to
+[00:58:22] break away uh it happen it's happened
+[00:58:25] many times
+[00:58:26] um even in Canada there's history with
+[00:58:29] that with u the Russian dubor who were
+[00:58:32] Russian uh dissidents who fled Soviet
+[00:58:35] Russia and came to Canada and were
+[00:58:37] granted quarter sections by the
+[00:58:39] government and uh they became just these
+[00:58:41] sort of
+[00:58:42] agrarians um but then eventually didn't
+[00:58:46] want like said were was said to the
+[00:58:48] government well we don't want our kids
+[00:58:49] in your public schools cuz you're
+[00:58:50] indoctrinating them with [ __ ] and
+[00:58:53] they actually rounded these people up
+[00:58:54] and put them in concentration camps uh
+[00:58:57] not so much concentration camp but they
+[00:58:58] rounded up the kids and put them in
+[00:59:00] residential schools and such uh but you
+[00:59:02] don't hear about that because they were
+[00:59:03] white and so it it doesn't suit the
+[00:59:05] political narrative as much to talk
+[00:59:07] about those people but it was
+[00:59:08] essentially the same thing where people
+[00:59:09] were just staking a claim and if you
+[00:59:11] look at some of their history they have
+[00:59:13] all these legal Charters they wrote that
+[00:59:16] say we do not bow to tyrants and stuff
+[00:59:18] and it's [ __ ] badass um but uh
+[00:59:21] anyways we've seen this many times and
+[00:59:24] so what what I'm going to POS here and
+[00:59:27] what you were just talking about and
+[00:59:29] what was talking about on that that
+[00:59:30] space before it's nothing new this has
+[00:59:33] been done before people do these things
+[00:59:35] because everything gets to a breaking
+[00:59:37] point where you have to do it right you
+[00:59:40] have to um eventually say enough is
+[00:59:44] enough because if we keep playing your
+[00:59:46] game it's over so what I want to talk
+[00:59:49] about now is three things that I think
+[00:59:52] are needed in this and and and I'm just
+[00:59:55] using some boiler plates of US law and
+[00:59:58] I'm not going to we're not going to go
+[00:59:59] through all these because but I'm just
+[01:00:00] going to kind of throw them out there to
+[01:00:02] people and and just put it out there
+[01:00:05] that it's like if you can understand
+[01:00:06] this in a general way there's no reason
+[01:00:09] any of us can't do this it all that is
+[01:00:12] required is people coming together and
+[01:00:15] writing down words and doing something
+[01:00:17] with them just like for example I said
+[01:00:19] in 2014 when I when 200 people in Colona
+[01:00:21] sent registered mail to the CEO of
+[01:00:24] forest and made him resign
+[01:00:26] is the word has power and it can do
+[01:00:29] things and when once it's it's agreed to
+[01:00:33] Upon A bunch of people and people follow
+[01:00:35] through on their obligations to it
+[01:00:37] that's everything that's all the
+[01:00:38] government is supposed to be it's just
+[01:00:40] that there's just been a small group of
+[01:00:41] people who have got together over the
+[01:00:43] last hundreds if not thousands of years
+[01:00:45] and said hey guys you know what do we
+[01:00:46] got to do to rule the world let's get
+[01:00:47] together and make it happen right and
+[01:00:49] that's all they've done so there's no
+[01:00:50] [ __ ] reason the rest of us can't do
+[01:00:52] it the problem is is the average Walmart
+[01:00:55] shopper the problem and so that's why I
+[01:00:58] say some level of regional balkanization
+[01:01:00] is the only way forward is that if
+[01:01:02] you're going to say let's even get the
+[01:01:04] entire state of Georgia together on this
+[01:01:06] no [ __ ] way it's going to happen if
+[01:01:08] you say let's get the entire state of
+[01:01:10] Missouri together on this no way it's
+[01:01:11] going to happen but then when you say
+[01:01:13] hey wait a second how about ozaria well
+[01:01:15] now you're talking because ozaria and
+[01:01:18] the Ozarks of Missouri are a very
+[01:01:21] special geographical area that's that's
+[01:01:23] Rural and and Rural is very very
+[01:01:26] different than Urban suburban and per
+[01:01:28] Urban when you look at maps of how
+[01:01:32] people are distributed in the world I
+[01:01:34] use Google Earth on a on a regular basis
+[01:01:36] through my Consulting some of my
+[01:01:38] Consulting and we do land anal analytics
+[01:01:42] and and we publish uh real estate
+[01:01:43] listings on good Homestead Real Estate
+[01:01:45] listings and we look and analyze
+[01:01:46] topography all all the time and so when
+[01:01:49] you look at the topography you can
+[01:01:51] correlate tyranny to how people are
+[01:01:55] placed by understanding this concept the
+[01:01:58] more concrete that you're surrounded by
+[01:02:00] the more tyranny you're surrounded by
+[01:02:02] simply because the more concrete the
+[01:02:04] more roads the more buildings the more
+[01:02:06] infrastructure the more sewer Services
+[01:02:08] utilities and things like that that need
+[01:02:10] to be brought in involve money and there
+[01:02:13] is a saying that I have in law is that
+[01:02:15] where the money flows the policy goes so
+[01:02:20] and anybody who lives who's lived in a
+[01:02:22] big city to a small town can attest this
+[01:02:24] just by an observation uh think about
+[01:02:26] the amount of of of bureaucracy in the
+[01:02:29] place in somewhere like New York City
+[01:02:32] compared to Selmer Tennessee tiny little
+[01:02:36] town it's so obviously observable and so
+[01:02:40] what that means is that if you can get
+[01:02:42] away from the concrete which is where
+[01:02:45] all the people are most people are you
+[01:02:47] can get away from a significant amount
+[01:02:50] of problems because now you have the
+[01:02:52] variable that's outside of your control
+[01:02:53] which is the socioeconomics of a place
+[01:02:55] or the crime rates of a place or
+[01:02:57] whatever you can get away from them so
+[01:02:59] big big time problem solved when you
+[01:03:00] don't have to worry about your car
+[01:03:02] getting broken into every night or
+[01:03:03] having something stolen off your
+[01:03:04] property having your kids BMX bike
+[01:03:06] stolen from your front yard it really
+[01:03:08] changes the way you live like on my
+[01:03:10] property I have I I have walls of tools
+[01:03:13] on the outsides of buildings I couldn't
+[01:03:14] live in a city and do that those tools
+[01:03:16] would get stolen somebody jump the fence
+[01:03:17] and take them but out here I can do that
+[01:03:19] I don't have to lock my doors I can live
+[01:03:21] in a way that I wouldn't have to in the
+[01:03:22] city so that alone is important and then
+[01:03:24] when you start talking about law
+[01:03:26] it it there's a whole other level to it
+[01:03:28] but so what we what we need is we have
+[01:03:31] to look at three documents and and these
+[01:03:34] are all in US history and I would
+[01:03:36] encourage anybody uh to go online and
+[01:03:39] just look them up and look at the
+[01:03:41] Articles so the first thing we have is a
+[01:03:43] declaration of independence go ahead go
+[01:03:45] ahead
+[01:03:48] Yan
+[01:03:50] I I I will I'm going to put up some of
+[01:03:54] these these one actually this what I'll
+[01:03:56] start right now I'm going to I'm going
+[01:03:57] to share this one to you this is my
+[01:03:59] Declaration of Independence but this is
+[01:04:01] not complete so the caveat here is this
+[01:04:04] is not complete I want you guys to help
+[01:04:06] me complete it because we can all write
+[01:04:09] our laws we don't have to ask permission
+[01:04:13] we can all start by doing this ourselves
+[01:04:15] so I'm going to just drag this one this
+[01:04:17] is the first one and these and and we
+[01:04:18] might not necessarily go through all
+[01:04:20] these because I don't know how how long
+[01:04:22] we we going in about an hour so far I
+[01:04:24] want to be
+[01:04:28] just bringing up individuals that are
+[01:04:29] requesting but everybody I'm GNA just
+[01:04:32] make this very clear we're gonna save
+[01:04:34] all questions for after Curtis's
+[01:04:36] presentation um so if you jump in I'm
+[01:04:38] just gonna I'm gonna remove you from
+[01:04:40] speaker and then just kick you from the
+[01:04:41] space so please just respect that uh
+[01:04:43] request and uh and Curtis just send the
+[01:04:45] screenshots and I'll add them up to the
+[01:04:46] nest for you yeah yeah so I just I just
+[01:04:48] sent that first one to you which is a
+[01:04:50] declaration of independence now again
+[01:04:53] and these these don't even Rec um all of
+[01:04:55] the the Declarations of the independence
+[01:04:57] the all of the American Declaration of
+[01:05:00] Independence that's not in this this is
+[01:05:02] just stuff that I've thought about you
+[01:05:04] could add anything from the traditional
+[01:05:07] Declaration of Independence to this i'
+[01:05:08] but I've got some specific things in
+[01:05:10] here that I think need to be agreed to
+[01:05:13] upon by people in geographical regions
+[01:05:15] so I'm going to kind of go through these
+[01:05:18] and and and they should be up in the
+[01:05:19] nest in a second uh people on YouTube
+[01:05:22] will once we start getting into the Q
+[01:05:25] we'll probably close it and just go to
+[01:05:27] X's because we might get a bit uh
+[01:05:30] algorithmically incorrect on YouTube but
+[01:05:33] so far so good I I I dropped one little
+[01:05:35] bomb there I thought I'll get the space
+[01:05:36] the this the stream cut but it wasn't so
+[01:05:39] all good um and anybody in YouTube too I
+[01:05:41] have the spaces Link in the show notes
+[01:05:43] okay so on our Declaration of
+[01:05:45] Independence I think the first thing
+[01:05:46] that people need to agree on this is
+[01:05:48] this is like the probably the biggest
+[01:05:50] thing and this addresses Ian and Truth
+[01:05:53] the JQ stuff and all that we can get
+[01:05:55] into that later too but I don't think we
+[01:05:57] need to for this at this moment but is
+[01:06:00] we need to end all Central Banking so
+[01:06:02] the central bank that's in charge right
+[01:06:03] now that issues the money to the nation
+[01:06:05] state is owned by the constituents of
+[01:06:08] that nation and they are not the
+[01:06:10] beneficiary so the PE the people that
+[01:06:13] did jaal Island 1913 Federal Reserve Act
+[01:06:17] or in Canada the Bank of Canada Act
+[01:06:19] 1973 they own that [ __ ] debt none of
+[01:06:22] us were privy to that contract because
+[01:06:25] in law
+[01:06:26] for a contract to be have force and
+[01:06:28] effect on you you have to have agreed to
+[01:06:30] it and I never agreed to that we we we
+[01:06:33] don't agree to these things being made
+[01:06:35] so this debt is odious and when when the
+[01:06:38] [ __ ] hits the fan and when it comes down
+[01:06:40] to it of who's going to pay the piper
+[01:06:42] who's going to pay the big um Bankers
+[01:06:45] who've been printing money for
+[01:06:46] Generations who's going to pay them
+[01:06:47] nobody nobody's going to pay them it's
+[01:06:49] odious debt Nancy Pelosi's gonna pay it
+[01:06:52] Trump's gonna pay it uh you know uh uh
+[01:06:56] all these banking cronies they're going
+[01:06:57] to pay it or they're going to get hung
+[01:06:59] and I'm not saying that we have to do
+[01:07:00] that but we we have to end Central
+[01:07:03] Banking and what we have to do and I'll
+[01:07:05] address this more in the constitution of
+[01:07:06] the Bill of Rights is that we have to
+[01:07:08] change the entire system where everybody
+[01:07:13] in a in a nation state is a beneficiary
+[01:07:15] of the nation state where we are right
+[01:07:18] now legally is we're agents to trustees
+[01:07:20] we're not even actually trustees we're
+[01:07:22] agents to trustees we have we barely
+[01:07:25] have skin in the game we can make some
+[01:07:27] decisions in what happens with our
+[01:07:29] estate but for the most part we don't
+[01:07:32] know what the hell is going on and we
+[01:07:33] don't get any benefit from the state
+[01:07:34] except pits that's delivered to us in
+[01:07:36] crumbs as [ __ ] welfare programs
+[01:07:39] where the government prints money and uh
+[01:07:42] it doesn't uh we don't need taxation but
+[01:07:44] I'll get into that so we need to end all
+[01:07:47] Central Banking and I'm going to talk
+[01:07:48] about what the solutions for that look
+[01:07:49] like uh we need to end all foreign
+[01:07:52] interest in in countries so if if you're
+[01:07:55] going to operate a company and and again
+[01:07:58] folks this take this stuff for what it's
+[01:08:00] worth this is me spitballing and getting
+[01:08:02] excited about sharing ideas tear these
+[01:08:04] apart tell me I'm crazy tell me why
+[01:08:06] don't you make this that absolutely tell
+[01:08:08] me whatever you think needs to go in
+[01:08:10] this I'm just throwing [ __ ] out there
+[01:08:11] and making myself a bit vulnerable with
+[01:08:13] it to be like hey I'm I'm not I'm not
+[01:08:16] the the the brilliant mind behind this I
+[01:08:18] just want to encourage people to start
+[01:08:20] thinking about how they can make these
+[01:08:21] things themselves so we need to end all
+[01:08:23] foreign interest so you can't have an
+[01:08:26] APAC type thing in the United States or
+[01:08:29] in ozaria if we're talking about let's
+[01:08:31] let's let's pretend we're setting up a
+[01:08:33] declaration of independence for ozaria
+[01:08:35] and so if you're going to be in ozaria
+[01:08:37] you can't have any foreign interest you
+[01:08:39] can't have a foreign corporation come in
+[01:08:42] and then just exploit resources without
+[01:08:44] the same um uh liabilities and
+[01:08:47] responsibilities that somebody in the
+[01:08:49] nation state would so you have to end
+[01:08:51] that that's that's that's that's that's
+[01:08:53] critical you have to have uh
+[01:08:56] all the companies being organized by
+[01:08:58] natural born citizens people born in the
+[01:09:00] country and that's one thing I'm going
+[01:09:01] to hammer on this because I think it's a
+[01:09:03] big solution to the migration problems
+[01:09:05] we have um the next thing is commercial
+[01:09:07] banks have to end all fractional Reserve
+[01:09:10] lending
+[01:09:11] so I think we're going to have to have
+[01:09:13] Banks maybe and maybe not I don't know
+[01:09:15] maybe we can go full socialist I don't
+[01:09:17] know but uh I think we might need to
+[01:09:20] have a free market of banking to some
+[01:09:21] degree but if we do you can't have
+[01:09:23] fractional Reserve Lending where Banks
+[01:09:25] today commercial most people don't
+[01:09:27] realize that the F the Federal Reserve
+[01:09:29] uh prints money but the but the banks
+[01:09:32] actually print nine times amount of that
+[01:09:34] money because when the Federal Reserve
+[01:09:35] lends money to the commercial Banks the
+[01:09:38] banks go ahead and lend that money nine
+[01:09:40] times out so when you get a mortgage and
+[01:09:42] you go to get a $500,000 mortgage but it
+[01:09:45] requires a 50 uh a $50,000 deposit the
+[01:09:48] deposit you put into the bank was the
+[01:09:50] only money that was that existed and
+[01:09:52] then the bank lend you the other n times
+[01:09:56] on that money at interest right so it's
+[01:09:58] a scam it's it it it it it it it only
+[01:10:02] benefits the rich and it needs to be
+[01:10:03] done away with so that's that's crucial
+[01:10:07] uh so the pre I mentioned this earlier
+[01:10:08] but the previous date of the N nation
+[01:10:10] state is odious so the citizens have no
+[01:10:12] obligation to that at all uh the next
+[01:10:14] thing is we need to deport all illegal
+[01:10:17] migrants and I'll get into more in
+[01:10:19] details of this and this this one can
+[01:10:20] get harsh and and and and I might have
+[01:10:23] made some harsh statements on here and I
+[01:10:25] again this is your document too this is
+[01:10:27] all of ours we can we can make this
+[01:10:29] however we want or maybe ozaras is
+[01:10:30] different than uh Idaho or or wherever
+[01:10:33] it is you are we can all have our own
+[01:10:35] right but we need to deport all illegals
+[01:10:37] hands down um we need to we need to
+[01:10:41] deport um people that have only been
+[01:10:44] here for a short period of time in my
+[01:10:46] opinion and this is where it gets kind
+[01:10:47] of harsh but if we have to come up with
+[01:10:49] some kind of amnesty and say if you
+[01:10:51] haven't been here for this long you're
+[01:10:52] [ __ ] gone and so I said in this one 5
+[01:10:55] years years is that if if if you've been
+[01:10:57] here 5 years you can get some sort of
+[01:10:59] amnesty um and if people you know people
+[01:11:02] come in and do anchor babies tough [ __ ]
+[01:11:04] you got to go back with your anchor baby
+[01:11:05] sorry about that but that's how it goes
+[01:11:07] um next one is you can't have any dual
+[01:11:09] citizenship period full stop so if
+[01:11:12] you're going to be a citizen of ozaria
+[01:11:14] you must only be a citizen of ozaria you
+[01:11:17] have to renounce your citizenship
+[01:11:18] somewhere else full stop that's that
+[01:11:20] solves a lot of big problems right there
+[01:11:23] the next one and people aren't going to
+[01:11:25] people might not understand this but is
+[01:11:27] the elimination of all taxes so all
+[01:11:31] taxes income tax corporate tax sales tax
+[01:11:33] any type of tax it all of it has to be
+[01:11:36] eliminated and the reason why is that
+[01:11:39] income tax actually pays for [ __ ] all
+[01:11:42] income tax actually doesn't pay for
+[01:11:44] anything except interest on debt to
+[01:11:46] print money and you can that's easily
+[01:11:48] provable it doesn't pay for anything
+[01:11:49] everything in the government is paid by
+[01:11:51] printing money all governments they do
+[01:11:53] that that's they print money and so
+[01:11:55] what's the point of tax there is no
+[01:11:57] point the the only point of tax is to
+[01:11:59] basically it's a psychological operation
+[01:12:01] to basically keep people in line and
+[01:12:04] demoralize you that's it that's all it
+[01:12:06] does um you don't have to have any of it
+[01:12:08] you can literally have go
+[01:12:12] ahead
+[01:12:14] slavery it keeps the population in line
+[01:12:17] because in the US if you don't pay your
+[01:12:19] taxes and engage in tax evasion they can
+[01:12:21] put you in jail yes but well what what
+[01:12:24] what I'll say to that the truth is in US
+[01:12:27] tax code and Canadian tax code what you
+[01:12:29] said is correct but not fully the real
+[01:12:32] thing is if you don't file your taxes so
+[01:12:36] filing is what's important The Matrix
+[01:12:38] just wants the paperwork we the money is
+[01:12:40] another thing but maybe that's for
+[01:12:41] another conversation for another time
+[01:12:42] but but yeah you're right it is a
+[01:12:45] complete it's just a s up to control
+[01:12:47] people and and and make you feel like
+[01:12:48] you're contributing to the state in some
+[01:12:50] way which you are not you're only paying
+[01:12:52] for Jewish Bankers really let's just be
+[01:12:53] honest um the second thing is that all
+[01:12:58] medical and religious practices so this
+[01:12:59] is the next one that that that
+[01:13:01] compromise the bodily autonomy of any
+[01:13:03] individual whether born at any age or
+[01:13:06] unborn full stop so this this this this
+[01:13:09] eliminates the practice of abortion
+[01:13:11] circumcision or any bodily M mutilation
+[01:13:15] that cannot exist full stop so that
+[01:13:17] solves a lot of problems there
+[01:13:18] especially with special religious groups
+[01:13:19] who have special interest and and and
+[01:13:21] and special rituals and things they can
+[01:13:23] do that nobody else can do the next
+[01:13:25] thing I've got in here is we need to
+[01:13:27] abolish commercial law and this is the
+[01:13:29] beginning of natural law and this is a
+[01:13:31] big conversation and I just kind of put
+[01:13:33] it in here to like if people want to
+[01:13:35] come back at me and talk about this one
+[01:13:36] further we can but commercial law or
+[01:13:39] Merchant law is the matrix it's the
+[01:13:41] paper world it's it's where legal Le the
+[01:13:44] my my my copy of blacks law fif has more
+[01:13:48] pages than the Bible and Webster
+[01:13:50] dictionary
+[01:13:51] combined that's how the legal world is
+[01:13:54] the is the world of [ __ ] and the
+[01:13:55] world of obis so we need to end that
+[01:13:58] world and have a world of natural law
+[01:14:00] which is law that's just based on common
+[01:14:03] sense for to really summate it simply
+[01:14:06] it's just law that's based on common
+[01:14:08] sense and you have all law written in
+[01:14:10] common language because this is the way
+[01:14:11] the legal system manipulates and and
+[01:14:13] avisc hates things and railroads people
+[01:14:15] is their language when they when the
+[01:14:18] judge says includes and he and you think
+[01:14:20] you know what he's talking about you
+[01:14:21] don't because you don't know what
+[01:14:22] includes means in legal ease and so they
+[01:14:24] Railroad that way and so that has be
+[01:14:26] fundamentally changed changed and the
+[01:14:28] last one I have on here is we need to
+[01:14:31] abolish the Gregorian Calender and
+[01:14:34] people might be like what the hell that
+[01:14:35] sounds crazy in another field but the
+[01:14:37] reason for that is that in the legal
+[01:14:40] world the calendar the Gregorian
+[01:14:42] calendar is copyrighted by the Vatican
+[01:14:44] and they own the right to it and by the
+[01:14:48] way we date our legal documents and all
+[01:14:50] that this all ties us into them and so
+[01:14:52] by eliminating that and then moving to
+[01:14:54] something else and I suggested you know
+[01:14:56] 13-month calendar with 28 days and then
+[01:14:58] you have an extra day and a half I
+[01:14:59] believe uh after Christmas or however
+[01:15:02] that works out but it's really simple
+[01:15:04] because Monday is the first day and
+[01:15:07] Friday is the is the last day of every
+[01:15:09] single week and it's the 28th day is a
+[01:15:11] Friday and the first day is the first
+[01:15:13] and it makes a lot of logical sense it
+[01:15:14] lines up with the moon cycles it it it
+[01:15:17] uh it makes sense so I don't know what
+[01:15:20] we should do now because I I've got so
+[01:15:22] much more like I've got the Constitution
+[01:15:24] and I've got to Bill our rights and so I
+[01:15:26] don't know what do we want to do Ian do
+[01:15:27] we want to like talk about this a bit
+[01:15:29] and then maybe go back to the other ones
+[01:15:32] or what do you think should I just keep
+[01:15:40] going maybe maybe Ian stepped away for a
+[01:15:42] minute I will just keep going then I'll
+[01:15:44] just keep going um well truth do you
+[01:15:47] have anything you want to add or
+[01:15:48] anything
+[01:15:49] or no we do have a few hands but uh
+[01:15:52] maybe keep going for another five
+[01:15:54] minutes so and then we'll do around the
+[01:15:55] hands and we'll resume yeah you know
+[01:15:57] what I'll why don't we do this why don't
+[01:15:59] I I might be able to blast through these
+[01:16:01] other ones in five minutes and then and
+[01:16:05] then we could just kind of take it
+[01:16:07] to um conversation and then just kind of
+[01:16:10] open it up because I've already been
+[01:16:11] kind of riffing for a while here and so
+[01:16:13] I'm just GNA I'm just going to
+[01:16:14] screenshot these next ones to Ian and
+[01:16:17] then he can throw them in the nest and
+[01:16:19] so I'll just kind of burn these ones are
+[01:16:20] less too and
+[01:16:22] so yeah I can hear you
+[01:16:25] I can hear you now
+[01:16:27] I was on on this side but but you guys
+[01:16:30] sounded all scratchy and pixelated for
+[01:16:33] lack of a better term but yeah if you
+[01:16:35] send those over me what what I would
+[01:16:36] actually like to do is to keep it from
+[01:16:39] getting disjointed because I know if we
+[01:16:40] just go to a Q&A it's just gonna fall
+[01:16:43] yeah some Str tangents and we'll never
+[01:16:46] come back to where we are and I like I'm
+[01:16:48] so excited because tomorrow I'm going to
+[01:16:50] take what you just walked through those
+[01:16:52] ideas of this new declaration I'm I'm
+[01:16:54] gonna D it into a two-minute clip with
+[01:16:57] with everything that you're throwing out
+[01:16:58] there because this is so important
+[01:17:00] Curtis i' we we've talked about these
+[01:17:02] things for a long time in these spaces
+[01:17:04] and I've heard so many people have said
+[01:17:07] what would come next what is your
+[01:17:09] solution and it's such a big big big
+[01:17:11] thing to try and digest but the the the
+[01:17:14] bullets that you just provided could
+[01:17:17] legitimately serve as a framework of you
+[01:17:20] know the foundation for all that could
+[01:17:22] follow and resonate and so that the love
+[01:17:25] that you put into this the way that you
+[01:17:26] just articulated is beautiful and I
+[01:17:28] don't want to derail you I want you to
+[01:17:30] be able to continue walking through what
+[01:17:31] you think the other major aspects of
+[01:17:33] this would look like and and then we'll
+[01:17:35] open it up to everybody if that's okay
+[01:17:36] with you yeah totally totally um and uh
+[01:17:41] yeah so so so I'm gonna so again um you
+[01:17:45] know to give credit where credit is due
+[01:17:48] for the most part what I just went
+[01:17:50] through with that Declaration of
+[01:17:51] Independence was in the Declaration of
+[01:17:53] Independence in the United States I'm
+[01:17:55] just adding some other stuff to be more
+[01:17:57] specific about the times that we're in
+[01:18:00] and and address the elephant in the room
+[01:18:03] essentially that you know if some of
+[01:18:05] these things don't get addressed we're
+[01:18:07] never going to change anything we're
+[01:18:08] going to keep in the same hamster wheel
+[01:18:09] doing the same thing so okay so so a so
+[01:18:12] a declaration of independence is a
+[01:18:14] fundamental document that that separates
+[01:18:17] you and says we're done thank you very
+[01:18:19] much next is a constitution and then
+[01:18:22] next is a Bill of Rights so a
+[01:18:23] constitution is is the framework of a
+[01:18:26] government and so you know go to the US
+[01:18:28] Constitution for sure but I'm going to
+[01:18:31] go through some of these ones I've sent
+[01:18:32] them to Ian this the Constitution might
+[01:18:34] be up in the nest now and people can
+[01:18:36] kind of look at again I'm just
+[01:18:37] spitballing this stuff help me make this
+[01:18:40] better tell me I'm wrong tell me what I
+[01:18:41] missed like whatever it is I want people
+[01:18:43] to use their brain and and think about
+[01:18:46] and and just be empowered to go you know
+[01:18:47] what we can [ __ ] make our own laws
+[01:18:49] why can't we these this group of
+[01:18:50] [ __ ] just threw a bunch of words on
+[01:18:51] a piece of [ __ ] paper and told you
+[01:18:53] needed to care why can't we write some
+[01:18:55] words on a piece of paper and instead of
+[01:18:57] telling people who don't care we go to
+[01:19:00] people that care and we start there
+[01:19:02] instead of trying to convince the
+[01:19:04] average Walmart Shopper so anyways going
+[01:19:06] back to so
+[01:19:07] Constitution
+[01:19:09] um uh start with this the constituents
+[01:19:12] are the sole beneficiaries of the
+[01:19:15] government full stop okay all programs
+[01:19:18] and benefits are created for the
+[01:19:21] benefits of the constituents all
+[01:19:23] government agents are trustees to the
+[01:19:27] beneficiaries so people like to
+[01:19:31] constitutional people in America and
+[01:19:33] Canada like to always say things like
+[01:19:35] you work for me when they're talking to
+[01:19:36] politicians and all that and yeah that
+[01:19:38] sounds nice and if the Constitution
+[01:19:40] really had the force and effect that it
+[01:19:41] was supposed to that would be true but
+[01:19:43] it's not today they don't owe you [ __ ]
+[01:19:46] they work for a foreign corporation has
+[01:19:47] nothing to do with you you're you're
+[01:19:50] just manual labor for the meat grinder
+[01:19:53] like that's that's really it you're just
+[01:19:54] an agent to a
+[01:19:56] trustee and until you understand that
+[01:19:58] Authority you can't get any remedy you
+[01:20:00] can't so I I'm not saying that there
+[01:20:02] isn't remedy in law there is uh but what
+[01:20:05] we need to is to create something new so
+[01:20:07] that we don't have to do remedy like in
+[01:20:09] the way I do we this can benefit
+[01:20:11] everybody so the second one is the
+[01:20:14] primary function of the government or I
+[01:20:16] guess the uh after this second one the
+[01:20:20] other form of government is to protect
+[01:20:21] the rights and the freedoms of the
+[01:20:23] constituents and to facilitate
+[01:20:25] maximum benefit of Economic and cultural
+[01:20:28] growth so this is where we go instead of
+[01:20:31] the system just trying to slow you down
+[01:20:35] it actually either gets out of the way
+[01:20:38] or helps you in some way or another and
+[01:20:41] that has to be the function it's just
+[01:20:43] like because government is just meant to
+[01:20:45] slow you down it's actually meant to
+[01:20:47] stifle human progress that's literally
+[01:20:49] what it's meant to do and that's what it
+[01:20:50] does it works very well it stifles human
+[01:20:53] progress but you know when you look at
+[01:20:55] some of what was done with you know like
+[01:20:58] national socialism it was trying to
+[01:21:01] actually make the cream rise to the tops
+[01:21:04] and this this is where socialism always
+[01:21:07] fails is because
+[01:21:09] socialism traditional socialism wants to
+[01:21:12] T tax people and take away the ability
+[01:21:16] of the the high Achievers and distribute
+[01:21:19] it to the the the people on the bottom
+[01:21:20] through taxation but the reality is is
+[01:21:23] that never has to happen you can have a
+[01:21:26] society literally where the best people
+[01:21:30] can go out and crank it and be super
+[01:21:32] hardcore entrepreneurs you can have all
+[01:21:34] those like super mega productive people
+[01:21:37] be productive and not pay any [ __ ]
+[01:21:39] tax so that they're not inhibited so
+[01:21:42] this actually incentivizes them to
+[01:21:43] create better and more and then we allow
+[01:21:48] a society to stratify into a proper
+[01:21:51] meritocracy where the cream Rises to the
+[01:21:53] top because that actually happens in
+[01:21:55] nature that's that's a natural thing
+[01:21:58] that humans do in tribal Societies in
+[01:22:01] every [ __ ] society you can look at it
+[01:22:04] stratifies naturally to some degree it's
+[01:22:07] only the state that comes in and [ __ ]
+[01:22:10] with that stratification and appoints
+[01:22:12] you know other agents to be to be uh
+[01:22:15] Superior when they're not right because
+[01:22:17] we all know that most bureaucrats are
+[01:22:19] [ __ ] like most people who work in
+[01:22:21] government are not even close to a smart
+[01:22:25] as entrepreneurs and Entre and this says
+[01:22:27] a lot about Society because
+[01:22:28] entrepreneurs are just people who shoot
+[01:22:30] from the hip and they're just [ __ ]
+[01:22:32] winging it but they go out and succeed
+[01:22:34] whereas these bureaucrats go to
+[01:22:36] university for six seven eight years and
+[01:22:39] they're just losers who just want to
+[01:22:40] pension and they they they have no
+[01:22:41] creativity they don't solve problems all
+[01:22:44] they do is stifle progress and so this
+[01:22:47] this article here fundamentally
+[01:22:49] addresses that uh the next thing is uh
+[01:22:52] and this gets rid of the APAC and the
+[01:22:53] dual citizenship stuff is that all
+[01:22:55] government me Members must be born in
+[01:22:57] the country so you cannot be in the
+[01:22:59] country and this already exists in the
+[01:23:00] US and that's why you get these you know
+[01:23:03] fake birth certificates and stuff like
+[01:23:04] that but this has to be abide by that
+[01:23:07] that exists in the the US Constitution I
+[01:23:09] believe or one of the Amendments um next
+[01:23:12] is all government employees must swear
+[01:23:13] an oath to the nation state which is how
+[01:23:15] it used to be uh and then can they
+[01:23:17] cannot be a member of any other
+[01:23:19] organizations that require an oath that
+[01:23:21] gets rid of the Freemasons that gets rid
+[01:23:23] of any like that is that if you're a
+[01:23:26] Freemason and I'm not going to say that
+[01:23:29] uh people can't have their own societies
+[01:23:31] I think people should be able to
+[01:23:32] organize into their own self-interest
+[01:23:33] societies no problem okay but you can't
+[01:23:36] work in the government if you are
+[01:23:38] swearing an oath to another Society so
+[01:23:39] that eliminates a lot of conflict of
+[01:23:41] interest okay next thing somebody's got
+[01:23:44] their mic on there
+[01:23:46] um next thing is um all government this
+[01:23:49] is kind of boring but is important is
+[01:23:52] that all government boards and minutes
+[01:23:53] must be made public except in the case
+[01:23:54] of National Security that's kind of
+[01:23:56] obvious we have that in a lot of the
+[01:23:58] Constitutions and things that we have
+[01:23:59] already um here here's here's a big one
+[01:24:02] this is a big one that eliminates so
+[01:24:04] much conflict of interest in the state
+[01:24:06] is all government programs and
+[01:24:08] regulations because I'm not necessarily
+[01:24:09] opposed to regulations but the
+[01:24:11] regulations have to be for the benefit
+[01:24:14] of Maximum benefit of people so there
+[01:24:16] can be regulations if it's like don't
+[01:24:18] dump [ __ ] oil in the river Downstream
+[01:24:20] things like that right um but all
+[01:24:23] government programs and regulations
+[01:24:25] must be made free of cost including but
+[01:24:28] not limited to Emergency Medical
+[01:24:30] Services assisted housing and care
+[01:24:32] licensing and registrations utilities
+[01:24:34] such as water and power building and
+[01:24:36] maintenance uh of the roads court fees
+[01:24:39] and filings this one eliminates law fair
+[01:24:44] that one right there eliminates the
+[01:24:45] ability for uh lawfare as we know it
+[01:24:48] today where people can basically just
+[01:24:50] run you through the courts and they
+[01:24:51] bleed you through the courts because you
+[01:24:52] can't afford because court fees to to
+[01:24:54] pay a lawyer to go to court for you
+[01:24:56] sometimes like $6,000 a day so they
+[01:24:58] they'll just railroad you even though
+[01:25:00] they don't have any any case and they
+[01:25:02] just have [ __ ] but they'll go and
+[01:25:03] waste the Court's time and waste your
+[01:25:05] money and bleed you to death and so this
+[01:25:07] essentially eliminates that ability for
+[01:25:09] that to happen and by not having these
+[01:25:11] regulations and Licensing and all this
+[01:25:13] stuff cost anything you get out the
+[01:25:15] conflict of interest for these programs
+[01:25:17] to stifle human development because
+[01:25:19] there's no money in it so so if the if
+[01:25:22] the if the government can't pay for the
+[01:25:24] the program on itself then [ __ ] it the
+[01:25:25] program's pointless so that's what that
+[01:25:27] does uh the next one is all government
+[01:25:30] services uh and programs must prioritize
+[01:25:32] the citizens who are born in the nation
+[01:25:35] state so I'm not opposed to immigration
+[01:25:38] though I think at the moment I am I
+[01:25:39] think there should be a complete full
+[01:25:41] stop on all of it but I think over time
+[01:25:45] you probably you know you can make a
+[01:25:47] case for immigration uh in small amounts
+[01:25:50] and done where people come in and
+[01:25:52] integrate maybe like the way it was done
+[01:25:54] in like the 70s or 80s or 90s up to the
+[01:25:56] 90s even but but the state prioritizes
+[01:26:00] the national born citizens so that the
+[01:26:03] the policies and directives first
+[01:26:05] prioritize them before anything to do
+[01:26:07] with immigrants is uh and and I think
+[01:26:10] people will still want to immigrate to a
+[01:26:11] country like this regardless because
+[01:26:13] most of the countries are [ __ ] holes so
+[01:26:15] the next one uh this kind of ties into
+[01:26:17] the first one a bit but is that all new
+[01:26:19] laws created must not impede or inh
+[01:26:22] himit the self-determination of an
+[01:26:23] individual or a company that's in the in
+[01:26:26] the in the country if the law recommends
+[01:26:28] a new procedure or protocol it must be
+[01:26:30] covered by the state so that kind of
+[01:26:31] circles back to that other one I had
+[01:26:32] there too so that's the basis of my
+[01:26:34] Constitution there's a lot more to add
+[01:26:36] to that there's no doubt about it but
+[01:26:38] these were things that I I thought that
+[01:26:40] hadn't really been properly addressed in
+[01:26:42] the original Constitution and that are
+[01:26:44] kind of pertinent and specific to
+[01:26:46] today's world that eliminate a lot of
+[01:26:48] the problems that we're in okay the next
+[01:26:50] one is the Bill of Rights we'll go
+[01:26:52] through this one these are shorter and
+[01:26:53] then we'll just open open it up and uh
+[01:26:56] yeah we'll kind of maybe not I don't
+[01:26:58] know if we're going to open the space up
+[01:26:59] to just like everybody I think I'd
+[01:27:01] rather have a a smaller type
+[01:27:03] conversation but we'll see uh Ian's
+[01:27:05] really good at doing spaces and I trust
+[01:27:07] how he wants to run this so um Bill of
+[01:27:09] Rights
+[01:27:12] so just ask as we into the Bill of
+[01:27:16] Rights and folks as we do them
+[01:27:18] transition into that space where we'll
+[01:27:19] start to have some more more speakers um
+[01:27:21] just knowing how she heavily Shadow band
+[01:27:24] this faces if you wouldn't mind sharing
+[01:27:26] it out much appreciated so we can get
+[01:27:28] Curtis kind of Max exposure on some of
+[01:27:30] these ideas it'd be awesome yeah share
+[01:27:32] the space guys Ian spaces usually have
+[01:27:34] like a thousand people in there there's
+[01:27:35] only 400 people in here um people on
+[01:27:37] YouTube you got we're just around 300
+[01:27:39] people there uh if you guys are on X
+[01:27:41] once we go into the the Q&A we're just
+[01:27:44] going to move over to X entirely so that
+[01:27:45] links in the show notes uh when the time
+[01:27:47] comes you come jump in the space um but
+[01:27:50] yeah share the space people people
+[01:27:51] following me please share the space um
+[01:27:53] okay so let's get into this Bill of
+[01:27:54] Rights and again just some stuff that I
+[01:27:56] threw down the original Bill Bill of
+[01:27:58] Rights there's way more to it just that
+[01:28:01] okay thanks yeah so anybody on X that's
+[01:28:03] up in the nest you can see it there so
+[01:28:05] first one I put is just freedom of
+[01:28:06] speech is absolute it's just like
+[01:28:08] there's there's no [ __ ] if ands or
+[01:28:10] buts about this I think you know you can
+[01:28:12] make a case for the the cliche of um if
+[01:28:17] you yell fire in a crowded room and then
+[01:28:19] that causes uh a panic and causes damage
+[01:28:21] to property well then there's a case to
+[01:28:23] be made outside of that's not really a
+[01:28:25] freedom of speech issue actually really
+[01:28:27] it's more just a responsibility issue
+[01:28:29] but I would say freedom of speech is
+[01:28:30] absolute you have to be able to
+[01:28:31] criticize the government especially and
+[01:28:34] you have to be able to criticize
+[01:28:36] establishment figures and you have to be
+[01:28:38] able to criticize anybody that's the
+[01:28:39] point of it so that that's that's key
+[01:28:41] that has to be re amended to be really
+[01:28:44] what it's supposed to mean the second
+[01:28:46] one is the absolute right to bear arms
+[01:28:48] and so I would just even get more
+[01:28:49] hardcore on that one it's just like
+[01:28:51] maybe we don't even maybe there's only a
+[01:28:53] certain of registration and you know we
+[01:28:56] should actually encourage citizenry to
+[01:28:58] have arms just like they do in
+[01:28:59] Switzerland we should we should
+[01:29:01] encourage families to be armed uh for
+[01:29:05] more for more reasons than just hunting
+[01:29:07] and and whatnot is to actually defend
+[01:29:09] against tyrany and and and defend
+[01:29:11] against moraing uh you know uh hoarding
+[01:29:14] bands of Bandits you know people should
+[01:29:16] be encouraged to own firearms um a third
+[01:29:20] one here is all citizens have the right
+[01:29:21] to self-determination so no no law in
+[01:29:23] this kind of connects to the
+[01:29:24] Constitution and the the and it kind of
+[01:29:27] does that in the original ones too is
+[01:29:29] you kind of need to hammer things a bit
+[01:29:30] and kind of bring them back in another
+[01:29:31] way uh but no law can be made to inhibit
+[01:29:34] the social economic cultural development
+[01:29:36] of an individual that's similar to
+[01:29:38] article one of the
+[01:29:39] iccpr next one here is absolute right to
+[01:29:42] travel within the country and to leave
+[01:29:44] the country so no covid stuff none of
+[01:29:46] that uh with with what I said in my
+[01:29:48] Declaration of Independence regarding
+[01:29:50] medical stuff that addresses that
+[01:29:51] anyways but um we have that that uh
+[01:29:54] another one that we need for the times
+[01:29:57] that we're in especially the digital
+[01:29:59] times that we're in and this could even
+[01:30:01] go into another further conversation is
+[01:30:02] that we almost need to have a digital
+[01:30:03] constitute a digital Bill of Rights a
+[01:30:06] friend of mine Paul has has kind of
+[01:30:08] given me some ideas on that but we need
+[01:30:09] to have things and Julian mange has
+[01:30:12] actually written some stuff like this
+[01:30:13] apparently somebody posted this on a the
+[01:30:14] other day uh on my feed but um we need
+[01:30:18] to have absolute uh right to privacy and
+[01:30:20] anony so anonymity online so you you can
+[01:30:23] be online and be anonymous and that's
+[01:30:25] okay and the state's not going to
+[01:30:26] monitor you or any of that stuff and
+[01:30:29] then um lastly I just have again the
+[01:30:31] security of the person that the state
+[01:30:33] that the primary purpose of the state is
+[01:30:36] to protect the rights of the
+[01:30:37] beneficiaries and so the beneficiaries
+[01:30:40] are the people that benefit from the
+[01:30:42] system and the trustees are the people
+[01:30:45] that work in the system but the trustees
+[01:30:47] work for the beneficiaries that's what's
+[01:30:49] fundamental and that has to be addressed
+[01:30:51] because that's not the way the system is
+[01:30:52] now the system is been taken away where
+[01:30:55] you're not even a trustee you're just an
+[01:30:57] agent who has a fiduciary duty to a
+[01:30:59] trustee to do all this [ __ ] that the
+[01:31:02] government says you have to do that's
+[01:31:03] all you are you're not a beneficiary
+[01:31:05] that has this amazing thing called the
+[01:31:07] birth certificate which is just a legal
+[01:31:08] fiction but it's actually tied to
+[01:31:10] security which is how governments lend
+[01:31:12] money is they lend money based on our
+[01:31:14] promiser future labor to pay the
+[01:31:16] interest on the debt that's how the
+[01:31:17] whole system works is that you do have a
+[01:31:20] benefit in an estate but you're not the
+[01:31:23] Ben you're you have been taken away as
+[01:31:25] beneficiary and you've been appointed as
+[01:31:27] an agent to a trustee and so you don't
+[01:31:29] get the benefit and this is where you
+[01:31:30] get people in law who do amazing stuff
+[01:31:32] like Brandon Joe Williams and guys like
+[01:31:34] this that will go in and they'll pull
+[01:31:36] credit out of the system and you can do
+[01:31:38] it it works there's actually ways to do
+[01:31:40] this um but it requires a lot of legal
+[01:31:43] knowledge but that's essentially what
+[01:31:44] that's doing in a sense is is it's it's
+[01:31:46] getting you to pull from the the benefit
+[01:31:49] of the estate and we can do that and we
+[01:31:51] could literally have that we could have
+[01:31:53] a state
+[01:31:54] that printed money yeah printing money
+[01:31:56] is not perfect but inflation at a small
+[01:32:00] amount isn't the worst thing in the
+[01:32:01] world when I think about the inflation
+[01:32:02] of the last 20 years of my life it's
+[01:32:04] insignificant to the inflation of the
+[01:32:05] last five years of my life and so we can
+[01:32:08] have inflation we can print money to to
+[01:32:10] pay for stuff that we want for the
+[01:32:12] Common Man or to make sure that you know
+[01:32:14] somebody who's been a victim in some
+[01:32:16] ways isn't left out on the street dying
+[01:32:18] or somebody who's in the military is
+[01:32:19] like a [ __ ] drug addict we can take
+[01:32:22] care of people but we don't have to tax
+[01:32:24] people this is the thing that's amazing
+[01:32:27] and I think if if Zach logos is in the
+[01:32:29] space he might chime in and bring some
+[01:32:31] stuff to that or truth could or Ian
+[01:32:33] could as well but but we don't have this
+[01:32:36] whole idea that we have to have income
+[01:32:37] tax or tax in general is Just an
+[01:32:39] Illusion it's just it's just a complete
+[01:32:40] Scamp legally too it's provable you can
+[01:32:43] look at the court of the reports of the
+[01:32:45] countries and see that income tax pays
+[01:32:47] for [ __ ] all except interest and it
+[01:32:49] barely touches the principle so I guess
+[01:32:52] I'll I'll I'll leave it there and and
+[01:32:53] maybe we can open it up a bit but you
+[01:32:55] know I wanted to put this out there just
+[01:32:56] to like show people like look you can
+[01:32:59] write words you can write down words and
+[01:33:01] share them with people and and people
+[01:33:03] can criticize those words good criticize
+[01:33:05] them let's make them better tell me
+[01:33:07] where I'm wrong tell me where I'm right
+[01:33:09] tell me what I could change tell me
+[01:33:10] things that I should consider but yeah
+[01:33:12] just wanted to leave it there and maybe
+[01:33:13] we can open it up thanks
+[01:33:18] Ian like I I I don't mean to oversell
+[01:33:21] but I I have chills um and in some sense
+[01:33:25] kind of a little bit Misti eyed almost
+[01:33:27] because what you just said what you just
+[01:33:29] articulated what you just walked through
+[01:33:32] it it this this is the this is the
+[01:33:36] culmination of where things have to go
+[01:33:39] as a result of what we're trying to
+[01:33:41] create here which is this Awakening to
+[01:33:43] the the political media uh economic
+[01:33:47] Matrix that we're all living in and that
+[01:33:49] we're all essentially slaves to um and
+[01:33:52] and if we can construct this Awakening
+[01:33:55] uh and awareness where we can get not
+[01:33:57] just hundreds of thousands but millions
+[01:34:01] of people worldwide to recognize the
+[01:34:04] problem to start speaking out against it
+[01:34:06] and start demanding Solutions this is
+[01:34:09] where things go because if we get those
+[01:34:12] millions of people to say enough it's
+[01:34:14] over this is done we need to hit the
+[01:34:16] reset button not with violence not with
+[01:34:18] hatred not with animosity but via VIA
+[01:34:22] the law uh via peaceful uh course
+[01:34:25] correction and and via some kind of
+[01:34:27] logical pragmatic approach to how we get
+[01:34:30] there this is that solution um and I see
+[01:34:34] all these people that that you know they
+[01:34:36] they suggest different ways to go about
+[01:34:38] it this is one of the the most well
+[01:34:41] articulated presentations I've seen of
+[01:34:44] these types of ideas you've given kind
+[01:34:46] of groundwork and and the humility that
+[01:34:49] you have to say look this is not
+[01:34:51] Perfection this is a rough sketch let's
+[01:34:54] take it apart let's improve upon it as a
+[01:34:56] community it's exactly how we need to
+[01:34:58] approach these things and this this
+[01:35:00] world that we live in right now where
+[01:35:01] you basically see the dynamic of endless
+[01:35:05] control and the idea of Open Source and
+[01:35:08] it's one way or another for the entirety
+[01:35:10] of the world and this approach of open
+[01:35:13] source of here's an idea let's fix this
+[01:35:16] as a team this is exactly correct and so
+[01:35:19] I'm I'm so excited to to be able to to
+[01:35:22] ideate on all of this um what I would
+[01:35:24] love to do is to actually since we do
+[01:35:27] have truth and Zach uh to basically take
+[01:35:30] some of the ideas that that you've
+[01:35:31] presented maybe do a little bit of a a
+[01:35:34] condense compare contrast to what you've
+[01:35:38] kind of showcased in terms of of course
+[01:35:40] correcting the system uh and and
+[01:35:42] contrasting it to a national socialistic
+[01:35:45] approach which I think would basically
+[01:35:47] aim to provide a similar remedy albeit
+[01:35:50] via a different um mechanism uh and then
+[01:35:53] maybe we can go to a Q&A and and open it
+[01:35:56] up because there's lots of folks in here
+[01:35:57] who are aware of the National Socialist
+[01:36:00] and maybe the true history that they
+[01:36:02] they represent uh but maybe Zach and
+[01:36:05] Truth can kind of walk through how this
+[01:36:07] might mirror some of those ideas how it
+[01:36:09] might differ from some of them and then
+[01:36:10] we can come back and have this this
+[01:36:11] group conversation around it if that's
+[01:36:13] okay with you yeah absolutely what I'm
+[01:36:16] gonna say here too before any of these
+[01:36:17] guys jump in is I'm going to shut down
+[01:36:19] the YouTube stream because I know if we
+[01:36:22] start talking about socialism and Hitler
+[01:36:25] uh the Youtube stream is going to just
+[01:36:27] get hammered and so I might as well just
+[01:36:30] stay ahead of it and I'm just going to
+[01:36:31] encourage everybody who's in YouTube uh
+[01:36:33] who's not following me on X to go over
+[01:36:35] there I don't know if there Ian do you
+[01:36:36] know is there a way to listen to spaces
+[01:36:38] if you're not on X or no you just can't
+[01:36:42] that's that's a good question Zack truth
+[01:36:44] can you listen as a guest or or
+[01:36:49] not I do not think so okay okay that's
+[01:36:52] okay I'm just gonna I'm just going to
+[01:36:54] shut her down now so people in the
+[01:36:56] Stream go and follow the link and I'll
+[01:36:58] I'll see you over there go ahead
+[01:37:02] guys so do you want to proceed
+[01:37:04] first uh truth actually if you wouldn't
+[01:37:07] mind going first I'm just uh finishing
+[01:37:08] up a little bit of house here I'll be
+[01:37:10] done a
+[01:37:12] minute sure the
+[01:37:14] problem so a lot of what C has described
+[01:37:19] just from the legal standpoint and what
+[01:37:21] he's been able to achieve to be able to
+[01:37:23] create this essentially his autonomous
+[01:37:26] little area where he's operating out of
+[01:37:28] uh yeah it is a bit antithetical to what
+[01:37:31] national socialism entails because
+[01:37:33] national socialism would entail more
+[01:37:34] about

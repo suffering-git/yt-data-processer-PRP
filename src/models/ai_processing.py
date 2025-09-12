@@ -473,8 +473,8 @@ class AIProcessingConfig(BaseModel):
     model_config = ConfigDict(extra='forbid')
     
     gemini_api_key: str = Field(..., min_length=32, description="Gemini API key")
-    stage_1_model: str = Field(default="gemini-1.5-flash", description="Model for stage 1 processing")
-    stage_2_model: str = Field(default="gemini-1.5-pro", description="Model for stage 2 processing")
+    stage_1_model: str = Field(default="gemini-2.5-flash", description="Model for stage 1 processing")
+    stage_2_model: str = Field(default="gemini-2.5-pro", description="Model for stage 2 processing")
     embedding_model: str = Field(default="text-embedding-004", description="Model for embeddings")
     max_retries: int = Field(default=3, ge=1, le=10, description="Maximum retry attempts")
     retry_delay: float = Field(default=1.0, ge=0.1, le=60.0, description="Retry delay in seconds")

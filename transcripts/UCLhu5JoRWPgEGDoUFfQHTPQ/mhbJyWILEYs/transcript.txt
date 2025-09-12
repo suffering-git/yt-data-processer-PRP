@@ -1,0 +1,1596 @@
+Video ID: mhbJyWILEYs
+Channel ID: UCLhu5JoRWPgEGDoUFfQHTPQ
+==================================================
+
+[00:00:01] [Music]
+[00:00:11] hey you all farmer Jesse here welcome to
+[00:00:13] the no-till Market Garden podcast
+[00:00:14] episode 23 I have to say I am pretty
+[00:00:16] pumped about today's episode I've been
+[00:00:18] following Richard Perkins for a while
+[00:00:20] via his YouTube channel and a lot of
+[00:00:22] what he is doing informs a lot of what
+[00:00:24] we do on our farm so I was pretty
+[00:00:26] excited to get the opportunity to chat
+[00:00:27] with him we talked about his history
+[00:00:29] with farming about regenerative
+[00:00:30] agriculture and his forthcoming book by
+[00:00:33] that same title we talked about the need
+[00:00:35] for diversity on farms we dive into his
+[00:00:38] no-till systems and the role of design
+[00:00:40] there is so much great info in this
+[00:00:42] conversation first let's get a word from
+[00:00:44] our sponsors because I have a discount
+[00:00:46] code for you all and I think you're
+[00:00:47] gonna want to use it through April 22nd
+[00:00:50] 2019 you can get 10% off of a couple
+[00:00:52] special tools from never sink tools com
+[00:00:55] namely the mutineer and its accessories
+[00:00:57] or the never sink flame leader let's
+[00:01:00] just talk about these tools for a second
+[00:01:02] first then never sink flame for it's
+[00:01:03] part is a lightweight and versatile
+[00:01:05] flame leader that can simply clamp on to
+[00:01:07] the torch head of any standard sized
+[00:01:09] backpack flame leader super easy to
+[00:01:11] maneuver and carry I have used several
+[00:01:13] different flame leaders and for none of
+[00:01:15] them can I use those same descriptors
+[00:01:17] the mutineer if you have not seen it
+[00:01:19] basically imagine a collinear HOH that
+[00:01:21] can become a wire reader that can become
+[00:01:23] a torsion hoe in a matter of seconds as
+[00:01:26] you can interchange the tips for
+[00:01:27] whatever job you are working on it is
+[00:01:29] quite literally every hoe you will ever
+[00:01:31] need check them both out as well as some
+[00:01:33] of the other tools never sink offers
+[00:01:35] find them at never sink tools calm the
+[00:01:37] offer code is no-till underscore cult
+[00:01:40] all caps no - that is no-till underscore
+[00:01:44] cult also as we are winding down this
+[00:01:46] first season with only a handful of
+[00:01:48] episodes left I am hoping to wrap up my
+[00:01:51] challenge for the patreon page that is
+[00:01:54] patreon.com slash farmer Jesse as I say
+[00:01:56] every week we need to get that up to at
+[00:01:58] least $1,000 a month for me to be able
+[00:02:00] to afford a second season of this
+[00:02:02] podcast but really what I mean is simply
+[00:02:04] that I need to be able to afford to pay
+[00:02:06] some people to help me produce it I
+[00:02:08] think my being a full-time farmer adds
+[00:02:11] value to this podcast but also it makes
+[00:02:12] it kind of crazy
+[00:02:13] to do if you have been meaning to sign
+[00:02:15] up now is a great time to do it in
+[00:02:17] general we try to hide very little
+[00:02:19] behind a paywall but it's a bonus for
+[00:02:21] being a patron we are working on some
+[00:02:23] very cool educational events and the
+[00:02:26] patrons either through venmo or patreon
+[00:02:28] or wherever you've donated will be the
+[00:02:30] first to hear about it when they go live
+[00:02:33] that is patreon.com/scishow Jesse or
+[00:02:35] throws the donation to no-till growers
+[00:02:36] at venmo
+[00:02:38] it's like an app on your phone it's
+[00:02:40] actually a very useful app that helps to
+[00:02:42] anyway check that out enough for me
+[00:02:45] let's go to Sweden right with Richard
+[00:02:48] Perkins of Ridgedale permaculture
+[00:02:51] [Music]
+[00:03:02] Richard Perkins welcome to the podcast
+[00:03:04] great to be with you Jesse thanks for
+[00:03:07] having me absolutely so great to have
+[00:03:08] you on I was I was hoping for context
+[00:03:11] maybe we could just start with you
+[00:03:13] telling us a little bit about where you
+[00:03:16] are located and give us a brief overview
+[00:03:18] of Ridgedale permaculture so we are kind
+[00:03:23] of in the middle of Noah in rural Sweden
+[00:03:25] we if you can picture a triangle between
+[00:03:28] Oslo Gothenburg and Stockholm we're kind
+[00:03:32] of in the center of that triangle which
+[00:03:35] is relatively very rural and it's
+[00:03:38] Sweden's got a lot of little micro
+[00:03:40] climates because of access to water we
+[00:03:45] have over a hundred thousand lakes
+[00:03:47] around the country and we're quite close
+[00:03:49] to a rather large lake so you get a
+[00:03:51] little tail of warmer climate zone going
+[00:03:56] north from there and you interestingly
+[00:03:58] in Sweden you find the Similan climate
+[00:04:01] zone - we're in really quite far up
+[00:04:03] north on the inland sea so it becomes
+[00:04:07] very detailed and we're actually in a
+[00:04:09] particularly funny microclimate it would
+[00:04:14] be Swedish zone for tending 3 tending 5
+[00:04:17] it's not really comparable to your
+[00:04:20] climate zones in the States and Canada
+[00:04:23] because we have the Gulf Stream and
+[00:04:25] because we're so far
+[00:04:26] we're at 59 degrees over 59 degrees
+[00:04:30] north so it's a very different type of
+[00:04:33] climate because we have very low
+[00:04:34] sunlight intensity we have a very short
+[00:04:37] growing season as you would expect up in
+[00:04:39] the north of the States and Canada we
+[00:04:42] get about a hundred and ten days without
+[00:04:45] Frost and that can vary plus or minus 20
+[00:04:50] days each year Wow in those three towns
+[00:04:53] that you are the three cities that you
+[00:04:55] mentioned are those do you mark it in
+[00:04:57] all three others no we don't mark it in
+[00:04:59] any of those we sell everything within
+[00:05:01] 50 kilometers of the farm so we're we're
+[00:05:04] working very locally oh that's great
+[00:05:07] okay so can you maybe just give us a
+[00:05:09] little bit of your background how
+[00:05:11] Ridgedale came to be and how you got how
+[00:05:15] you got to Sweden mm-hmm sure well well
+[00:05:18] going a step further back than that I
+[00:05:20] actually came into agriculture through
+[00:05:24] organic crop production and horticulture
+[00:05:27] back when I was 18 I went to agriculture
+[00:05:30] school I decided when I was perhaps 15
+[00:05:33] years old that I would farm one day I
+[00:05:36] didn't come from the farming family but
+[00:05:39] I had some very nature based upbringing
+[00:05:43] and I had some pretty important
+[00:05:46] life-changing experiences around that
+[00:05:49] age with people who live very close to
+[00:05:52] the land and like minority people in the
+[00:05:55] UK who opened a doorway to different
+[00:05:59] ways of living and that ended up with us
+[00:06:03] here somehow it's a long story but I
+[00:06:06] it's interesting because I came into
+[00:06:09] farming through crop production and I
+[00:06:12] worked in that for many years and then I
+[00:06:14] I just got fed up of being incredible
+[00:06:17] hard graft and poor returns I then
+[00:06:21] looked into selling organic foods and
+[00:06:25] worked in that side of the industry for
+[00:06:27] a little while but I knew I always
+[00:06:29] wanted to farm and I'd looked at buying
+[00:06:33] land I lived in Southeast Asia for a few
+[00:06:35] years and I'd considered buying land
+[00:06:37] there
+[00:06:38] and I also looked at land in different
+[00:06:40] parts of Europe before coming here it
+[00:06:44] was kind of by chance that I came here I
+[00:06:46] come and came to run an educational
+[00:06:48] training and when I looked around it was
+[00:06:51] it was at a farm just outside Stockholm
+[00:06:53] and it was a similar size to our farm
+[00:06:56] and it just amazed me that people had
+[00:07:00] these little farms and nobody was really
+[00:07:02] farming and coming from England where
+[00:07:05] access to land is you know very
+[00:07:07] challenging and that's the same in many
+[00:07:09] parts of Europe I just felt like people
+[00:07:12] would give an arm and a leg to have this
+[00:07:15] you know big bands and big open land and
+[00:07:18] and the possibility to get on with it
+[00:07:20] and then I saw the prices of land and
+[00:07:23] properties around the country and at
+[00:07:27] that time I met my partner Hanna and we
+[00:07:31] realized that we could basically afford
+[00:07:33] to buy a farm with cash as it were like
+[00:07:36] our farm here is 25 acres 10 hectares
+[00:07:39] and it was 90 thousand euros which you
+[00:07:43] know in in the UK that would be 900
+[00:07:47] thousand euros and probably with old
+[00:07:49] buildings and we had buildings that are
+[00:07:52] perhaps substandard in Swedish terms but
+[00:07:54] perfectly functionable and we could move
+[00:07:56] in straight away and so that blew my
+[00:07:59] mind because you can't even buy a garage
+[00:08:01] to park a car in in the UK for that so
+[00:08:06] we went all over the country looking for
+[00:08:07] properties we put together so we're not
+[00:08:10] a vegetable farm we have a csa and
+[00:08:13] vegetable production but we found many
+[00:08:15] other things but we wanted to do a whole
+[00:08:18] bunch of different things on the farm
+[00:08:20] and we put a list of about 50 objectives
+[00:08:23] and we actually looked at farms from for
+[00:08:26] up to 30 hectares and we weren't
+[00:08:30] attached to particular enterprises we
+[00:08:33] were attached more to the context of
+[00:08:35] what we were trying to do and a strong
+[00:08:38] part of that is continuation of my
+[00:08:40] educational work which I've been doing
+[00:08:42] for 14 odd years or so so there was a
+[00:08:46] place to root ourselves and and we
+[00:08:49] basically overlaid the climate
+[00:08:51] on to Sweden a really detailed climate
+[00:08:54] map used that to extrapolate keys of
+[00:08:58] towns and communes that fit the climate
+[00:09:02] zones that we were prepared to to endure
+[00:09:05] as it were and then that led us to a
+[00:09:08] very swift way to sift through all the
+[00:09:11] properties on the market that would meet
+[00:09:14] some of our goals some of our goals were
+[00:09:16] being within a certain distance from
+[00:09:18] international travel because I travel a
+[00:09:22] lot or I used to travel a lot more and
+[00:09:24] we knew people would travel to us and
+[00:09:26] with the activities we've been running
+[00:09:28] and somewhere with a you know potential
+[00:09:32] market place to sell the sort of things
+[00:09:35] we were going to produce and and that's
+[00:09:37] you know as many layers and nuances in
+[00:09:40] that because there are properties here
+[00:09:42] in Sweden that are almost given away for
+[00:09:44] free up in the north and you can buy you
+[00:09:48] know 150 hectare farm with incredible
+[00:09:51] buildings for less than a hundred
+[00:09:53] thousand euros but there's a reason for
+[00:09:54] that and that's because the winter is
+[00:09:57] pretty insane and there's no market to
+[00:09:59] sell premium quality food and you know
+[00:10:02] most people in Sweden live in Stockholm
+[00:10:04] and so it's we're really out in the
+[00:10:07] middle of the nowhere and I think that's
+[00:10:09] that's an important point too to really
+[00:10:12] put forth to your listeners is one of
+[00:10:16] the most remarkable things about our
+[00:10:17] farm is that it's working in the middle
+[00:10:20] of nowhere we're not on the edge of a
+[00:10:22] city with a million people we can sell
+[00:10:24] to where we've hustled it and made it
+[00:10:26] work in a very rural setting and I think
+[00:10:29] that's a really important element of
+[00:10:32] what we do so we basically we went
+[00:10:34] around the country looking at I mean I
+[00:10:36] was consulting and working aboard and so
+[00:10:40] I would come back into the country and
+[00:10:42] then we'd get in the car and Sweden's a
+[00:10:44] very long country we're like level with
+[00:10:48] Stockholm in latitude but the country
+[00:10:51] you could drive 15 hours and you're not
+[00:10:53] near the top yet you know so it's a very
+[00:10:57] long drawn-out country and we were
+[00:10:59] zooming around and we would turn up at
+[00:11:01] different places and the
+[00:11:03] the properties are sold his through
+[00:11:05] bidding and so most people would look at
+[00:11:09] a property like ours and they wouldn't
+[00:11:10] call it a farm it's it's actually a
+[00:11:12] subdivision of other farm that's quite
+[00:11:16] common in many countries that when the
+[00:11:18] owners died the property is split up and
+[00:11:21] divided amongst the children so this
+[00:11:23] wouldn't be seen as a commercially
+[00:11:25] viable unit and what people will do is
+[00:11:27] basically rip down the house and barns
+[00:11:30] build a modern you know much better
+[00:11:33] insulated modern standard house and just
+[00:11:36] cut the grass once a year on subsidies
+[00:11:38] and that would be their summer house so
+[00:11:41] we were contending with people obviously
+[00:11:44] living INSCOM that had huge purchasing
+[00:11:47] power compared to us I mean the price of
+[00:11:49] property in Stockholm is is you know
+[00:11:52] what's amongst the most expensive in the
+[00:11:54] world
+[00:11:54] and so we had a very small budget and we
+[00:11:58] were basically looking at properties for
+[00:12:01] less than a hundred thousand euros and
+[00:12:04] happened upon this one at the very end
+[00:12:07] we've been to many properties around the
+[00:12:10] country and just been outbid straight
+[00:12:12] away particularly if a property had any
+[00:12:14] kind of what I would call cute factor
+[00:12:16] you know that would make a nice second
+[00:12:19] holiday home as it were and we were
+[00:12:21] there like designing the land looking at
+[00:12:23] the soil working out can we do what
+[00:12:25] we're trying to do at this place and
+[00:12:27] then BAM the price would go up three
+[00:12:29] times straightaway and we're like so we
+[00:12:31] were losing our confidence and it was
+[00:12:34] getting to the end of the year and we
+[00:12:36] knew that if we didn't purchase a
+[00:12:38] property that year I would then
+[00:12:40] inevitably end up working aboard a lot
+[00:12:43] and we wouldn't get started so the the
+[00:12:46] farm that's become rich Dale is it was
+[00:12:49] actually on the market for many times
+[00:12:51] the price that we bought it for bid it
+[00:12:53] had a lot more forestry attached to it
+[00:12:55] and our neighbor bought a large portion
+[00:12:58] of forestry in that bought the price
+[00:12:59] really considerably lower and it was
+[00:13:03] interesting because I've seen the
+[00:13:05] property before on maps and it looked
+[00:13:08] like the sort of property I was looking
+[00:13:10] for but the photos that they had put
+[00:13:12] online
+[00:13:13] poor and they didn't really do the place
+[00:13:15] justice so we came down and yeah it
+[00:13:19] turned out that the owner had there's a
+[00:13:22] whole beautiful story of how it actually
+[00:13:24] all took place but that's people can
+[00:13:27] read about that in our book or I've made
+[00:13:29] videos on YouTube about that because
+[00:13:31] it's a very touching story but basically
+[00:13:34] it came about that we suddenly had the
+[00:13:36] opportunity to buy this place and I
+[00:13:38] think we got a fantastic deal and I kind
+[00:13:41] of let my partner lead this process
+[00:13:44] because her friend group was closer to
+[00:13:46] Stockholm and so I was moving to a
+[00:13:48] foreign country I didn't really mind
+[00:13:50] where we ended up but I wanted her to
+[00:13:53] feel confident to move away from her
+[00:13:56] roots as it were which worked out really
+[00:13:59] well because she she grew up in Africa
+[00:14:02] and South America and only came to
+[00:14:05] Sweden later in her life so she you know
+[00:14:08] she's used to moving and didn't feel
+[00:14:11] like it was a too big a deal to move
+[00:14:14] away from where she had been living
+[00:14:16] before so we ended up here in the middle
+[00:14:18] of van land which is this is where the
+[00:14:21] highest population of wolves in the
+[00:14:23] country is it's it's a dark forested
+[00:14:26] landscape lots of hills and snow and
+[00:14:29] it's very beautiful but it's a very
+[00:14:32] challenging place to to start a small
+[00:14:34] farm yeah I'm sure and I'm curious
+[00:14:37] because I'm enjoying this story can you
+[00:14:39] tell us a little bit about once you got
+[00:14:42] on that property what was the design
+[00:14:44] process like well to be honest we
+[00:14:47] actually I mean I've been designing
+[00:14:48] properties for a living for a decade or
+[00:14:52] so so I have a lot of experience with
+[00:14:54] laying out whole farm plans and so
+[00:14:57] that's obviously aided our work in a big
+[00:15:01] way and we actually laid out the design
+[00:15:04] for the farm and I believe there's
+[00:15:08] probably you can find traces of this on
+[00:15:12] the internet and we we've seen the
+[00:15:15] property for a few hours and then we
+[00:15:17] were back where we were living near
+[00:15:19] Stockholm and we we designed the
+[00:15:21] property up that winter
+[00:15:23] and we basically spent the last year's
+[00:15:27] 3d printing mountains and a landscape
+[00:15:29] and if you look back at the images I put
+[00:15:32] out before we'd even moved to the farm
+[00:15:34] we've basically created exactly what we
+[00:15:37] laid out from the beginning so we wanted
+[00:15:39] to do
+[00:15:40] we'd like I my focuses regenerative
+[00:15:43] agriculture and that means something
+[00:15:45] quite particular to me which I write
+[00:15:48] them and talk about a lot but for me I
+[00:15:51] wanted to focus on enterprises that
+[00:15:54] strictly build soil and that's where our
+[00:15:58] take on market gardening is quite
+[00:16:00] different to a lot of the market
+[00:16:03] gardeners in that we are doing no dig
+[00:16:06] approach to you know in the way that I
+[00:16:09] can see is the only way to bring
+[00:16:13] vegetable going forward in a way that
+[00:16:15] could be called regenerative because I
+[00:16:18] think most even organic vegetable
+[00:16:20] production is soil depleting so that's
+[00:16:23] been a huge contextual piece is
+[00:16:25] everything we're doing here's got a
+[00:16:26] build so by default that's the number
+[00:16:28] one default condition of regenerative
+[00:16:31] agriculture in my mind if it's not
+[00:16:33] building so and if you can't demonstrate
+[00:16:35] its building soul and you you can't even
+[00:16:38] call it sustainable let alone
+[00:16:39] regenerative so that's been a big focus
+[00:16:42] for us and so we've designed the farm
+[00:16:44] that's based around perennial crops
+[00:16:46] which is tree and berry crops and grass
+[00:16:49] pasture and so our main enterprises here
+[00:16:52] are pastured poultry we have a slaughter
+[00:16:56] Eon farm like we Europe's probably
+[00:16:58] Europe's cheapest approved slaughter
+[00:17:01] facility we run pasture boy lives past
+[00:17:04] turkeys pastored Laius and market
+[00:17:06] gardening making up the main sort of
+[00:17:09] cash flow of the farm but in the
+[00:17:12] background there's all these silver
+[00:17:13] pasture lanes with trees and berry
+[00:17:15] fruits up above the pasture that will
+[00:17:18] come in as time kicks on and become a
+[00:17:21] viable enterprise that needs to no
+[00:17:23] further inputs and so we've really
+[00:17:27] specifically chosen enterprises that are
+[00:17:29] very quick to pay back and make profit
+[00:17:32] immediately and that's a critical thing
+[00:17:35] for anyone starting out in farming we
+[00:17:38] took on the debt of about eighty
+[00:17:40] thousand euros with a plan to pay it off
+[00:17:42] in five years and we've achieved what we
+[00:17:44] set out to do so we're in a wonderful
+[00:17:47] position through a lot of hard work and
+[00:17:50] you know we put in a lot of overtime in
+[00:17:52] the last year's but we've achieved
+[00:17:54] exactly what we laid out through really
+[00:17:57] good design really good management and
+[00:17:59] planning processes and we benefit a lot
+[00:18:02] here from having a long winter of
+[00:18:05] downtime we essentially work extremely
+[00:18:07] hard for six or seven months and then
+[00:18:09] have a very long winter where we have
+[00:18:12] mostly time out it takes about an hour a
+[00:18:15] day on average to do the chores for half
+[00:18:18] the year and so that gives us a lot of
+[00:18:21] time to plan and also then share
+[00:18:23] resources through our riding and
+[00:18:26] and things like this which is which it's
+[00:18:29] great so it's a big focus for us is
+[00:18:31] getting a lot more young people
+[00:18:33] particularly into farming and doing it
+[00:18:35] smart and making good business plans
+[00:18:38] that are achievable and doable and
+[00:18:40] that's come about as a big response to
+[00:18:43] my experience of Agriculture school
+[00:18:45] which left me with more questions and
+[00:18:48] answers and took me on this big journey
+[00:18:50] looking at who is doing what I would
+[00:18:54] consider useful things and interestingly
+[00:18:56] most of the people I look up to and of
+[00:18:59] mine never even went to agriculture
+[00:19:01] school and so then I'm now confronted by
+[00:19:04] a lot of young people either at
+[00:19:07] agriculture school or having just left
+[00:19:09] who are basically taught soil depleting
+[00:19:12] methods that don't seem to evolved for
+[00:19:15] decades and write business plans that
+[00:19:18] are often losing money for years and
+[00:19:21] that just looks like crappy business to
+[00:19:23] me so that's a big focus for us is
+[00:19:26] empowering and informing young people
+[00:19:29] collecting a lot of data and showing
+[00:19:31] people how to go about these things in a
+[00:19:34] really cohesive step-by-step way and
+[00:19:37] it's been proving very effective a lot
+[00:19:39] of people around Europe now are
+[00:19:42] emulating different models with pasture
+[00:19:45] poultry and were able to help people set
+[00:19:48] up slaughter ease because all the
+[00:19:49] regulations and stuff is in place now
+[00:19:51] and then our approach to no dig is is
+[00:19:55] really taking off as well which is
+[00:19:57] fantastic yeah I'd like to get into that
+[00:19:59] a little bit would you talk first how
+[00:20:02] much acreage is under cultivation in
+[00:20:05] terms of your gardens there well acreage
+[00:20:08] is the wrong word it's it's per square
+[00:20:11] yards it's very small and intensive and
+[00:20:15] we have 1,500 square metres of beds I
+[00:20:19] don't know if that's easy for you to
+[00:20:20] translate ok so I googled it in a square
+[00:20:25] metre is a unit of measurement in some
+[00:20:27] countries alright dr. Richard no I'm
+[00:20:29] kidding 1,500 square meters is about
+[00:20:31] 16,000 square feet like roughly a third
+[00:20:34] of an acre I'll try and jump in here and
+[00:20:36] clarify a few of these measurements for
+[00:20:38] those of you named
+[00:20:39] myself who may not be able to do the
+[00:20:42] equation on the fly or more
+[00:20:44] appropriately I guess in the field all
+[00:20:46] right back to Richard so we have 200
+[00:20:48] beds to the 30 feet by 30 inches I'm
+[00:20:55] used to thinking in meters and square
+[00:20:58] meters so we have 200 beds each 30 foot
+[00:21:01] by 30 inches and we have two tunnels
+[00:21:05] that aren't particularly large and so
+[00:21:08] it's a very small market gun but it's
+[00:21:11] very intensive and we're able to get two
+[00:21:13] or three rotations of crops even in our
+[00:21:15] very short growing season here which you
+[00:21:19] can only really achieve up here through
+[00:21:21] pretty much transplanting everything
+[00:21:23] possible because it obviously gives you
+[00:21:25] a both better germination conditions at
+[00:21:29] the start of the year when it can be
+[00:21:31] minus 20 outside and fluctuating you
+[00:21:34] know quite wildly and also to have crops
+[00:21:37] ready to go in the ground as soon as one
+[00:21:39] is out that's great so yeah I'm sure
+[00:21:42] that I mean having the transplants is
+[00:21:45] important are you doing I want to get
+[00:21:47] back to the garden here in a second but
+[00:21:49] are you doing all of your own starts and
+[00:21:52] then what does that process look like or
+[00:21:54] what does that system look like we do
+[00:21:56] alone starts we have a lean-to
+[00:21:58] greenhouse so one contextual thing for
+[00:22:00] listeners aren't familiar with our
+[00:22:02] families is we're really bootstrapping
+[00:22:04] this farm
+[00:22:05] we've done a huge amount in a short time
+[00:22:08] and we've been able to do that by
+[00:22:10] building everything and recycling waste
+[00:22:13] essentially and we've put in just over
+[00:22:18] what we bought the farm for in terms of
+[00:22:20] building up all the water systems and
+[00:22:23] ponds we have big ponds that are feeding
+[00:22:26] the market gardens for irrigation all of
+[00:22:29] the external fencing around the farm
+[00:22:31] tree systems everything we're doing here
+[00:22:34] has cost us about a hundred thousand
+[00:22:37] euros so essentially we've spent less
+[00:22:40] buying and installing our farm then most
+[00:22:45] people in this country spend on a house
+[00:22:46] which they will then take on a debt
+[00:22:50] further
+[00:22:50] majority of their adult life four so
+[00:22:54] that's an important contextual point
+[00:22:56] because we're able to roll like this
+[00:22:58] because we have been quite good at
+[00:23:01] finding resources and that's another
+[00:23:05] benefit of living in such an expensive
+[00:23:07] country so it there's pros and cons
+[00:23:09] everywhere you go right but one thing
+[00:23:12] about Sweden is this extremely highly
+[00:23:15] regulated it has very high tax and it's
+[00:23:19] gotten very expensive cost of living but
+[00:23:22] that means that people's waste is also
+[00:23:25] really useful like the quality of the
+[00:23:28] waste materials is fantastic for example
+[00:23:32] the best story I have is a brand new
+[00:23:35] still chainsaw found in a dump it just
+[00:23:38] needed a new air filter you know and
+[00:23:41] this is mind-blowing for me but one of
+[00:23:44] the biggest resources we've had is the
+[00:23:48] local timber yard like there's most of
+[00:23:51] Sweden is planted with monoculture
+[00:23:53] spruce and 95% of all trees in sweden
+[00:23:56] hospice and it's all privately owned
+[00:23:59] planted forests and says a lot of
+[00:24:02] sawmills all over the place and they
+[00:24:04] work with these huge Volvo front loaders
+[00:24:07] and the industrial pallets of cut lumber
+[00:24:10] you know six meters by a meter high by
+[00:24:13] one meter 20 wide and there's no
+[00:24:16] employees there's just a guy in a big
+[00:24:18] machine so if he knocks one of these
+[00:24:19] pallets over he can't pick it up so they
+[00:24:22] just put it on a pile and in the end
+[00:24:24] they'd ship it up and burn it so we were
+[00:24:27] down at the local timber yard one time
+[00:24:29] and we wanted to buy wood chip for
+[00:24:31] mulching trees when we were first
+[00:24:34] establishing a silver pasture names in
+[00:24:37] the in the fields and we inquired what
+[00:24:41] they were doing with this pile of timber
+[00:24:43] now this pile of timber was x6 metres
+[00:24:45] tall one hundred and something mean as
+[00:24:47] long all of six meter lengths or 18 feet
+[00:24:51] lengths of timber and
+[00:24:55] basically they said we could take some
+[00:24:56] so we came back with a trailer and we
+[00:24:58] were that week we just put farming down
+[00:25:01] and we collected timber and I calculated
+[00:25:04] from leaving the farm filling up the
+[00:25:07] timber coming back dropping it at the
+[00:25:09] farm was the equivalent of getting paid
+[00:25:11] two million euros a year in terms of
+[00:25:14] value collected so as I go what's the
+[00:25:17] point of farming we're gonna collect
+[00:25:18] wood so we collect it we fill the barn
+[00:25:20] with wood and it's allowed us to totally
+[00:25:24] renovate our buildings build all our
+[00:25:26] infrastructure for pastured poultry
+[00:25:28] builder slaughtery build wash and pack
+[00:25:31] stations and the long way back to your
+[00:25:34] question is it allowed us to build a
+[00:25:37] lean-to greenhouse on the side of our
+[00:25:38] house for 1,500 euros and so for context
+[00:25:44] here when we start seeding it's the end
+[00:25:47] of march volumes and then april things
+[00:25:49] start going we don't plan out to you
+[00:25:52] know June here the last frost here is
+[00:25:55] about June the start of June they can be
+[00:25:58] the 6th of 7th of June so we have to
+[00:26:01] start things early otherwise we wouldn't
+[00:26:03] get any crops at all and so what we did
+[00:26:05] is we dug a fan basin about 80
+[00:26:08] centimeters into the ground on the south
+[00:26:10] wall of the house we've got all this
+[00:26:13] bulletproof glass from a stockholm
+[00:26:15] police station that was got for free in
+[00:26:17] exchange for taking it away and we
+[00:26:19] basically watts and concrete there
+[00:26:23] blocks and built a foundation and then
+[00:26:25] built the rest of the thing for free and
+[00:26:27] then that has a so inside the house from
+[00:26:31] that green house is our wood stove that
+[00:26:33] heats the entire house and that's
+[00:26:35] burning for six months of the year and
+[00:26:37] that has a fan that goes into the
+[00:26:39] greenhouse on a thermostat which
+[00:26:41] basically heats our gross space and so
+[00:26:44] in our in in our country we don't have a
+[00:26:47] culture of burning propane it's very
+[00:26:49] very expensive to use propane here so
+[00:26:52] nobody has like tunnels heated with
+[00:26:55] propane like might be more familiar
+[00:26:57] where you are so we needed a really
+[00:27:00] small compact space that we could
+[00:27:02] effectively heat at very low cost and so
+[00:27:05] we've built up a system where we we grow
+[00:27:08] all starts on racks up in the air and
+[00:27:11] it's basically an eight meter by three
+[00:27:15] and a half mile four meter space and we
+[00:27:18] can do all of our starts just in that
+[00:27:20] space heated by the wood stove
+[00:27:22] essentially we have a very small
+[00:27:24] electric heater on the thermostat for
+[00:27:27] the very beginning of the year when it
+[00:27:29] can be -15 outside still just to carry
+[00:27:33] over the night time but essentially it's
+[00:27:36] a you know super low-cost way to do all
+[00:27:39] our starts so those racks have lights on
+[00:27:42] them we use t5 bulbs and at the time we
+[00:27:46] built them I think LEDs were incredibly
+[00:27:49] expensive and to be honest I think t5 s
+[00:27:51] give a better result from what I've seen
+[00:27:53] and so we have two bulbs above each
+[00:27:57] there and all of our different trays for
+[00:27:59] starting tessellate on those racks you
+[00:28:03] can see photos of this on our Facebook
+[00:28:06] or Instagram or whatever so we basically
+[00:28:08] can really maximize the vertical use of
+[00:28:10] this space and have a very energy
+[00:28:12] efficient way to to do starts now the
+[00:28:15] lights are important here because we
+[00:28:17] just don't have enough light to be able
+[00:28:20] to start plants that early and for
+[00:28:24] context here you can't grow things over
+[00:28:26] the winter like it's barely possible to
+[00:28:29] overwinter things because there's just
+[00:28:31] no light like we are really far north so
+[00:28:35] the light is a big factor here yeah and
+[00:28:39] then I'm sure in the middle of the
+[00:28:40] summer you run into issues of having I
+[00:28:44] wouldn't say too much light but I would
+[00:28:46] think that in the middle of a summer
+[00:28:47] don't you have almost twenty-something
+[00:28:49] hours of where we are we get about 18
+[00:28:52] and like we are still relatively very
+[00:28:54] fast South in Sweden and but up here you
+[00:28:59] get the Northern Lights and you get 18
+[00:29:00] hours of sunlight it never really goes
+[00:29:02] dark but it goes dusky the main problem
+[00:29:06] we have with that is the Laing flock the
+[00:29:09] laying hens we have 1,200 laying hens in
+[00:29:11] three egg Mobile's but they don't go to
+[00:29:13] sleep until it gets dark so that's 11
+[00:29:16] o'clock at night in the summer
+[00:29:19] and that means someone has to be awake
+[00:29:20] to go shut them up which that can be a
+[00:29:23] bit tedious but then just as you're
+[00:29:26] getting used to that the nights start
+[00:29:28] drawing in so at this latitude you don't
+[00:29:31] really have spring or autumn it goes
+[00:29:34] very quickly from winter to you know
+[00:29:37] trees in full leaf and everything
+[00:29:39] pumping again it's a very quick
+[00:29:40] transition so you get used to it then as
+[00:29:44] soon as you got used to staying up all
+[00:29:46] night it's getting dark by four o'clock
+[00:29:48] again but the main benefit you get from
+[00:29:51] the it's a very low Sun intensity but
+[00:29:54] very long hours you get particularly
+[00:29:58] good chemical composition in things like
+[00:30:02] aromatic herbs excuse me and some of the
+[00:30:06] berry fruits so you get a lot more
+[00:30:10] nutria snoot release idly dense food as
+[00:30:14] it were in these regions because of that
+[00:30:17] but otherwise it's you know things are
+[00:30:21] generally pretty slow in this part of
+[00:30:25] the world just because of low light and
+[00:30:27] also low temperatures and a low total
+[00:30:30] accumulated heat so it's it's a tough
+[00:30:34] environment for veg growers but there
+[00:30:36] are some of our past students up even
+[00:30:40] further north and and having a really
+[00:30:42] good go at it so that's great I'd like
+[00:30:45] to get maybe a little bit into the
+[00:30:47] technical details of that garden for a
+[00:30:50] minute so maybe you could just take us
+[00:30:53] back and kind of give us an outline of
+[00:30:56] how you set up those gardens and that we
+[00:30:59] can get into maybe maintenance and that
+[00:31:01] prep and that sort of thing sure well
+[00:31:04] we've made beds in different ways and
+[00:31:06] the very first beds we made were
+[00:31:09] literally putting down 15 centimeters of
+[00:31:12] composted manure hay so 15 centimeters
+[00:31:16] is right around six inches deep it's
+[00:31:18] pretty deep straight on what have been
+[00:31:20] lawn for decades maybe hundreds of views
+[00:31:24] and those beds have remained the the
+[00:31:30] most weed free and perfect there
+[00:31:33] we've also made beds where we have
+[00:31:35] tilled first and then immediately made
+[00:31:38] them no dig and that works fine too but
+[00:31:42] they have there's been slightly more
+[00:31:45] weed pressure now when we're talking
+[00:31:46] about weeds we do not have weed pressure
+[00:31:49] we don't we don't really have wheeling
+[00:31:52] tools we weed
+[00:31:54] one or two days a year we'll just go
+[00:31:56] around and clean it up around the edges
+[00:31:58] but we don't really have a need for
+[00:32:01] weeding tools and that's one of the
+[00:32:03] great benefits of no big if you do it
+[00:32:06] right in the beginning it will get rid
+[00:32:08] of a lot of the tenacious weeds we have
+[00:32:11] couch grass horse tail buttercups
+[00:32:16] I mean we've essentially built all of
+[00:32:18] our beds on either what was alone for
+[00:32:21] decades or what was pasture so that's
+[00:32:24] you know that's as tough as it can get
+[00:32:27] you need the right amount of material
+[00:32:30] from the get-go and like 15 centimeters
+[00:32:33] and that's a lot it adds up and so
+[00:32:37] you've got to have enough material it's
+[00:32:38] it's the sort of thing if you if you put
+[00:32:41] yourself too thin
+[00:32:43] you'll basically just grow really good
+[00:32:45] grass
+[00:32:47] you're gonna put it down thick enough
+[00:32:49] and I would say the ideal time a doula
+[00:32:52] is in the autumn and then let the bed
+[00:32:55] sit over the winter and plant them up in
+[00:32:58] spring but the first beds we made we put
+[00:33:02] straight down on the ground and planted
+[00:33:04] them up within a few weeks and they
+[00:33:06] remain totally weed free very productive
+[00:33:09] what we do here is we put wood chips in
+[00:33:12] our paths so we're working with 75
+[00:33:15] centimeter beds and 30 centimeter pass
+[00:33:18] that's maybe 12 inches for paths path
+[00:33:22] space depends on your flexibility etc
+[00:33:26] I'm used to
+[00:33:27] crouching on my like crouching down as a
+[00:33:32] pose like I learned to do in Southeast
+[00:33:35] Asia and I can do that for hours so a 12
+[00:33:38] inch path is perfect for me if you're
+[00:33:40] less flexible maybe you need a bit
+[00:33:42] little bit wider
+[00:33:44] but we put actually cardboard rolls
+[00:33:47] underneath the pathway and would chip on
+[00:33:50] top and that's been really successful
+[00:33:53] we've made beds where we put cardboard
+[00:33:56] on top of the pasture where by packaging
+[00:33:58] cardboard that comes in rolls that are
+[00:34:00] the same width as the bed and we can
+[00:34:02] just roll it out and cover it with
+[00:34:04] compost we did that on the beds that we
+[00:34:06] tilled in places and they were there's
+[00:34:10] definitely less weed coming back through
+[00:34:12] that than where we didn't put any
+[00:34:14] cardboard but I would say it's just
+[00:34:18] optimal to not put and to not till at
+[00:34:21] all tillage create so many of the
+[00:34:23] problems for the market gun and it's
+[00:34:26] such a conditioned mindset that we must
+[00:34:28] till and it's you know it takes I see
+[00:34:31] people's brains wrangling when they come
+[00:34:34] and look at things because it's just so
+[00:34:36] far away from what we're told by most
+[00:34:40] people but for sure the best beds that
+[00:34:43] we've created have just been straight
+[00:34:46] composted manure like really well aged
+[00:34:48] do you want 12 to 18 months aged manure
+[00:34:51] so that any bedding like straw et cetera
+[00:34:54] is broken down and we've used our own
+[00:34:58] compost we've used bought-in compost we
+[00:35:01] now make enough compost through our deep
+[00:35:03] litter system so for context here in the
+[00:35:06] winter our laying hens go into a poly
+[00:35:09] tunnel which is producing more value in
+[00:35:12] eggs over winter than it produces in
+[00:35:15] intensive tomatoes so we can have 800
+[00:35:18] laying hens in the space that you can
+[00:35:21] grow a thousand high-intensity tomarlo
+[00:35:23] plants but it's making 40,000 years of
+[00:35:26] eggs over that winter time so it's it's
+[00:35:28] a lot more valuable to us as a livestock
+[00:35:30] shelter so then the they in the winter
+[00:35:34] time the layers will go on to peat moss
+[00:35:37] as a deep litter and deep litter needs
+[00:35:40] to be done really well a to manage the
+[00:35:43] creation of good compost but B to create
+[00:35:46] good conditions for the livestock in the
+[00:35:48] long winter here and we we raised them
+[00:35:51] without any external heat or light so
+[00:35:53] they get the natural sunlight so it
+[00:35:55] doesn't mess up their
+[00:35:56] circadian rhythm in that way and that
+[00:36:00] seems to work well first but the
+[00:36:02] important thing is we have access to a
+[00:36:05] lot of people here and we actually when
+[00:36:07] we bought the property we we own a peat
+[00:36:10] swamp or we everyone in the village is
+[00:36:13] entitled to a share of the peat swamp
+[00:36:16] which people used to cut here as animal
+[00:36:18] bedding because it's naturally
+[00:36:20] antiseptic and it's a massively
+[00:36:22] absorbent material you would typically
+[00:36:25] cut it in the spring and hang it's on
+[00:36:28] special wooden racks you make in the
+[00:36:31] peat swamp and let it dry because 95
+[00:36:33] percent of the weight is it's just water
+[00:36:36] and then you carry back the light
+[00:36:38] material which is a hundred percent
+[00:36:39] carbon and so then we're letting our
+[00:36:43] will put down maybe 20 centimetres of
+[00:36:45] that and we let the well first we'll let
+[00:36:48] the layers in to just clean up any weed
+[00:36:50] seed any plant material once that's all
+[00:36:53] cleared down at the end of the growing
+[00:36:54] season then we'll come in put 20
+[00:36:56] centimeters of peat down and put the
+[00:36:58] nest boxes and perches etc and then
+[00:37:02] basically once a week we're adding maybe
+[00:37:04] I don't know the figure in kilos but we
+[00:37:10] end up with about four or five tonnes at
+[00:37:12] least of good bedding out of there and
+[00:37:15] then we also have cows so we do them on
+[00:37:18] a deep litter too often with peat
+[00:37:19] sometimes with straw and then we combine
+[00:37:22] those two and compost it down for the
+[00:37:25] next year and that gives us now enough
+[00:37:28] material to run the market garden from
+[00:37:30] and in fact at the end of last season we
+[00:37:33] covered all the beds with that material
+[00:37:35] in the past we've also purchased in
+[00:37:38] compost which was organic compost made
+[00:37:41] from boiler manure cow manure and
+[00:37:44] bedding which is essentially what we
+[00:37:46] have on the farm so that saves a huge
+[00:37:50] cost for us because we need bedding for
+[00:37:52] the animals anyway to keep them sanitary
+[00:37:54] but regardless of that I think - you
+[00:37:57] know initially we invested five thousand
+[00:37:59] euros on compost but that's
+[00:38:03] you know as a running cost it's very low
+[00:38:05] compared to all the other enterprises
+[00:38:07] like market gardening has one of the
+[00:38:09] lowest running costs of any enterprise
+[00:38:11] it just happens to have the highest
+[00:38:13] labor cost right hey you all just gonna
+[00:38:17] jump in here real quick and get a word
+[00:38:19] from our other show sponsors like banner
+[00:38:20] greenhouses banner is a family-owned
+[00:38:23] certified organic flour and vegetable
+[00:38:25] plant producer this second-generation
+[00:38:27] farm has been producing plant starts
+[00:38:29] since 1991 and they are extremely good
+[00:38:31] at it in fact this is a sponsor that my
+[00:38:34] partner in no-till growers kaam Jackson
+[00:38:36] and I specifically sought out because of
+[00:38:38] how much we love their product and know
+[00:38:40] you will too I have some banner
+[00:38:42] transplants in my garden as I speak
+[00:38:44] their greenhouse is an outdoor growing
+[00:38:46] area cover 18 acres and enable them to
+[00:38:48] provide optimum growing conditions for
+[00:38:50] each cultivar get C COF certified
+[00:38:53] organic vegetable and flower transplants
+[00:38:55] delivered straight to your farm it's as
+[00:38:57] simple as creating an account
+[00:38:58] choosing a crop and a desired plug size
+[00:39:01] then designating what week you want them
+[00:39:04] to arrive whether you want to simplify
+[00:39:06] your transplant production or don't yet
+[00:39:08] have a prop house and get a better start
+[00:39:10] with banner greenhouses today's show is
+[00:39:12] also brought to you by growing for
+[00:39:14] market magazine for 28 years growing for
+[00:39:16] market has been D source from direct
+[00:39:18] food and flower growers all gfm content
+[00:39:21] is custom written for the magazine by
+[00:39:22] farmers like myself and others who get
+[00:39:25] their hands dirty and know what they're
+[00:39:26] doing they do not recycle content that
+[00:39:28] you've seen elsewhere it is a
+[00:39:29] consistently good magazine if you do
+[00:39:32] farmers market CSA farm stand pick your
+[00:39:34] own florist sales or wholesaling your
+[00:39:36] business is different from any other
+[00:39:38] kind of farming whether your commercial
+[00:39:39] grower just want to grow like one
+[00:39:41] subscribe to gfm for the nitty-gritty of
+[00:39:43] growing marketing in the business of
+[00:39:45] small farming ten times a year available
+[00:39:47] as a paper magazine digital download or
+[00:39:49] both
+[00:39:49] subscribe to G FM for the latest on
+[00:39:51] market farming there's information on
+[00:39:53] growing vegetables and flowers in every
+[00:39:55] magazine and I will add lots of good
+[00:39:58] no-till articles use the coupon code
+[00:40:00] no-till to get 20% off any subscription
+[00:40:02] through growing for market com or call
+[00:40:05] eight hundred three zero seven eight
+[00:40:07] nine for nine subscribers always get 20%
+[00:40:10] off the carefully curated selection of
+[00:40:12] market farming books gfm carries
+[00:40:14] including podcast guest Angie
+[00:40:16] him editor Andrew mefford's brand-new
+[00:40:18] book the organic no-till farming
+[00:40:20] revolution where mefferd interviews 17
+[00:40:22] different growers using no-till and
+[00:40:24] gives an overview of the techniques
+[00:40:25] providing a roadmap for anyone
+[00:40:27] interested in starting a no-till farm or
+[00:40:29] converting an existing one to no or less
+[00:40:31] tillage that's growing for market.com
+[00:40:33] alright thank you for supporting our
+[00:40:35] show sponsors back to Richard I'm so
+[00:40:38] glad you went into the compost thing
+[00:40:39] because I was curious about that
+[00:40:40] especially where you're located what
+[00:40:42] kind of materials you were using are you
+[00:40:45] can you give us just a little bit of a
+[00:40:48] technical detail here in terms of how
+[00:40:52] can you give us an idea of how you are
+[00:40:54] flipping beds are you especially with
+[00:40:57] things like baby greens baby greens in
+[00:41:00] the only downside to no dig I've seen
+[00:41:03] but it's really not a big deal anyway we
+[00:41:06] will typically start the like we use
+[00:41:09] very simple tools but effective tools
+[00:41:11] and in the beginning we've always first
+[00:41:14] off broad fall to bed after the winter
+[00:41:16] we basically don't need to board for
+[00:41:19] most of the beds now because it doesn't
+[00:41:22] bring any benefit and one thing I would
+[00:41:26] make clear straight away is we always
+[00:41:28] leave the roots of plants in the ground
+[00:41:30] except for baby greens but all other
+[00:41:32] roots are left to decompose in the
+[00:41:34] ground because that's a huge amount of
+[00:41:36] resource that feeds us all food web and
+[00:41:40] that's our focus in market gardening is
+[00:41:42] how do you combine the best market
+[00:41:45] garden planning with the best soil care
+[00:41:46] because most market gardeners doing the
+[00:41:51] same thing that's been done for decades
+[00:41:53] there's been no radical overhaul in
+[00:41:55] terms of really building soil and really
+[00:41:59] trying to copy ecosystem processes which
+[00:42:01] is what we are doing with no big and the
+[00:42:05] benefits of that are great and we can go
+[00:42:06] into that bit more but basically we are
+[00:42:08] laying down material let it sit over the
+[00:42:12] winter come back in the spring we
+[00:42:14] actually cover it in the winter we'll
+[00:42:16] put a nonwoven geo textile down just to
+[00:42:20] put it to bed
+[00:42:21] and it allows things like earthworms to
+[00:42:24] become a lot more you know they're
+[00:42:27] they'll remain
+[00:42:28] they've rounded the surface for longer
+[00:42:30] or stand up again quicker I just
+[00:42:32] uncovered the beds as the snow melted
+[00:42:34] away a couple of days ago and they're
+[00:42:37] ready to go and there's it's just full
+[00:42:39] of earthworms up at the top even though
+[00:42:40] the soil is extremely cold still and so
+[00:42:45] we'll come through with the board fault
+[00:42:46] but we don't use a board fork in such an
+[00:42:50] intense way as some might we really just
+[00:42:53] wheel it and we're not you don't really
+[00:42:57] know this we've been through with it
+[00:42:59] we're not we're certainly not breaking
+[00:43:01] up the soil so much with it
+[00:43:03] now we have very different soils around
+[00:43:05] the farm we have sandy layers that are
+[00:43:08] just pure building sand basically and we
+[00:43:11] have some heavy clay and and that's
+[00:43:14] where we actually tilled some of the
+[00:43:16] beds first because it had been it was a
+[00:43:19] heavy clay soil that had been used as a
+[00:43:22] carpark with forestry machines and all
+[00:43:24] kinds of stuff for years so it was super
+[00:43:26] heavily compacted the soils here quite
+[00:43:29] high in magnesium in that the the Clay's
+[00:43:31] go extremely dense and hard and so we
+[00:43:36] thought we would till that one first I
+[00:43:38] don't think you you need to we just
+[00:43:41] chose two because we were going to
+[00:43:42] actually plan it out straight away not
+[00:43:44] leave it
+[00:43:45] and so the basic process is being bored
+[00:43:50] forking come along with a rake rake out
+[00:43:53] of the beds we're using a 75 centimeter
+[00:43:55] rake bed roll it with a you know like a
+[00:44:00] roller from Johnny's or whatever if
+[00:44:01] we're marking out transplants or making
+[00:44:04] a nice surface for seating and we
+[00:44:07] basically only use a six row cedar or
+[00:44:10] transplant and we're starting to use the
+[00:44:13] paper pod as much as we can and that's
+[00:44:16] basically the tools that we were using
+[00:44:20] we don't need anything more technical
+[00:44:23] than that if we're then taking a crop
+[00:44:25] out say we take our broccoli we will
+[00:44:28] harvest broccoli once the plants are
+[00:44:30] done we'll come back and we'll cut them
+[00:44:32] right to the ground but just below the
+[00:44:34] ground level to facilitate that material
+[00:44:37] running down the the upper part of the
+[00:44:39] plant that's non sellable will go to
+[00:44:42] livestock pigs in the past or chickens
+[00:44:46] etc all my good compost or reduce a lot
+[00:44:50] of it a juicer is a fantastic thing to
+[00:44:52] have on a farm I mean you can you know
+[00:44:54] most of the nutrient in vegetables it's
+[00:44:56] a bit B you don't sell in a way that's
+[00:44:59] something we do a lot of too and we'll
+[00:45:03] cut those stems down just below the
+[00:45:05] surface level and will transplant
+[00:45:08] straightaway into it again and if it's
+[00:45:11] the only problem is things like
+[00:45:13] mescaline where we actually take it out
+[00:45:16] whereas most growers would till it back
+[00:45:18] in but we just don't till at all so that
+[00:45:22] takes a little bit of time it's really
+[00:45:24] not a big deal doesn't take that much
+[00:45:26] time and it comes out pretty easy cuz
+[00:45:28] our soil is so well worked
+[00:45:30] now also lose from the life in it when
+[00:45:34] the amount of compost on it and in that
+[00:45:38] case we would rake it out all possibly
+[00:45:41] add material if it's the end of a season
+[00:45:43] we might just cover it with some rough
+[00:45:46] compost and leave it sitting over the
+[00:45:49] winter and that will kill it back so it
+[00:45:52] depends on different you know
+[00:45:54] circumstances all the time of year but
+[00:45:57] we'll add compost whenever needed and
+[00:45:59] typically
+[00:46:00] this season we're gonna add a whole
+[00:46:01] bunch of compost and woodchip again so
+[00:46:04] that's woodchips happening on a kind of
+[00:46:07] five year cycle and one downside of this
+[00:46:11] country is that you can pretty much only
+[00:46:13] get spruce wood chip which is not ideal
+[00:46:16] but we haven't seen any negative effect
+[00:46:19] with nutrient robbing or anything like
+[00:46:22] that and it takes a long time to break
+[00:46:24] down which is kind of handy as a pathway
+[00:46:27] and I have yeah I haven't noticed
+[00:46:30] anything bad about it I would prefer to
+[00:46:32] have deciduous trees as wood chip to put
+[00:46:36] in the pathways and that's because then
+[00:46:40] I could inoculate it with edible fungi
+[00:46:43] for example but that's just a nice thing
+[00:46:46] if you can do it but we've seen no
+[00:46:48] negative effect of having spruce and a
+[00:46:51] lot of benefits of having wood chip
+[00:46:52] paths it's it holds a lot of moisture
+[00:46:55] which can be fantastic in like we've
+[00:46:58] just been through the biggest drought in
+[00:47:00] 120 years in Sweden last year so that
+[00:47:03] really helps and it also alleviates wet
+[00:47:06] spots if it's like we often get a lot of
+[00:47:09] rain here and typically we would have
+[00:47:11] rain evenly distributed across the whole
+[00:47:13] year and there are some areas where the
+[00:47:15] guns would naturally have pooling water
+[00:47:17] but the wood really helps without
+[00:47:19] them you don't we don't have mud on our
+[00:47:22] boots
+[00:47:23] working in the garden which is just nice
+[00:47:25] and also our crops are incredibly clean
+[00:47:28] so we actually don't need to wash a
+[00:47:29] whole bunch of our crops like will we
+[00:47:32] will avoid washing anything we don't
+[00:47:34] have to you can pull all the roots out
+[00:47:36] by hand and they just need a quick spray
+[00:47:38] and things like salad greens and
+[00:47:40] lettuces we don't need to wash and if
+[00:47:42] you can avoid washing then that's the
+[00:47:45] way to go because it saves a whole bunch
+[00:47:48] of time obviously but it also saves the
+[00:47:50] shelf life and the product - yeah that's
+[00:47:53] a great point about washing I want to
+[00:47:55] hear a little bit about this drought cuz
+[00:47:58] that was really crazy I was watching
+[00:48:00] your videos last year as they was going
+[00:48:03] on and I'm curious and that must have
+[00:48:06] been maddening knowing that you all have
+[00:48:07] thousands of lakes in that country I was
+[00:48:11] I'm just curious like what are some of
+[00:48:13] the
+[00:48:13] lessons that you took from that drought
+[00:48:15] how has that changed your approach or
+[00:48:18] for just thinking well it's quite
+[00:48:20] interesting when going a few directions
+[00:48:21] with that the first thing about the
+[00:48:24] lakes is you certainly can't draw like
+[00:48:27] in in that kind of circumstance you're
+[00:48:29] not allowed to draw water out the lakes
+[00:48:31] either they're protected but but then so
+[00:48:36] we have a quarter of a million litre
+[00:48:39] geosynthetic lined ponds GCL
+[00:48:44] geosynthetic clay liner and we that's a
+[00:48:47] wonderful material it's about five euros
+[00:48:49] a square metre and it weighs a huge
+[00:48:53] amount so a big part of the cost is
+[00:48:54] transport but it's the best material for
+[00:48:56] building ponds if you don't have grounds
+[00:49:00] with enough of the right type of clay to
+[00:49:02] hold water
+[00:49:03] that stuff's amazing you can put an iron
+[00:49:06] bar through it and it's is full with
+[00:49:08] bentonite clay and that just it seals up
+[00:49:11] against anything it's a wonderful
+[00:49:12] material that we use whenever we do
+[00:49:14] water works and that supplies the market
+[00:49:18] garden but it fills up from the stream
+[00:49:21] we have two streams running through the
+[00:49:23] farm and it fills up from the small one
+[00:49:25] and a small string spring that we've
+[00:49:27] tapped back to the source and led to the
+[00:49:30] pond - typically that will refill with
+[00:49:33] mortar every 48 hours but we cannot
+[00:49:37] access we typically take water from
+[00:49:40] about 40 centimeters below the surface -
+[00:49:43] like a foot and a half below the surface
+[00:49:45] by having a float in a weight on the
+[00:49:47] inflow to the pump there and we can't
+[00:49:51] take water right to the bottom because
+[00:49:52] you know there's too much sediment and
+[00:49:55] it will clog the filter so we have a
+[00:49:57] disc filter that makes sure it's okay
+[00:50:00] we've run impact heads around the garden
+[00:50:02] and we Ward everything with aerial
+[00:50:04] watering and that's the most effective
+[00:50:09] for high intensity cropping now
+[00:50:11] typically you know some people would say
+[00:50:13] well why don't you have drip it saves
+[00:50:15] water in the circumstance like last year
+[00:50:18] but drips you know if you live in a hot
+[00:50:20] dry land where you know dry land being
+[00:50:23] by definition or landscape where
+[00:50:25] evapotranspiration exceeds precipitation
+[00:50:29] and yes I would have drip but you would
+[00:50:32] need different drip spacings for each
+[00:50:34] crop you would need different amounts of
+[00:50:36] headers so a different amount of
+[00:50:39] takeoffs on all the headers for
+[00:50:40] different amounts of rows in the bed and
+[00:50:43] it's not ideal for high intensity
+[00:50:45] cropping at all in our circumstance so
+[00:50:51] yeah i'm sidetracking well going back to
+[00:50:54] the drought the by June last year all of
+[00:50:59] the slaughterers were booked up for a
+[00:51:01] year straight people with 400 head of
+[00:51:03] dairy cows were selling off half their
+[00:51:05] herd locally just because they knew they
+[00:51:07] wouldn't have winter feed like him it
+[00:51:09] was a catastrophe and interestingly
+[00:51:12] every year that I've been here has been
+[00:51:14] extreme we've had the weather spring the
+[00:51:17] coldest spring the driest spring and the
+[00:51:20] driest summer we have a hundred and ten
+[00:51:23] days without rain I think and so we had
+[00:51:26] grass our recovery time in our grass is
+[00:51:30] about 14 days at the quickest and 45
+[00:51:35] days as it slows off in the season we
+[00:51:38] had grass that didn't start we going for
+[00:51:40] 90 days which is just unheard of here
+[00:51:44] and it was a catastrophe for the market
+[00:51:47] gun because we we were basically able to
+[00:51:50] run the pump for about 25 minutes before
+[00:51:53] it would clog the dis filter because we
+[00:51:55] were sucking down from the bottom of the
+[00:51:57] pond
+[00:51:57] typically we can run that pump for hours
+[00:52:00] it's putting about 4 cubic meters of
+[00:52:03] water down an hour and we can typically
+[00:52:06] run it for hours without clogging up so
+[00:52:09] that just gives you no reference for
+[00:52:11] them so I was almost going to call the
+[00:52:14] garden so I think we lost about 30
+[00:52:16] percent of our revenue last year from
+[00:52:18] from loss of production but one thing we
+[00:52:23] did that was very interesting and I
+[00:52:25] don't I can just say what happened I
+[00:52:27] don't know what I think about it yet but
+[00:52:29] we bought in a load of compost made from
+[00:52:33] byproducts of the papermaking industry
+[00:52:37] and I don't know exactly what part of
+[00:52:40] the process it's from is extremely cheap
+[00:52:42] and it's pH neutral and it's marketed as
+[00:52:46] a slow Li's carbon for agricultural soil
+[00:52:52] now when this stuff turned up you know
+[00:52:55] it's really very cheap compared to
+[00:52:57] compost and big ten cubic meter loads
+[00:53:00] were being dropped off at the farm and I
+[00:53:02] looked at it and I was second no we're
+[00:53:04] not putting this anywhere near our beds
+[00:53:07] and as the drought continued it was like
+[00:53:12] well basically I need to send the
+[00:53:14] employees home and shut this thing down
+[00:53:16] so let's just let's try it out and I'm
+[00:53:20] really glad we did it it was kind of
+[00:53:22] gray color when we got it and still warm
+[00:53:25] and I just felt like this is a million
+[00:53:27] miles from what I want to put on my beds
+[00:53:29] but I think the water holding capacity
+[00:53:32] of the material is it's got no nutrient
+[00:53:35] in it but it's amazing sponge for water
+[00:53:40] and we I think there's some videos from
+[00:53:42] this some on YouTube where the beds just
+[00:53:44] look baked and you just scratch away the
+[00:53:47] top millimeters and it's just holding
+[00:53:49] moisture beautifully and I was quite
+[00:53:51] impressed by it too the extender I'm
+[00:53:53] buying some more this year just to do
+[00:53:56] some more experimenting with it because
+[00:53:58] I don't know I actually don't know what
+[00:54:01] it is but it's it's an interesting yeah
+[00:54:07] I don't know what else to say about that
+[00:54:09] but it it's a big part of drought
+[00:54:13] proofing I mean it's not something I
+[00:54:15] would normally consider because we have
+[00:54:18] too much water most of the time and it
+[00:54:20] usually rains very evenly throughout the
+[00:54:22] year if you look at history obviously
+[00:54:24] climate weirding is going on and up at
+[00:54:28] the extremes of latitudes
+[00:54:30] I think that whaling becomes more
+[00:54:32] unpredictable the swings are bigger and
+[00:54:35] I know a lot of people in Europe had
+[00:54:38] droughts but it was very extreme
+[00:54:41] relatively here and carbon is so
+[00:54:45] important in soil moisture there's so
+[00:54:47] many reasons why carbon is important in
+[00:54:49] soil but one of
+[00:54:51] biggest reasons is a particle of humus
+[00:54:54] in the soil can hold four particles of
+[00:54:56] water onto it which means if you're
+[00:54:59] increasing soil organic carbon by 1% you
+[00:55:03] can hold something like five hundred and
+[00:55:05] forty-five thousand liters of water per
+[00:55:08] Hank doing the topsail okay so I did
+[00:55:10] look this up and that would be almost
+[00:55:12] sixty thousand gallons of water per acre
+[00:55:15] but I should say that most of what I
+[00:55:17] could find has that estimated about
+[00:55:18] twenty thousand gallons per acre per one
+[00:55:20] percent increase in organic matter that
+[00:55:22] said this stuff is super complicated
+[00:55:24] there are a lot of factors so it's it's
+[00:55:26] really kind of hard to say either way we
+[00:55:29] can all pretty much agree that it's a
+[00:55:31] boatload like a literal boatload of the
+[00:55:33] amount of water of one percent increase
+[00:55:35] could hold is probably literally enough
+[00:55:37] to float a boat anyway dr. Richard now
+[00:55:40] if you're in a market garden you are not
+[00:55:42] aiming for one percent increase your
+[00:55:44] aiming for ten fifteen percent increase
+[00:55:47] because you need organic matter to feed
+[00:55:50] this system that is designed to feed
+[00:55:55] these plants that have been bred to
+[00:55:57] consume organic matter you know these
+[00:55:59] are the most highly inbred the source
+[00:56:02] sucking plants that we know of and so
+[00:56:06] we've got to keep putting that organic
+[00:56:08] matter down to drive the system and
+[00:56:10] that's a fundamental way to approach
+[00:56:13] market gardening it's the most resource
+[00:56:15] intensive farm enterprise going you know
+[00:56:19] at the other end of the inspector
+[00:56:20] spectrum you have sunlight turning to
+[00:56:23] grass turning to flesh and the only
+[00:56:25] thing exported off-site this is bones
+[00:56:28] which you can potentially recover anyway
+[00:56:30] but with market gardening we are taking
+[00:56:32] basically animal products from someone
+[00:56:35] else's farm typically and exporting all
+[00:56:37] this nutrient off-farm and it's it's a
+[00:56:40] it's a one-way ticket out of the farm
+[00:56:42] gate and so we have to have a source of
+[00:56:45] organic matter compost is by far you
+[00:56:49] know good mixed animal manure based
+[00:56:51] compost it's by far the best material
+[00:56:54] but I'm interested in trying different
+[00:56:56] things because it's not always very easy
+[00:56:59] to find good compost like I know that
+[00:57:01] there are some great compost makers over
+[00:57:03] that side of the Atlantic but over in
+[00:57:06] these parts it's very hard to find good
+[00:57:08] compost and that's the case for for many
+[00:57:10] people in Europe I have a lot of
+[00:57:12] students further south in Europe who
+[00:57:13] just can't even buy compost at all not
+[00:57:16] even you know shoddy compost so we've
+[00:57:19] got to find ways to make it on farm it's
+[00:57:21] a big part of why I promote mixed
+[00:57:24] farming is that you know we've seen
+[00:57:27] market gardening rise in popularity more
+[00:57:29] than any other farm enterprise and it's
+[00:57:32] largely because you can do a decent
+[00:57:35] revenue on a very small space and
+[00:57:37] there's a very low barrier to entry
+[00:57:39] there's a very low running costs you
+[00:57:41] don't need huge technical skills there's
+[00:57:44] nothing trying to kick you in the face
+[00:57:45] or eat you and that you know it's really
+[00:57:49] accessible for people but often people
+[00:57:52] you know if you look at a typical
+[00:57:54] Facebook meme you see growing vegetables
+[00:57:57] good sustainable eating me bad whatever
+[00:58:00] but it's it's actually the whole other
+[00:58:02] way around when we look at the
+[00:58:03] generative agriculture it's vegetable
+[00:58:05] growing is the most labor-intensive it's
+[00:58:09] very productive per square meter but it
+[00:58:11] takes a huge amount of resources that
+[00:58:13] typically come from industrial
+[00:58:15] productions that you might not want to
+[00:58:17] associate with these lovely organic
+[00:58:19] vegetables and so it's a big missing
+[00:58:23] part of the pie in my mind is we need a
+[00:58:25] lot more integrated small farms that are
+[00:58:28] able to cycle nutrients right there and
+[00:58:30] if you look back at agricultural history
+[00:58:32] farms will always mix they have the
+[00:58:34] animals on pasture their tree systems
+[00:58:36] and they have small amounts of intensive
+[00:58:39] annual production and that's the way I
+[00:58:41] think I like to look at it is you know
+[00:58:45] how how would it look to create
+[00:58:51] community resilience you know food
+[00:58:53] security what does it look like it looks
+[00:58:55] like to me lots of small diversified
+[00:58:59] farms or small farms working together to
+[00:59:02] create that diversification but making
+[00:59:05] compost on-site is definitely a good way
+[00:59:09] to consider starting up your productions
+[00:59:13] and often some of our animal enterprises
+[00:59:16] are much more productive and profitable
+[00:59:17] certainly pod time within and and that's
+[00:59:22] a large part of what I've been writing
+[00:59:24] about for the last couple of winters is
+[00:59:26] is giving people a comparative analysis
+[00:59:28] of what you need to create the same sort
+[00:59:31] of level of income through these
+[00:59:33] different enterprises because I think a
+[00:59:35] lot of people coming into the market
+[00:59:36] garden scene don't come from a farming
+[00:59:38] background they're coming into it as
+[00:59:40] entrepreneurial folk who have been
+[00:59:42] exposed to a lot of cool stuff online
+[00:59:46] etc but they they might not have the
+[00:59:48] full spectrum of the alternative ways of
+[00:59:51] farming and how it all works in an
+[00:59:53] integrated ecosystem perspective I maybe
+[00:59:56] went off on a little tangent there but
+[00:59:58] it's yeah it's all part of the informing
+[01:00:01] our context here and what we are sharing
+[01:00:04] yeah that's great can speaking of
+[01:00:07] sharing you've been working on a book or
+[01:00:10] an upgrade of your previous book can you
+[01:00:12] tell us a little bit about that yeah
+[01:00:14] it's say what's the major update and
+[01:00:17] overhaul of our previous book we we've
+[01:00:19] only been selling our book directly from
+[01:00:22] the farm I'm very interested in sort of
+[01:00:24] direct transmission from me to people
+[01:00:27] that we did I ship every book out myself
+[01:00:29] from the farm and I've been basically
+[01:00:33] trying to just share information like we
+[01:00:36] do with YouTube by just putting things
+[01:00:38] down but the first book I wrote was
+[01:00:42] scrappy and not professionally edited
+[01:00:45] and I've done a major overhaul and
+[01:00:48] updated that book and added a whole lot
+[01:00:50] more chapters as 22 chapters in there
+[01:00:52] and it's actually a thorough update and
+[01:00:56] information download of everything we do
+[01:00:59] at our farm is full of spreadsheets
+[01:01:01] financials
+[01:01:03] all the feed sheets we used like all the
+[01:01:05] recipes that you need to get into this
+[01:01:09] smoothly and smartly and it was inspired
+[01:01:12] largely by the early days when I was
+[01:01:15] reading Joel Salatin s-- work and and
+[01:01:17] just the amount of real day that he
+[01:01:20] would willingly share and I've just
+[01:01:22] noticed that there's so little of that
+[01:01:24] across the regenerative agriculture
+[01:01:26] space and including like today we see in
+[01:01:30] the market gardening world there's a big
+[01:01:32] focus on gross profit and turning over
+[01:01:37] this much money but that really is very
+[01:01:39] misleading to people it means nothing
+[01:01:41] about the viability of a business
+[01:01:43] doesn't mean anyone gets paid a living
+[01:01:46] wage and I think this is a big problem
+[01:01:48] it's obviously a big part of people's
+[01:01:50] marketing and it's good to get stuff out
+[01:01:53] there but I think we need a lot more
+[01:01:55] detailed sharing of the hard numbers and
+[01:01:59] so I've actually created a comparative
+[01:02:02] analysis of twelve different farm
+[01:02:05] enterprises and all operating it about
+[01:02:09] forty five to fifty thousand euros out
+[01:02:11] of each enterprise so that's passage
+[01:02:14] laying hens pastured boilers pastured
+[01:02:18] turkeys intensive mushroom cultivation
+[01:02:20] is forest raised pigs it's micro
+[01:02:23] dairying it's grass-fed beef grass-fed
+[01:02:26] lamb no dig market gardening silver
+[01:02:30] pasture production tree nursery
+[01:02:32] production trying to give people a
+[01:02:34] window into hey you know if you've got
+[01:02:36] because something I came across a lot in
+[01:02:39] the last decade is people saying oh I
+[01:02:41] just inherited my family's a hundred
+[01:02:44] hectare farm and I want to start a
+[01:02:45] market gun it's like great but what are
+[01:02:48] you gonna do to manage this land that
+[01:02:50] you've inherited like that's not it's
+[01:02:52] not a responsible enough response to
+[01:02:55] just make a little market gun like what
+[01:02:56] are you gonna do with this farm
+[01:02:58] it's like someone needs to farm or
+[01:03:00] someone's like I got two hectares out
+[01:03:02] the back of the yard and I want to do a
+[01:03:05] micro dairy and it's well great but
+[01:03:07] there's no feasible way to get an
+[01:03:09] economy from this thing right so I found
+[01:03:12] like a lot of there I am so going back a
+[01:03:15] step I believe that
+[01:03:16] future of this type of farming lies in
+[01:03:19] entrepreneurial people thinking outside
+[01:03:22] the box and often not coming from
+[01:03:24] agriculture school because that often
+[01:03:27] patterns people into really bizarre ways
+[01:03:30] of thinking and yet a lot of these folks
+[01:03:34] are coming in without the context of
+[01:03:37] having grown up on a farm and also often
+[01:03:41] without having ever run the business so
+[01:03:43] I can't think of a steeper learning
+[01:03:46] curve than starting your own business
+[01:03:48] that is a farming business I think
+[01:03:51] that's the most challenging thing you
+[01:03:53] could do it's also potentially I think
+[01:03:57] the most rewarding thing to do but what
+[01:03:59] I've been endeavoring to do with this
+[01:04:01] book is is create essentially a manual
+[01:04:03] of regenerative design installation
+[01:04:07] management and monitoring so that people
+[01:04:10] have a quick window into like okay these
+[01:04:13] are three things that fit this kind of
+[01:04:15] size landscape these are the scales they
+[01:04:17] need to be done to make a useful economy
+[01:04:20] because often people don't understand
+[01:04:23] the critical mass right they will get a
+[01:04:25] hundred laying hands but that will
+[01:04:26] probably lose you money you know it's
+[01:04:29] like we're both so the tipping point to
+[01:04:31] actually do something useful
+[01:04:33] ecologically to have a useful ecological
+[01:04:36] impact on the land also creates enough
+[01:04:39] revenue to be useful and so it's been a
+[01:04:42] massive work it's obviously full of all
+[01:04:44] kinds of complexities to create a level
+[01:04:47] playing field to compare these things
+[01:04:49] but I think it will be I open in for a
+[01:04:52] lot of people and then there's big
+[01:04:55] chapters about each enterprise and then
+[01:04:57] chapters about how to market and sell
+[01:04:59] products because we have some of the
+[01:05:01] best selling methods I've come across
+[01:05:02] anywhere on the planet and helping set
+[01:05:07] and spread that up through the region
+[01:05:09] it's full of this got a whole farm
+[01:05:12] economic plan so you can really see you
+[01:05:15] know how do you get a living salary out
+[01:05:17] and what's it look like you know the
+[01:05:18] volume of money a business needs to turn
+[01:05:20] over to just pay a sort of decent basic
+[01:05:24] salary which I think will be news to a
+[01:05:27] lot of people because we're exposed to
+[01:05:28] these terno
+[01:05:30] 150,000 euros on one little back garden
+[01:05:34] but it's like that doesn't necessarily
+[01:05:36] mean you get a paycheck you know so I
+[01:05:39] think it's it's really focused on the
+[01:05:41] nuts and bolts the nitty-gritty and just
+[01:05:43] sharing dynamic data in a way that I
+[01:05:47] think will empower a whole new sort of
+[01:05:51] flush of farmers getting started
+[01:05:54] effectively so that's that's the book
+[01:05:56] it's called regenerative agriculture and
+[01:05:59] it's a beast is 750 large pages that's
+[01:06:07] that's great and then if you know I
+[01:06:08] enjoyed the first book but uh now I'm
+[01:06:10] looking forward to the second one did
+[01:06:11] you how can the listener get a hold of
+[01:06:15] that copy and go a copy of that new book
+[01:06:17] well it will be with crowdsourcing the
+[01:06:21] print run is quite an expensive book to
+[01:06:24] print because it's very large obviously
+[01:06:25] and we are hoping to start that up in
+[01:06:31] mid to late April and so we will be
+[01:06:34] announcing that through our Facebook
+[01:06:36] page and through Instagram and YouTube
+[01:06:39] and those kind of channels but that will
+[01:06:41] be an opportunity for people to get a
+[01:06:44] introductory price signed edition it's
+[01:06:47] gonna be ten euros shipping it anywhere
+[01:06:50] in the world in first-class shipping so
+[01:06:52] that's gonna be really accessible for
+[01:06:54] anyone and the idea behind that is to
+[01:06:56] make it make things like Amazon a bit
+[01:07:00] more apps you know how obsolete because
+[01:07:03] I just I'm not into the whole industry
+[01:07:07] in a way I feel like I know a lot of
+[01:07:10] authors and and I'm interested in people
+[01:07:13] getting direct connection with other
+[01:07:15] farmers and and working a bit like that
+[01:07:18] a bit more you know I've read the name
+[01:07:21] of every single person that's bought a
+[01:07:23] book which sold to over 90 countries
+[01:07:26] around the world and I've read every
+[01:07:29] single book and packaged every single
+[01:07:31] book for them and I love to do that it
+[01:07:33] takes a whole bunch of time in in the
+[01:07:36] evenings or early mornings but it's it's
+[01:07:38] a real pleasure to do that so
+[01:07:40] yeah that's way we're gonna roll with
+[01:07:42] this one I think - well Richard Perkins
+[01:07:45] this has been a pleasure thank you so
+[01:07:46] much for your time yeah you're super
+[01:07:48] welcome it's great to speak to you Jesse
+[01:07:51] and thanks fully amazing what you're
+[01:07:53] doing that they also well yeah
+[01:07:55] absolutely all right you can follow
+[01:08:09] Richard and Ridgedale on Facebook or
+[01:08:11] Instagram we will promote his book as
+[01:08:13] soon as this campaign goes live for sure
+[01:08:15] I'm going to buy a copy immediately all
+[01:08:18] the links will be at no-till growers
+[01:08:20] calm or in the shownotes
+[01:08:21] also make sure to subscribe to this
+[01:08:23] podcast wherever you are getting it
+[01:08:25] follow us on Instagram check us out at
+[01:08:28] no-till growers calm did you know we
+[01:08:30] have an awesome no-till gardening forum
+[01:08:32] over there yeah it's like Facebook group
+[01:08:33] but you know without all the Facebook
+[01:08:36] also check out the patreon page if we
+[01:08:38] can get that up to one thousand dollars
+[01:08:40] a month I will shut up about it
+[01:08:41] that's a new incentive I've just added
+[01:08:43] make sure to show some love to our show
+[01:08:45] sponsors never sync tools banner
+[01:08:47] greenhouses and growing four market
+[01:08:49] magazine they have been huge than
+[01:08:51] longtime supporters for the show so make
+[01:08:52] sure to show them some love
+[01:08:53] follow them wherever you follow things
+[01:08:55] and you know use some of those discount
+[01:08:58] codes those are pretty cool anyway thank
+[01:09:01] you all for listening we'll see you next
+[01:09:02] week bye
+[01:09:06] right yeah get David Attenborough dude
+[01:09:08] that people love that

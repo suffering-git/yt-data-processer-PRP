@@ -1,0 +1,935 @@
+Video ID: 37MudzjQm4I
+Channel ID: UCLhu5JoRWPgEGDoUFfQHTPQ
+==================================================
+
+[00:00:00] Hey nerds, farmer Jesse here. Welcome to
+[00:00:01] Growers Daily, your daily dose of
+[00:00:02] ecological farming insight. It is
+[00:00:05] Wednesday, July 8th, 2025, and today we
+[00:00:08] have an awesome interview for you all
+[00:00:09] with Dr. Patrick Fes of the Ward
+[00:00:12] Laboratories, which is where we have
+[00:00:15] been getting uh soil tests for the last
+[00:00:17] few years. And Dr. freeze, which yes,
+[00:00:19] rules is a name, which I'm sure he would
+[00:00:22] also admit, uh, discusses what this test
+[00:00:24] is, how to take it, and what soil
+[00:00:26] amending looks like when biology is the
+[00:00:29] focal point. So, let's do it.
+[00:00:32] [Music]
+[00:00:43] Dr. Patrick Freeze, welcome to the show.
+[00:00:46] Thank you, Jesse. It's great to be here.
+[00:00:48] And it's great to have you. I'm super
+[00:00:49] excited about this conversation. I've
+[00:00:51] actually been using the Haney Test for a
+[00:00:52] few years and I'm excited to dig in a
+[00:00:54] little bit on it. Um so tell us maybe
+[00:00:56] first a little bit about who you are,
+[00:00:58] where you are, and what you do.
+[00:01:01] Yeah, so uh I'm Patrick Freeze, Dr.
+[00:01:03] Patrick Freeze. I um am a uh or I'm the
+[00:01:06] western region outreach scientist and
+[00:01:08] research lead at Ward Laboratories,
+[00:01:10] which is based out of Kernney, Nebraska.
+[00:01:12] I'm located in Reno, Nevada. So I focus
+[00:01:14] on the western US. I was formerly their
+[00:01:16] research and uh director of research and
+[00:01:18] development for about three years, but
+[00:01:19] then I wanted to move out west again and
+[00:01:22] so they coordinated with me to come out
+[00:01:24] here and uh work more with specialty
+[00:01:27] crops and markets and soil health and
+[00:01:30] soil science education. A lot of what I
+[00:01:32] was doing before uh even research and
+[00:01:34] development, but mostly focused on the
+[00:01:36] western US. So that's what I'm doing out
+[00:01:38] here. I did my PhD in Washington State
+[00:01:40] University focusing on soil chemistry,
+[00:01:42] environmental quality mostly, so heavy
+[00:01:44] metals and orchard soils and then um
+[00:01:47] cadmium contamination and uh rice
+[00:01:49] patties in Thailand for a year. So I
+[00:01:51] lived in Thailand for a year working on
+[00:01:52] that research and so a lot of it was
+[00:01:54] soil health um heavy metal chemistry,
+[00:01:56] remediation, uh community impacts,
+[00:01:59] things like that. So I had, you know,
+[00:02:00] human and science aspects to it uh some
+[00:02:03] toxicology. So it was pretty
+[00:02:04] interesting. So now I'm back at Ward uh
+[00:02:06] doing a lot of that still. uh
+[00:02:08] surprisingly uh people still have
+[00:02:10] contamination issues um in relation to
+[00:02:11] agriculture. So that has never gone away
+[00:02:14] but still doing a lot of outreach uh
+[00:02:16] research collaborations method
+[00:02:18] development with growers education. Uh
+[00:02:21] it's pretty immersive.
+[00:02:22] Can we digress for a second and talk a
+[00:02:24] little bit about what's causing like
+[00:02:25] when you were talking about the
+[00:02:26] contaminations in the orchard like what
+[00:02:28] is that what what are those primary
+[00:02:30] causes of those? Yeah, it's pretty
+[00:02:32] fascinating and a lot of things that
+[00:02:33] people don't really understand or
+[00:02:34] weren't even aware of, especially people
+[00:02:36] who buy houses in old orchard soils and
+[00:02:39] they find all this contamination. So,
+[00:02:41] from about 1900 to 1950 or 60, they use
+[00:02:44] what's called lead arsenic or lead
+[00:02:46] arsenic pesticides to uh treat codly
+[00:02:49] mods in orchards. And this was a huge
+[00:02:50] issue, still is for orchards. Um, I
+[00:02:53] still get this question, you know, how
+[00:02:54] to manage uh coddling mods in orchards.
+[00:02:56] And a lot of it they use now are like
+[00:02:58] physical ways to manage it, but that's a
+[00:03:00] a totally different story. So, uh, they
+[00:03:02] spread le arsenic pesticides every year.
+[00:03:04] Uh, just, you know, tons and tons of
+[00:03:07] this stuff every year in every orchard.
+[00:03:08] So, this isn't just a Washington state
+[00:03:10] issue. It's everywhere we had orchards
+[00:03:12] globally, they use this. And the soil is
+[00:03:14] like a sponge. It just soaked up the
+[00:03:16] lead and the arsenic. And so, um, it
+[00:03:19] just built up year after year and then,
+[00:03:21] you know, orchard soils are, I would
+[00:03:23] say, prime real estate because they're
+[00:03:24] well drained. They're near water
+[00:03:25] supplies, so they're very scenic areas.
+[00:03:27] So they sold the land for development
+[00:03:29] and especially in central Washington. Uh
+[00:03:31] this was a massive issue because people
+[00:03:33] found thousands of ppms of lead and
+[00:03:35] arsenic in their front lawn and
+[00:03:37] backyard. Had no idea what they were
+[00:03:39] getting into cuz you don't think to test
+[00:03:41] the soil like that if you're buying a
+[00:03:42] house. You know, you just assume these
+[00:03:44] things will be disclosed. But you know,
+[00:03:47] um for whatever reason, they're not. Uh
+[00:03:50] you know, I guess if you want to sell a
+[00:03:52] house, you don't give them all the
+[00:03:53] information. So um around schools and
+[00:03:57] hospitals are required to replace the
+[00:03:58] soil but around residential areas
+[00:04:00] they're not required to and there's not
+[00:04:02] really a paper trail to you know h hold
+[00:04:05] someone accountable for for this uh you
+[00:04:07] know years of contamination. So, you
+[00:04:10] know, people still want to garden. You
+[00:04:11] know, they still have kids who play want
+[00:04:13] to play in the dirt. And so, we found
+[00:04:15] ways of retaining the lead and the
+[00:04:17] arsenic in the soil, keeping plants from
+[00:04:19] taking it up using organic amendments
+[00:04:21] that are chemically modified, either
+[00:04:23] enriched with iron or in some cases like
+[00:04:25] with the cadmium in Thailand and the
+[00:04:27] rice patties, we use biochar enriched
+[00:04:30] with silica at some of the research. Um,
+[00:04:32] so you have to know a lot about the
+[00:04:34] chemistry how these things work in these
+[00:04:35] systems. Um, for example, if you apply
+[00:04:38] compost uh directly to soil with lead
+[00:04:41] and arsenic, it's great for for binding
+[00:04:43] up lead. You know, it sticks to lead
+[00:04:44] pretty readily, so the plants can't take
+[00:04:46] it up. But it can release arsenic um
+[00:04:49] because of the different chemistries or
+[00:04:51] I would say similar chemistries, you
+[00:04:53] know, uh they repel each other and so
+[00:04:54] they kind of release uh the arsenic out
+[00:04:57] into the soil for plant uptake. So you
+[00:04:58] have to add iron as like the binding or
+[00:05:01] the bridge that will grab onto the
+[00:05:02] arsenic while the compost the organic
+[00:05:04] part grabs onto the um lead. So it's
+[00:05:08] kind of it's pretty gritty chemistry. Um
+[00:05:10] but there um it's a very practical way
+[00:05:12] to reduce plant uptake and human
+[00:05:14] exposure risks with lead and arsenic and
+[00:05:16] cadmium in some cases.
+[00:05:18] Wow, that is fascinating. I I definitely
+[00:05:20] feel like there's so much more
+[00:05:22] conversation to be had about especially
+[00:05:23] when you were talking about the biochar
+[00:05:25] stuff. Uh, I know there's probably going
+[00:05:27] to be a lot of interest in that and
+[00:05:28] maybe that's a conversation we can have
+[00:05:29] another day if you're if you're up for
+[00:05:31] it.
+[00:05:31] Oh, for sure.
+[00:05:32] Um, I wanted though for our particular
+[00:05:34] conversation to talk a little bit about
+[00:05:37] uh the Haney test. Can you tell us a
+[00:05:39] little bit about what it is and maybe a
+[00:05:41] little bit about how it differs from
+[00:05:43] other common soil tests?
+[00:05:45] Yeah. So, it it is a pretty unique test.
+[00:05:47] So um it was developed by Rick Haney
+[00:05:50] Rick Haney Liz Haney and two other
+[00:05:53] counterparts&m
+[00:05:55] in Texas and it's a biological soil
+[00:05:57] test. It's been out for a few decades.
+[00:05:59] Um it's unique in that you know in terms
+[00:06:02] of I guess in comparison to standard
+[00:06:03] fertility tests which are strict
+[00:06:05] chemistry tests. So you look at your
+[00:06:07] nitrogen, you look at your phosphorus,
+[00:06:08] potassium with specific chemical
+[00:06:10] extracts that we've used for I mean many
+[00:06:13] decades now. They've been vetted in the
+[00:06:14] research. um they've been related to um
+[00:06:17] yield for certain crops. So if you
+[00:06:19] extract it with say ammonium acetate
+[00:06:21] which is normal for say potassium we
+[00:06:24] relate that extract to a certain amount
+[00:06:26] then to a certain yield goal. So that
+[00:06:28] has been sort of like tried and true you
+[00:06:30] know academically for decades. Uh the
+[00:06:33] haney test though it's strictly a
+[00:06:34] biological test with some chemical
+[00:06:36] component. So it uses respiration which
+[00:06:40] is um soil incubated with water uh for
+[00:06:43] about 24 hours and as the microbes
+[00:06:46] interact with the water and come back to
+[00:06:47] life in the incubator they respire they
+[00:06:49] breathe you know like any organism and
+[00:06:51] then you measure that breath and that
+[00:06:52] breath is related to and that amount of
+[00:06:54] breath is related to an amount of
+[00:06:56] activity. So that's one part of it
+[00:06:58] that's essentially the engine of the
+[00:07:00] soil. So that really shows you how
+[00:07:02] active it is. Uh then there's water
+[00:07:04] extractable components. Water
+[00:07:06] extractable carbon and nitrogen which
+[00:07:08] are essentially food sources for those
+[00:07:09] microbes. It's the most I would say
+[00:07:12] passive uh or easy way to pull out
+[00:07:15] something from a soil is with water. So
+[00:07:16] whatever is in the soil uh the most
+[00:07:19] active parts are going to be pulled out
+[00:07:20] with the water and that's what the
+[00:07:21] microbes can essentially access which is
+[00:07:23] why you use water. And then the third
+[00:07:26] part is um something that mimics a root
+[00:07:29] exodate. It's called the H3A extract
+[00:07:31] which um uses low molecular weight
+[00:07:35] organic acids. So citric oxylic and
+[00:07:38] malic acid which are the most common
+[00:07:40] easy to exude root exidates um most
+[00:07:43] prolific ones. So and that is supposed
+[00:07:45] to mimic a root exitate. So again
+[00:07:46] something more passive that you know
+[00:07:48] what the plant is pulling out. So it it
+[00:07:50] just kind of touches on what is the most
+[00:07:53] act you know active thing going on in
+[00:07:54] the soil system uh in relation to what
+[00:07:57] the plant can see and what the microbes
+[00:07:59] are doing and accessing from that you
+[00:08:01] know the respiration goes into a
+[00:08:03] calculation with the water extractable
+[00:08:05] components. you get a score which is is
+[00:08:07] essentially you know how active is the
+[00:08:09] engine basically you know and that gives
+[00:08:11] you a good proximity in terms of how to
+[00:08:13] manage the system going forward you know
+[00:08:16] as it relates to certain cover crops you
+[00:08:17] want to use that are carbon rich cover
+[00:08:19] crops like grasses or nitrogen rich ones
+[00:08:22] like legumes to kind of balance out that
+[00:08:24] carbon and nitrogen that you're seeing
+[00:08:25] in the water extractable components
+[00:08:27] because microbes um they need about five
+[00:08:30] parts nit or five parts carbon to one
+[00:08:33] part nitrogen or it might be the other
+[00:08:34] way around to break down one or the
+[00:08:36] other. So, you have to have a balance of
+[00:08:37] carbon and nitrogen to make sure that
+[00:08:39] you know the engine is humming along
+[00:08:41] just fine. Uh because if you have more
+[00:08:43] of one or the other, the engine's either
+[00:08:45] going to stall or go way too fast. And
+[00:08:47] so, you you kind of have to level it out
+[00:08:49] to a nice hum. And so, if you add in
+[00:08:51] more things, it's like a wood chipper.
+[00:08:53] It just kind of helps break things down
+[00:08:55] really fast so that the plant can keep
+[00:08:56] taking up nutrients. The microbes are
+[00:08:58] still active. Um, and so yeah, that's
+[00:09:01] that's primarily why it's a it's a
+[00:09:02] biological test and why it's so
+[00:09:04] different from uh standard fertility
+[00:09:06] test.
+[00:09:07] That's very cool. Uh, all right, we're
+[00:09:09] going to take a quick break and when we
+[00:09:10] come back, we're going to get into what
+[00:09:11] it takes to take a proper soil sample
+[00:09:13] for such a test, BRB. Today's episode is
+[00:09:16] brought to you by FarmHand. If you're
+[00:09:19] listening to this, you probably found
+[00:09:20] five rare minutes to breathe. But what
+[00:09:22] got pushed back further down the to-do
+[00:09:24] list to make that happen? If it's your
+[00:09:26] CSA newsletter, you're not alone.
+[00:09:28] Farmhan's new newsletter builder was
+[00:09:30] made for busy farmers. It automates
+[00:09:32] weekly emails, drives add-on sales, and
+[00:09:35] makes it easy to keep your customers in
+[00:09:37] the loop without spending hours behind a
+[00:09:39] screen. It launches this summer, but our
+[00:09:41] listeners can request early access now.
+[00:09:43] Visit farmhand.partners/notill.
+[00:09:46] That's farmhand.partners/notill.
+[00:09:49] All right, back to the show. All right,
+[00:09:52] so you gave us a little bit of a rundown
+[00:09:54] of the haney test in the first segment.
+[00:09:55] maybe tell us a little bit about proper
+[00:09:58] uh soil sampling tips and techniques uh
+[00:10:01] what to keep in mind for maybe for this
+[00:10:03] particular test or maybe how it differs
+[00:10:05] from other tests.
+[00:10:06] Yeah. So for sampling so for standard
+[00:10:08] fertility uh sampling you can do it one
+[00:10:11] of two ways. You I guess you can do it
+[00:10:12] many ways but the standard approach is
+[00:10:14] either posth harvest so you know
+[00:10:16] postfall to see what's what's depleted
+[00:10:19] or like what's left in the soil or
+[00:10:20] pre-planting in the spring. Um, and so
+[00:10:24] you can see, you know, what you need to
+[00:10:25] add. Um, some people add, I guess the
+[00:10:27] larger co-ops or, you know, uh, entities
+[00:10:30] like that, they'll add the, uh,
+[00:10:32] fertilizers posth harvest. If you have a
+[00:10:34] dry winter, you can kind of get away
+[00:10:36] with that. You don't lose too much of
+[00:10:38] it, but it's typically recommended to
+[00:10:39] apply anything pre um, pre-planting to
+[00:10:42] make sure that nothing's lost. Now, this
+[00:10:45] is different uh, in sampling for soil
+[00:10:48] health, you know, for from any other
+[00:10:50] soil health test. uh haney PLFA, you
+[00:10:53] know, a lot of carbon testing is that
+[00:10:55] you do it in the spring uh whenever the
+[00:10:58] uh ground has warmed up to about 50° uh
+[00:11:00] for several weeks. So, it's not frozen,
+[00:11:02] the sun's been out. Um and you know, it
+[00:11:05] does get cold at night still, but you
+[00:11:07] kind of want to see as things are waking
+[00:11:08] up what they're going to be doing. And
+[00:11:10] so, normally you sample in the spring
+[00:11:13] pre-planting. I would say several weeks
+[00:11:16] pre-planting and it really depends on
+[00:11:18] the crop as well. But you can do
+[00:11:20] standard grid sampling uh or composite
+[00:11:22] sampling as you do with normal fertility
+[00:11:24] tests. So basically you can take a
+[00:11:26] sample every you know 2 and 1/2 acres or
+[00:11:29] 5 acre grid depending on the size that
+[00:11:31] you're using. A lot of large large
+[00:11:33] growers um I I rarely see them using uh
+[00:11:37] strictly uh soil health tests for a lot
+[00:11:39] of their fertility because a lot of
+[00:11:40] their stuff is yield based. Now, if
+[00:11:42] they're like organic or regenerative
+[00:11:44] systems, yes, they will do that. I've
+[00:11:46] seen people who do large amounts of grid
+[00:11:47] sampling and using like Haney test or
+[00:11:50] other soil health tests, but you can
+[00:11:52] approach it that way as well. Um, if
+[00:11:54] you're working with a smaller area, you
+[00:11:56] can do a composite if it's a flatter
+[00:11:58] area, which means like you would take
+[00:12:00] about, you know, 15 to 20 cores within a
+[00:12:02] given region. You mix it up and then you
+[00:12:04] take a subsample of that and that
+[00:12:06] represents a certain area. Now, we say
+[00:12:08] the composite shouldn't represent more
+[00:12:10] than a 40 acre plot. Um, so it really
+[00:12:13] depends on kind of what you're working
+[00:12:14] with, what the area you're working with,
+[00:12:16] the crop, and the topography. If it's
+[00:12:18] more hilly, you match up zones. So, the
+[00:12:20] high points to high points, the slopes
+[00:12:22] to the slopes, and then the lowlying
+[00:12:24] areas to lowlying areas, and then you
+[00:12:26] can you can composite those those um
+[00:12:28] similar areas together to represent
+[00:12:30] those specific areas. That's that's the
+[00:12:32] other way to do it if you're um like
+[00:12:34] zone sampling in in hillier areas.
+[00:12:36] That's that's very interesting. I
+[00:12:38] actually am on a bit of a slope and I've
+[00:12:40] kind of broken it up more by plot, but I
+[00:12:43] hadn't thought about doing it like some
+[00:12:44] of the plots, they start at the top
+[00:12:46] obviously and then end at the bottom. I
+[00:12:47] hadn't thought about doing it sampling
+[00:12:50] the center of those plots as one sample
+[00:12:53] and then the tops and the bottoms. Does
+[00:12:55] that make sense?
+[00:12:56] Yeah, because the chemistry of the
+[00:12:57] lowlying areas, the slopes and the top
+[00:13:00] areas, they're very different. I mean I
+[00:13:02] uh when I was in undergrad we did a
+[00:13:04] research study actually near Tahoe
+[00:13:05] looking at a the chemistry of a slope or
+[00:13:07] what they call a kina and the the
+[00:13:10] texture and the chemistry of the
+[00:13:11] lowlying areas because you know the clay
+[00:13:12] is washing off and going down there has
+[00:13:14] a very different chemistry and fertility
+[00:13:17] regime than the slope which is less
+[00:13:19] developed things are kind of like
+[00:13:20] running off the slope so it might
+[00:13:22] require more fertility and then on the
+[00:13:24] upper areas where it gets a lot of the
+[00:13:26] rain and moisture and sometimes the heat
+[00:13:29] um it has a very different uh fertility
+[00:13:31] regime as well. So in these areas where
+[00:13:33] they do like eastern Washington where
+[00:13:35] they have the Paloo the rolling hills of
+[00:13:36] the Paloo uh a lot of that is very like
+[00:13:39] precisionally managed because of the the
+[00:13:41] drastic chemistry differences across the
+[00:13:43] entire topography.
+[00:13:45] And you mentioned earlier kind of uh
+[00:13:47] organic farmers and regenerative farmers
+[00:13:49] versus sort of larger scale conventional
+[00:13:50] farmers um in their interest in this
+[00:13:54] test. Does it I mean does that track
+[00:13:55] like you see more interest within the
+[00:13:58] sort of organic regenerative community
+[00:14:00] with this test or is it growing interest
+[00:14:01] in the conventional community like what
+[00:14:03] do you see there?
+[00:14:04] Yeah, I think um well especially since
+[00:14:06] now we have some of these
+[00:14:07] certifications. So RODell has their um
+[00:14:10] ROC uh their regenerative organic
+[00:14:12] certification and actually I was in a at
+[00:14:14] the co-op um last week and uh I was
+[00:14:17] looking through some of the products and
+[00:14:18] I I saw the label on there for some of
+[00:14:20] these. So usually it's the larger
+[00:14:21] organic regenerative organic uh groups
+[00:14:24] that are actually using this test and
+[00:14:25] other soil health tests as a way to you
+[00:14:27] know kind of track their progress and
+[00:14:30] you know and now also as per the
+[00:14:31] requirement for some of these
+[00:14:32] certifications but a lot of them yes
+[00:14:34] they are using hangy tests or other soil
+[00:14:36] health tests uh because they are
+[00:14:38] different in terms of how they're
+[00:14:40] managing their soil because again it's a
+[00:14:41] it's more like a biological approach to
+[00:14:43] management. So you need a biological
+[00:14:45] indicator of some kind whether it's the
+[00:14:47] water extractable components or the
+[00:14:48] respiration. The respiration is a really
+[00:14:50] good one that really is going to tell
+[00:14:52] you how active that soil is. Um, and
+[00:14:54] that's kind of the key hallmark of the
+[00:14:56] Haney test is that everything everything
+[00:14:58] really centers, especially the
+[00:14:59] calculation, on that respiration that
+[00:15:02] really governs the outcome of the value
+[00:15:03] that you're going to be getting. So, you
+[00:15:05] know, if you have low respiration,
+[00:15:07] you're going to have a low score and
+[00:15:09] essentially indicates low native
+[00:15:11] fertility. So, you have to put in
+[00:15:12] amendments, cover crops, organics of
+[00:15:14] some kind. That kind of helps rev up the
+[00:15:17] engine again. and do that for at least
+[00:15:19] two growing seasons to kind of see some
+[00:15:20] steady input and then also couple it
+[00:15:22] with practices such as, you know, no
+[00:15:24] till, minimal till, things like that to
+[00:15:26] make sure the microbes are their house
+[00:15:28] isn't being destroyed, you know, while
+[00:15:29] they're doing their job. Yeah, that's
+[00:15:31] that's that's fascinating. All right,
+[00:15:32] we're going to take one last quick break
+[00:15:34] and when we come back, we will uh talk
+[00:15:36] about addressing some of those
+[00:15:37] deficiencies and excesses uh found in
+[00:15:39] the soil test. So, be right back.
+[00:15:42] [Music]
+[00:15:45] like Charlie
+[00:15:48] [Music]
+[00:15:53] you played. I love you in a big way.
+[00:15:59] But you didn't have to go and be like
+[00:16:07] that.
+[00:16:09] You like that?
+[00:16:12] [Music]
+[00:16:22] All right. So, you talked about taking
+[00:16:24] the test. Uh you talked about what's in
+[00:16:26] the test. Once you have that test and
+[00:16:28] you have maybe uh you know some
+[00:16:29] recommendations from Ward Labs, uh can
+[00:16:32] you talk about um suggestions for
+[00:16:36] amendments and amending? How do you
+[00:16:38] recommend farmers go about this,
+[00:16:39] especially in our case like organic
+[00:16:41] farmers?
+[00:16:42] Well, the main approach is cover crops.
+[00:16:44] So, that's really kind of the goal for
+[00:16:46] things like with regenerative
+[00:16:46] agriculture. Um, you're, you know, it's
+[00:16:48] regenerative because you're regenerating
+[00:16:50] the activity of the soil. And to do
+[00:16:51] that, you need microbiology. And to
+[00:16:54] support microbiology, you need things
+[00:16:56] like, you know, living roots in the soil
+[00:16:57] that will produce root exidates, which
+[00:16:59] feed and communicate with the microbes
+[00:17:01] to kind of help coers them to do their
+[00:17:03] job to interact with the roots so that
+[00:17:05] the plants can actually have nutrients
+[00:17:06] to take up. So it is this very kind of
+[00:17:08] robust dynamic relationship. And so the
+[00:17:11] recommendation you typically get from a
+[00:17:13] result from the Henny test, you know, or
+[00:17:15] other soil test, soil health tests are
+[00:17:18] cover crop recommendations. Um and
+[00:17:20] that's that's one approach. That's
+[00:17:21] typically what people get is so if you
+[00:17:23] get a low um like if you have low carbon
+[00:17:26] in the water extractable carbon
+[00:17:27] component, that means you um you know
+[00:17:29] you need carbon inputs. So your
+[00:17:31] recommendation will be something that's
+[00:17:32] a carbon-rich cover crop. So like maybe
+[00:17:34] a grass species of some kind. It'll also
+[00:17:36] be balanced by a lower portion of a
+[00:17:39] legume or a nitrogen-rich one because
+[00:17:41] again you need that balance to kind of
+[00:17:42] help make sure that the microbes have
+[00:17:44] you know a balanced sort of like food
+[00:17:46] supply not you know more than one or the
+[00:17:49] other. Uh otherwise you'll have like um
+[00:17:51] sort of like I said the engine stalling
+[00:17:53] in some way and so um that's the whole
+[00:17:55] approach for that. So you'll have like
+[00:17:57] um a cover crop recommendation that's
+[00:17:59] carbon or nitrogen rich. That's kind of
+[00:18:02] the main approach is that it's either
+[00:18:03] going to be a grassy or a legume species
+[00:18:05] of some kind. The other part of that is
+[00:18:09] other soil amendments. So like compost,
+[00:18:10] manurses, things like that, other carbon
+[00:18:13] sources. Um and again even with just
+[00:18:15] like the cover crops, you need to have a
+[00:18:17] carbon nitrogen balance with these
+[00:18:18] things as well. Um you know compost is
+[00:18:21] you know a carbonri media you know made
+[00:18:23] from plant inputs you know or you know
+[00:18:25] you have manure inputs for that but a
+[00:18:27] lot of that is carbon. there's a portion
+[00:18:29] of it that's nitrogen which kind of
+[00:18:31] helps facilitate, you know, same as in
+[00:18:33] the the soil microbiome, the compost
+[00:18:35] microbiome. Compost microorganisms need
+[00:18:38] a balance of carbon and nitrogen to kind
+[00:18:39] of help break down the carbon. You know,
+[00:18:41] it's always about this balance of carbon
+[00:18:43] and nitrogen. So, um if you're applying
+[00:18:45] or making a compost, you need a nice
+[00:18:48] balance of a carbon and then nitrogen
+[00:18:50] kind of mixture of some kind. Otherwise,
+[00:18:52] you're going to be overupplying carbon
+[00:18:53] to the soil and then ending up with the
+[00:18:56] same problem as, you know, planting a
+[00:18:58] carbon-rich cover crop like mostly
+[00:19:00] grasses that you're not having enough
+[00:19:01] nitrogen in the system. So, kind of
+[00:19:03] knowing what your inputs are carbon and
+[00:19:05] nitrogen wise and then also other
+[00:19:07] nutrient- wise like phosphorus or
+[00:19:09] potassium. That's really kind of the key
+[00:19:10] to this is what are you deficient in?
+[00:19:13] What are you over, you know, supplied
+[00:19:15] in? Is it carbon? Is it nitrogen? And
+[00:19:17] that's where you approach from there.
+[00:19:18] Are you going to use it, you know, with
+[00:19:20] a cover a cover crop as your, you know,
+[00:19:22] um, remedial action or you're going to
+[00:19:25] use manure? Manure works really well,
+[00:19:27] too. Um, it depends on the manure. Uh,
+[00:19:30] chicken manure and sheep manure are the
+[00:19:32] only two manures that you can actually
+[00:19:34] meet your nitrogen recommendation for
+[00:19:35] because they're so what they call hot.
+[00:19:38] Um, otherwise things like cattle manure,
+[00:19:40] they're very carbonri. So, you have to
+[00:19:42] keep that in mind. You have to know that
+[00:19:44] composts and manurses aren't all the
+[00:19:46] same. um you know, you just you can't
+[00:19:49] assume if they're split down the middle.
+[00:19:51] You know, you have to know what you're
+[00:19:52] starting with. And you can even get them
+[00:19:54] tested to see what they're made of. Um
+[00:19:56] most lab board labs will test compost
+[00:19:58] and fertilizers to tell you what's in
+[00:20:00] it. And that's like the most informed
+[00:20:02] thing you can do. But if you're just
+[00:20:04] rely on cover crops, um you'll get a
+[00:20:06] recommendation that gives you a good
+[00:20:08] percentage. You know, 60% grasses versus
+[00:20:10] 40% legumes or, you know, 80% legumes
+[00:20:14] versus 20% grasses. That's the kind of
+[00:20:16] recommendation you'll get based on your
+[00:20:17] outcome.
+[00:20:18] And you mentioned in the last segment
+[00:20:19] talking about adding any sort of
+[00:20:22] amendments you're going to add
+[00:20:23] pre-planting
+[00:20:24] and then you just talked about cover
+[00:20:26] crops being like one of the main
+[00:20:27] approaches to addressing these these
+[00:20:29] maybe soil deficiencies. Is the cover
+[00:20:32] crop considered the crop pre-planting?
+[00:20:34] Does that make sense? So, like if you
+[00:20:36] were going to do a cover crop over the
+[00:20:37] fall, do you recommend putting the
+[00:20:39] amendments down in the fall, cover
+[00:20:41] cropping, and then going into another
+[00:20:43] crop in the spring, or would it be more
+[00:20:45] like cover cropping over the winter,
+[00:20:47] then adding your amendments, and then
+[00:20:49] going with the actual cash crop?
+[00:20:51] No, actually, the way people normally
+[00:20:52] do, well, it depends on the region and
+[00:20:54] your cropping system. So, um there's
+[00:20:57] different So, people don't realize how
+[00:20:58] prescriptive cover crops are. Um you can
+[00:21:01] use them for pretty much any uh I would
+[00:21:03] say almost any um issue you have
+[00:21:05] agonomically. So for weed control, for
+[00:21:08] compaction, you can you know add
+[00:21:10] mustards. Mustards will break up a
+[00:21:12] compact layer. So things like that. So
+[00:21:15] there are cover crop species that will
+[00:21:18] uh grow over winter in many cases. So
+[00:21:20] people will often so if you do um say a
+[00:21:23] soil amendment like manure or compost
+[00:21:25] like posth harvest it'll sit you know
+[00:21:28] it's not going to break down too much
+[00:21:29] over winter but you can actually plant a
+[00:21:31] like a winter species of some kind so it
+[00:21:34] grows over winter and will be pretty
+[00:21:37] much dead I would say unless it you know
+[00:21:38] rebounds in the spring if but you can
+[00:21:41] also plant into that so that's typically
+[00:21:42] how they use cover crops is that you're
+[00:21:44] planting it you let it grow about a week
+[00:21:46] before uh planting you terminate it or
+[00:21:49] crimp Then you plant into that and that
+[00:21:51] cover crop will then act as a fertilizer
+[00:21:53] source as it's breaking down which is
+[00:21:55] also why you need that really uh
+[00:21:57] critical balance of nitrogen and carbon
+[00:21:58] to make sure that the microbes will
+[00:22:00] actually break it down and provide food
+[00:22:01] for your crop. Um you sometimes have to
+[00:22:04] supplement it with other things, you
+[00:22:05] know, like maybe more manure or more
+[00:22:08] compost or other, you know, sometimes
+[00:22:10] synthetic fertilizers if you're still
+[00:22:11] relying on that. Um, that's normally how
+[00:22:13] you approach it is that I want to use
+[00:22:15] this as a fertilizer source. So, I need
+[00:22:18] to plant a more, you know, um,
+[00:22:20] substantial amount of nitrogen-rich
+[00:22:21] species, crimp it, then plant into it,
+[00:22:24] and the crop will grow and feed off the
+[00:22:26] the cover crop as it's breaking down.
+[00:22:28] Yeah, I've seen some research about the
+[00:22:30] importance of actually using cover crops
+[00:22:32] and and compost together. Uh, and one of
+[00:22:36] the things that I'm thinking about in a
+[00:22:37] region like ours, which is very
+[00:22:38] different from where you are in a drier
+[00:22:39] region there in in uh, Nevada, but the,
+[00:22:42] um, for us, like if we added compost in
+[00:22:45] the wintertime, uh, we get so much rain
+[00:22:47] that we do risk losing a lot of those
+[00:22:49] amendments. So, I guess to drill down a
+[00:22:51] little bit more on that question, uh, is
+[00:22:54] that is the cover crop going to lock
+[00:22:56] that compost in place better and utilize
+[00:22:58] the nutrients better by doing it in the
+[00:23:00] fall or would it in that case in a rainy
+[00:23:03] situation be better to apply it in the
+[00:23:05] spring after the cover crop is already
+[00:23:07] terminated?
+[00:23:08] Yeah, I would say if you're going to be
+[00:23:09] using a cover crop um over winter and if
+[00:23:11] you have a wet winter, you can do it
+[00:23:13] either one of two ways. I'd say if you
+[00:23:15] have a pretty hearty winter cover crop,
+[00:23:17] it should stabilize the soil enough to
+[00:23:18] where there's not a lot of runoff
+[00:23:20] because typically what you do whenever
+[00:23:21] you have a cover crop um is you're
+[00:23:23] putting a lot of these, you know, little
+[00:23:24] pipes in the ground basically with the
+[00:23:26] roots. And so that helps channel water
+[00:23:27] into the ground. So then it's not
+[00:23:29] running off and carrying off things like
+[00:23:30] an amendment of some kind. So that will
+[00:23:32] help stabilize and help with
+[00:23:34] infiltration. Then also the breakdown of
+[00:23:36] that material and kind of pushing it
+[00:23:37] down into the soil profile for break
+[00:23:39] down further breakdown and consumption
+[00:23:41] by the by the plant. So, I would say you
+[00:23:43] could do it that way. If you have a
+[00:23:44] really wet winter, you could just get
+[00:23:46] away with planting the cover crop and
+[00:23:48] then pre-planting apply the amendment to
+[00:23:51] kind of really ensure that um it's going
+[00:23:53] to stay there and, you know, break down
+[00:23:55] continually. Now, if you have low native
+[00:23:57] fertility, I would say if you're just
+[00:23:59] starting out, more is probably better.
+[00:24:01] So meaning that you you can apply it
+[00:24:02] over winter and then probably apply more
+[00:24:05] pre-planting in conjunction with cover
+[00:24:07] crops because normally and I've seen
+[00:24:09] this with people's reports if they
+[00:24:11] inherit um or acquire land that they
+[00:24:14] don't have a lot of site history on but
+[00:24:15] it looks like you know pretty poor soil
+[00:24:18] that takes a lot of work to kind of get
+[00:24:19] it up to some sort of level that you're
+[00:24:22] having to put less and less into the
+[00:24:24] system and the system sort of like
+[00:24:25] self-maintaining with you know minimal
+[00:24:27] amount of effort. Um but initially you
+[00:24:29] have to kind of pump some things into
+[00:24:31] the system. So carbon, nitrogen, you
+[00:24:33] know, uh manurses, uh cover crops,
+[00:24:36] things like that. And that usually takes
+[00:24:38] about I would say one to two growing
+[00:24:39] seasons to see something really
+[00:24:40] substantial in terms of the change in
+[00:24:42] the system. But if everything's up and
+[00:24:45] running, you could just get away with
+[00:24:46] doing a cover crop over winter and then
+[00:24:48] the amendment pre-planting
+[00:24:50] in in terms of like uh so let's say you
+[00:24:52] get a soil test back and it does have a
+[00:24:54] high respiration rate like it gets a
+[00:24:55] high score. The more likely
+[00:24:57] recommendation in that case is probably
+[00:24:59] going to be a cover crop rather than a
+[00:25:03] series of amendments. Is that kind of
+[00:25:05] how it uh sort of works on the spectrum?
+[00:25:07] Yeah, because basically at that point
+[00:25:09] you're looking at, you know, again the
+[00:25:10] engine of the system it's it's humming
+[00:25:12] along really well. Now you get into an
+[00:25:14] issue if you have really high
+[00:25:15] respiration because they do need the
+[00:25:17] carbon as a food source that you could
+[00:25:18] be limiting the carbon in the system. So
+[00:25:20] you have to keep an eye on that. Make
+[00:25:21] sure that you have probably a little bit
+[00:25:23] higher portion of um like a grass
+[00:25:26] species versus legume. So you could do
+[00:25:27] like 6040 to make sure that the extra
+[00:25:30] carbon's coming in, but there's also the
+[00:25:31] complement of the nitrogen to help them
+[00:25:33] break it down to help facilitate that
+[00:25:35] breakdown. But yeah, if you have high
+[00:25:36] respiration, you want to keep that
+[00:25:38] engine run pretty well. Uh, and cover
+[00:25:40] crops more a little bit more of the
+[00:25:42] grass species will actually do that for
+[00:25:44] you.
+[00:25:44] That's interesting. I was think it makes
+[00:25:45] me think of uh I I heard this podcast
+[00:25:48] years and years ago, uh, that a guy was
+[00:25:51] in a southern state, Arkansas or
+[00:25:53] something, and was using straw, I
+[00:25:55] believe, and was doing that on all of
+[00:25:57] his beds. And at first it was like it
+[00:25:59] maintained for a really long time. And
+[00:26:01] then as the uh as the soil got better
+[00:26:03] and better, he found that the straw
+[00:26:05] layer didn't last as long, like it
+[00:26:08] decomposed much significantly faster and
+[00:26:10] faster every year. So he had to use more
+[00:26:11] and more straw to keep it to to sort of
+[00:26:13] maintain it. Um so that's kind of what
+[00:26:16] that makes me think of when you were
+[00:26:17] talking about carbon.
+[00:26:18] Yeah. And something in some cases I've
+[00:26:19] seen sort of the opposite to where
+[00:26:20] they're over supplying the the grasses.
+[00:26:23] So like in that system that you were
+[00:26:24] just speaking of, it sounds like he kind
+[00:26:26] of really was managing it quite well.
+[00:26:27] and other systems where they over supply
+[00:26:29] the grasses, they have to go back and
+[00:26:31] add synthetic nitrogen to kind of help
+[00:26:33] the microbes to break down the grass.
+[00:26:34] So, and that in some of those places
+[00:26:36] I've seen it's really wet um and they
+[00:26:39] can have some water logged issues and so
+[00:26:40] that kind of help that actually impairs
+[00:26:42] some of the breakdown. So, those are
+[00:26:44] very specific cases I would say. But,
+[00:26:46] but again, they had to go back in and
+[00:26:47] add nitrogen to kind of help facilitate
+[00:26:50] the breakdown of that grass,
+[00:26:51] right? Yeah. It's always so contextual.
+[00:26:53] I guess the last question I kind of have
+[00:26:54] is is like we've talked about compost
+[00:26:56] and manurses and those sorts of things.
+[00:26:57] What about some of those like dry
+[00:26:58] amendments? Are you ever recommending
+[00:27:00] rock amendments or uh you know I don't
+[00:27:04] know uh alphalfpha meal or those sites
+[00:27:06] sorts of things or is it more trying to
+[00:27:08] let the biology do the uh you know
+[00:27:10] nutrient release? Yeah, with the or with
+[00:27:13] the dry amendments and I actually just
+[00:27:14] had a conversation with someone a few
+[00:27:16] days um days ago, a gentleman out of
+[00:27:18] Colorado. Um he was a hemp or cannabis
+[00:27:21] grower. And so that was a very specific
+[00:27:23] system where they use a lot of dry
+[00:27:24] amendments. They use like fish meal,
+[00:27:26] bone meal, uh blood meal, things like
+[00:27:28] that. for the larger u the larger
+[00:27:31] producers. Um I think the the main
+[00:27:34] organic amendments or I guess I would
+[00:27:35] say dry would be things like compost and
+[00:27:38] bioolids sometimes biochar but for the
+[00:27:41] for the smaller acreage ones um and I've
+[00:27:44] also seen this with the um peach growers
+[00:27:46] in western Colorado they'll use a lot of
+[00:27:49] the organic amendments you know like
+[00:27:50] fish meal and things like that because
+[00:27:52] they kind of manage it more on their
+[00:27:53] smaller acreage. the larger ones it's
+[00:27:55] may may not be as cost effective but on
+[00:27:58] the specialty smaller acre acreage
+[00:28:00] producers yes I am seeing them using
+[00:28:02] those and I gave recommendations for um
+[00:28:05] you know blood meal fish mill different
+[00:28:06] amounts to use um and some of these
+[00:28:09] specific systems I actually give a
+[00:28:10] lecture every semester every other
+[00:28:12] semester for one of my friends out of uh
+[00:28:14] California for her class I do a class on
+[00:28:16] fertilizers and organic amendments and
+[00:28:18] some of the calculations and ways to
+[00:28:20] approach those so uh people really like
+[00:28:22] those amendments and they're more and
+[00:28:24] more prolific now and becoming more
+[00:28:25] affordable, I would say. But yeah, it's
+[00:28:27] it's very specific. Um, but I always
+[00:28:29] recommend those.
+[00:28:30] Well, that's great. Uh, Dr. Patrick
+[00:28:32] Freeze, thank you so much for coming on
+[00:28:34] here. I really appreciate your time. Uh,
+[00:28:36] this has just been a fascinating and fun
+[00:28:38] chat.
+[00:28:39] Yeah, thanks Jesse. Thanks for having me
+[00:28:40] and always reach out with questions. Uh,
+[00:28:42] I'm always around.
+[00:28:43] Awesome. Well, that's great to hear.
+[00:28:45] Thank you so much.
+[00:28:49] [Music]
+[00:28:52] time
+[00:28:54] undivided
+[00:28:56] moves
+[00:28:58] in circles trapped like a All right, I
+[00:29:02] hope you enjoyed that episode. I will
+[00:29:04] link Ward Labs in the show notes so you
+[00:29:06] can check out their offerings. Also,
+[00:29:08] hopefully I can get Dr. Freeze to come
+[00:29:09] back on at some point to talk about the
+[00:29:12] biochar stuff he was kind of referencing
+[00:29:13] there as I know that is a big area of
+[00:29:15] interest for you all and it especially
+[00:29:16] sounded fascinating the way he was
+[00:29:18] talking about it. Don't forget No Tail
+[00:29:20] Growers is now officially a nonprofit
+[00:29:22] 501c3. So donations that while they're
+[00:29:24] taxdeductible and greatly appreciated,
+[00:29:26] please make sure to like and or
+[00:29:27] subscribe and or follow wherever you're
+[00:29:29] getting this podcast. That's an easy way
+[00:29:31] to help us out. Enormous thank you to
+[00:29:32] all of our show sponsors. And if you'd
+[00:29:34] ever like to sponsor this show, you can
+[00:29:36] reach out to farmer@notillers.com.
+[00:29:39] Huge shoutouts to Willie Breeding for
+[00:29:40] the theme music, Mike Hilbert for the
+[00:29:42] production help and editing, and the
+[00:29:44] team at Noel Growers. Also, shouts to
+[00:29:46] Epidemic Sound for the background music
+[00:29:47] that you can hear.
+[00:29:51] Pick up a copy of my book, The Living
+[00:29:52] Soil Handbook at nogrowers.com to
+[00:29:54] support our work. Big big thank you to
+[00:29:56] everyone over at
+[00:29:57] patreon.com/nottogrowers
+[00:29:59] where at a certain level, or if you just
+[00:30:01] bump up from one level to another, or
+[00:30:02] you sign up in the month of July,
+[00:30:04] there's only a few days left, like uh
+[00:30:06] like 20some, you get a shout out on the
+[00:30:08] show. So, big shout outs today to Kyle
+[00:30:11] Richardville, Patrick Weaver, Alex and
+[00:30:13] Oliver, Bill King, and Chris Yates. All
+[00:30:15] right, so as you will remember, our
+[00:30:17] young man uh with his microscope
+[00:30:19] discovered a microscopic dragon swimming
+[00:30:21] around in the waters from the pond
+[00:30:23] behind his house. Uh dragons, which
+[00:30:26] exist in cultures all over the world and
+[00:30:27] have for millennia, were not supposed to
+[00:30:29] be real. But by golly, that is exactly
+[00:30:32] what this little boy was looking at.
+[00:30:33] Perhaps he thought somewhat astutely, it
+[00:30:35] wasn't that dragons didn't exist
+[00:30:36] anymore. it's that the art of raising
+[00:30:38] them had been forgotten. Uh, not that he
+[00:30:41] had any idea how to raise one either,
+[00:30:42] but he decided to try. Now, he had a
+[00:30:45] somewhat clever system of keeping track
+[00:30:46] of this micro dragon that is proprietary
+[00:30:48] now. So, I so sorry I can't really
+[00:30:50] describe it, but even after just a
+[00:30:52] couple of days, this dragon had doubled
+[00:30:54] in size. So, every morning he started uh
+[00:30:57] to refresh the water in his tiny tank.
+[00:30:59] And every day, the dragon doubled in
+[00:31:01] size until at first all he could see was
+[00:31:04] a small little like line in the water.
+[00:31:06] And then after a while, he looked and
+[00:31:09] what looked like a very, very, very tiny
+[00:31:11] fish. His mom kept saying all the while,
+[00:31:13] "Oh, that's great." When he would tell
+[00:31:14] her that he was raising a dragon,
+[00:31:16] assuming he was just raising a fish,
+[00:31:17] maybe. But soon it would be undeniable.
+[00:31:20] And that is for tomorrow on the curious
+[00:31:23] case of the pond dragon. Turns out Water
+[00:31:25] World that one didn't work. Anyway,
+[00:31:27] thanks for watching and or listening. We
+[00:31:28] will see you then. Bye.
+[00:31:38] I'm
+[00:31:40] [Music]

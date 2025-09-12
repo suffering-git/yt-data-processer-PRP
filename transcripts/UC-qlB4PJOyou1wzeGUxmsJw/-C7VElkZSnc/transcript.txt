@@ -1,0 +1,488 @@
+Video ID: -C7VElkZSnc
+Channel ID: UC-qlB4PJOyou1wzeGUxmsJw
+==================================================
+
+[00:00:00] What if I told you that this entire
+[00:00:02] garden can water itself while I'm
+[00:00:04] sleeping? That's exactly what I just set
+[00:00:06] up here. So, at 4:00 a.m., the overhead
+[00:00:08] sprinklers in high tunnel number one go
+[00:00:11] off for 10 minutes. The overhead
+[00:00:13] irrigation in tunnel number two goes
+[00:00:15] off. And then immediately after that,
+[00:00:17] tunnel number three. Then all three
+[00:00:19] tunnels also have drip irrigation setup.
+[00:00:23] And each tunnel can be controlled
+[00:00:26] independently with either the overhead
+[00:00:28] or the drip irrigation. So I control it
+[00:00:30] all through an app on my phone through
+[00:00:33] Wi-Fi andor Bluetooth from these Wi-Fi
+[00:00:37] controlled timers. And in this video,
+[00:00:39] I'm going to show you step by step how I
+[00:00:41] set up this Wi-Fi controlled timer. And
+[00:00:44] I have four of them running off the same
+[00:00:46] app set up to the drip irrigation and
+[00:00:49] the overhead irrigation in all these
+[00:00:51] high tunnels, including these few beds
+[00:00:53] behind me. And it's all 100% completely
+[00:00:56] automated. Yo yo yo, what up growies?
+[00:00:59] Welcome back to Chef's Harvest Farm. If
+[00:01:02] you're new here, I'm Chef Mikey. I'm a
+[00:01:04] former executive chef turned urban
+[00:01:07] farmer. And when I started gardening, I
+[00:01:09] knew nothing about setting up
+[00:01:11] irrigation. I just started with one of
+[00:01:13] those kits that you can buy from Drip
+[00:01:15] Depot and it comes with everything you
+[00:01:17] need to set it up to a hose spigot on
+[00:01:20] your house. Last fall, I had water lines
+[00:01:23] installed into the garden. So, I got a
+[00:01:25] water hookup on each side of the garden.
+[00:01:28] So, in the past, I've always used like
+[00:01:30] these dial timers and like I could never
+[00:01:32] tell if they're actually like set right.
+[00:01:34] You got to turn this dial to the day and
+[00:01:37] toggle through buttons and switches to
+[00:01:39] set the time. And I never really knew if
+[00:01:42] it was even timed right. And then these
+[00:01:44] timers are notorious for just not going
+[00:01:47] off. All right, so I got all my supplies
+[00:01:50] that I need here in my buggy. I got like
+[00:01:52] these crates filled with uh all the
+[00:01:54] irrigation supplies I could possibly
+[00:01:57] need and just kind of figure it out as I
+[00:01:59] go. That's how I roll. You know, there's
+[00:02:00] no real plan. I am going to use plumbers
+[00:02:03] tape. So, because I'm going to set up
+[00:02:05] two of these timers so that I can get my
+[00:02:07] eight outlets, right? I can't plug it in
+[00:02:10] here. So, I got me one of these things
+[00:02:12] so I can plug one in on this side and
+[00:02:14] one in on that side. So, I'm going to
+[00:02:16] put plumbers tape on this first just it
+[00:02:18] makes sure it doesn't drip. So, a lot of
+[00:02:20] these things have gaskets which uh it's
+[00:02:23] supposed to make it so they don't drip.
+[00:02:24] But, a lot of time those gaskets fail.
+[00:02:26] If I don't put the plumbers tape on, you
+[00:02:28] know, you do the whole project, you get
+[00:02:30] everything put together and then you
+[00:02:32] turn it on and it's like, "Ah man, it's
+[00:02:34] leaking." I've kind of learned to just
+[00:02:36] go ahead and do it. I bought this thing
+[00:02:38] at Home Depot or Lowe's. I guess I go to
+[00:02:41] Lowe's because they have my tax
+[00:02:42] exemption on file and I never pay sales
+[00:02:44] tax for anything that I buy at Lowe's.
+[00:02:46] And then I always make sure that I'm
+[00:02:47] tracking everything that I buy, too. So
+[00:02:50] all this stuff is tax deductible. So all
+[00:02:52] I do is I go to Lowe's, I make my
+[00:02:55] purchase, I have that receipt emailed to
+[00:02:58] me, and I take a paper receipt, too. I
+[00:03:01] take a picture of it, automatically
+[00:03:03] files it for schedule F taxes with my
+[00:03:06] farm raised app on my phone, so
+[00:03:08] everything's gets automatically filed
+[00:03:10] appropriately. Unlike Quickbooks, you
+[00:03:12] know, I could never figure out how to
+[00:03:14] file things for schedule F. It was a
+[00:03:16] nightmare. So, if you want to sign up
+[00:03:18] for Farmra, you can go to
+[00:03:20] farmra.com and use code chef M20 and get
+[00:03:26] 20% off your Farmra subscription. Now, I
+[00:03:29] don't put it on too tight because then
+[00:03:31] you can like break that gasket and bend
+[00:03:33] it. So, I've made that uh mistake
+[00:03:38] [Applause]
+[00:03:39] before. All right, we got water coming
+[00:03:42] out now. Let's see if it can hold the
+[00:03:44] water
+[00:03:49] pressure. Okay, pretty good. So, no drip
+[00:03:52] or nothing, right? So, I always want to
+[00:03:53] like test it before I move on because
+[00:03:55] then if this ain't watertight and it's a
+[00:03:58] pain in the butt to take this off if you
+[00:04:00] got all the timers and everything else
+[00:04:02] hooked on to it, right? So, you want to
+[00:04:03] check your leakage after you do every
+[00:04:06] connection if possible. I got my
+[00:04:08] plumbers tape on these to make sure I
+[00:04:10] get a good fit. And if I don't use the
+[00:04:12] plumbers's tape, they typically drip.
+[00:04:14] You know what I mean? You can't tighten
+[00:04:15] this too tight. It's all like cheap
+[00:04:17] Chinese-made plastic. You got to be
+[00:04:19] careful with these connections, right?
+[00:04:21] Okay. So, I just handtighten that the
+[00:04:23] best I can. Not like too crazy. I'm
+[00:04:25] pretty strong, you know? So, sometimes
+[00:04:27] like even hand tightening for me, I can
+[00:04:29] break stuff. So, that's a hose fitting,
+[00:04:31] right? So, there's pipe thread and hose
+[00:04:33] thread. They look exactly the same, but
+[00:04:36] they're very different. So, when you're
+[00:04:37] purchasing these fittings, you need to
+[00:04:39] make sure you're purchasing the right
+[00:04:40] ones for your context. So, these are all
+[00:04:42] hose thread connections. So, I bought
+[00:04:44] hose thread fittings to permalock
+[00:04:47] fittings, and it's all 3/4 in. And so
+[00:04:49] then I'm just going to put this in here,
+[00:04:51] elbow it into our trench, and then hook
+[00:04:53] it up to the line I already have over
+[00:04:55] there. And then we'll flush the line
+[00:04:56] out. All right. So, I'm just running the
+[00:04:58] water out of the line real quick. And I
+[00:05:00] can control it from my phone here. So,
+[00:05:03] I'm just making sure there's no dirt in
+[00:05:05] the lines. I just put a timer on for 1
+[00:05:07] minute. I'm going to try to rinse out
+[00:05:08] this connection,
+[00:05:11] too. You know, just to make sure there's
+[00:05:13] no dirt. Try not to do that. You don't
+[00:05:16] want to kink the lines. Okay, that's
+[00:05:19] pretty good. So, I can turn it off on my
+[00:05:21] phone. Let's see. And then it stops. So,
+[00:05:23] that's super cool, right? Like you don't
+[00:05:25] got to run over there, turn the water
+[00:05:27] off, and then I'm going to plug it in.
+[00:05:29] And then I'm just going to staple it
+[00:05:31] down right here just to keep every So, I
+[00:05:33] I stapled the whole pipe in place just
+[00:05:35] to keep everything nice and neat while
+[00:05:37] I'm working, you know. Uh I'll just
+[00:05:39] leave the staples in probably when I
+[00:05:41] bury it, you know. That way if we ever
+[00:05:42] need to dig them up to work,
+[00:05:43] everything's going to be nice, separate,
+[00:05:46] and neat. That's pretty good. I'm going
+[00:05:47] to go and test the sprinklers now
+[00:05:50] because if there's any problems, I want
+[00:05:52] to fix it now, right? I don't want to do
+[00:05:53] the rest of the work to find out they
+[00:05:55] all have problems and all have to get
+[00:05:57] redone, you know? So, like this is the
+[00:05:59] overhead line for this tunnel, right?
+[00:06:01] Comes in right here, elbows off and up
+[00:06:03] into there. And then this line elbows
+[00:06:06] off and this is the drip lines for this
+[00:06:08] tunnel. This one elbows off into the
+[00:06:11] drip lines for this tunnel. And then
+[00:06:13] this one is the overhead irrigation for
+[00:06:16] this tunnel. So now all four of these
+[00:06:18] are set up independently on that timer
+[00:06:21] and they'll go off on their own. So I'll
+[00:06:24] show you how I uh set it up over at the
+[00:06:26] timer. All right. So you can see how I
+[00:06:29] just kind of repeat the same steps on
+[00:06:31] all these lines. Just took them right to
+[00:06:33] the lines that were already there. So I
+[00:06:35] just hooked them up to the timers now.
+[00:06:37] So they're all set up independently. And
+[00:06:39] these white connections are the drip
+[00:06:41] lines. And so they're pressure reducers.
+[00:06:44] you can't run full pressure through the
+[00:06:46] drip lines or it'll like blow the end
+[00:06:48] pieces off the end. You know, the water
+[00:06:50] pressure will be too tight and these
+[00:06:52] connections can't hold that type of
+[00:06:53] pressure. So, it'll just like blow one
+[00:06:55] of these apart and you'll just be
+[00:06:56] spraying water all over the place and
+[00:06:58] not irrigating your crops. So, I just
+[00:07:00] dug a trench like over to the high
+[00:07:03] tunnel number three. I got a separate
+[00:07:05] timer hooked up over here. And then this
+[00:07:08] is my hose thread fitting to permalock.
+[00:07:10] So then I'm going to screw that onto my
+[00:07:13] pressure
+[00:07:15] reducer like so. Okay. And now I can
+[00:07:19] This goes to my Permalog. So now I can
+[00:07:21] plug the hose into this. And this is
+[00:07:23] just going to uh screw right onto my
+[00:07:24] timer. All right, y'all. So I've brought
+[00:07:27] my next line. This one's my drip line,
+[00:07:30] right? And this is the drip line header
+[00:07:32] that's already here. But I'm not like
+[00:07:35] super happy with the way these are set
+[00:07:37] up. When this was installed, it was just
+[00:07:39] kind of a halfass job to begin with. We
+[00:07:42] just planted this high tunnel. It was
+[00:07:44] completely empty this morning. And we
+[00:07:46] planted the whole thing to lettuce. Show
+[00:07:47] you how we're going to set up all the
+[00:07:48] drip lines in here. The trench is right
+[00:07:51] here. Right. We'll fill this in and our
+[00:07:54] overhead will be done. And then right
+[00:07:57] here, like I've got a drip line header
+[00:08:00] coming
+[00:08:01] in. You can see here, right? It's kind
+[00:08:05] of been here for a long time. I'm going
+[00:08:08] to pull this whole thing up, disconnect
+[00:08:10] it, take all these parts out, lay a
+[00:08:12] fresh line down, and reinstall all
+[00:08:14] these, and then put the drip lines in
+[00:08:16] here. Come on. Let's go find us a pipe
+[00:08:19] that we can uh replace this one with.
+[00:08:21] I'll show you the drip line graveyard
+[00:08:23] over here where I've been pulling all
+[00:08:25] these scraps from. I haven't had to
+[00:08:26] spend a single dollar to send set any of
+[00:08:28] this up. So, this is where I just been
+[00:08:30] like piling all my drip lines and extra
+[00:08:32] irrigation parts on this landscape
+[00:08:34] fabric down here. So, this is where I
+[00:08:36] just been pulling all my parts from for
+[00:08:39] this project. So, I'm just going to find
+[00:08:41] me a new piece of header that's like
+[00:08:43] pretty nice. Doesn't have any holes in
+[00:08:45] it, and we'll take it up there and make
+[00:08:47] a new header for that high tunnel. And
+[00:08:49] we're going to redo all the high
+[00:08:51] tunnels, I think, cuz they're all kind
+[00:08:52] of not super well set up. Cool. Looks
+[00:08:56] like a good piece. Let's go set it up.
+[00:09:00] Okay. So, I just kind of like staged my
+[00:09:02] drip line header right here. And I'm I
+[00:09:06] do it on the outside of the high tunnel
+[00:09:09] on purpose. And I've left the states in
+[00:09:11] there. I'll show you in a second. And
+[00:09:13] that's kind of like so that um you see
+[00:09:17] if they when they go across as opposed
+[00:09:18] to like on the inside here. This one's
+[00:09:20] on the inside of this. But like I find
+[00:09:23] that cuz you'll end up pulling on the
+[00:09:25] drip lines, right? So, if you don't have
+[00:09:27] something to hold it in place, you're
+[00:09:29] just going to pull the whole header
+[00:09:31] forward. So, it's going to bend inwards
+[00:09:33] or like move, you know? So, you want to
+[00:09:35] stabilize it the best you can. So, this
+[00:09:38] is my drip line coming in. It's buried
+[00:09:40] here. I guess like it's kind of
+[00:09:43] flexible. So, I got to elbow here. I
+[00:09:45] guess I'm just going to elbow into this
+[00:09:47] and then just bury the whole thing and
+[00:09:49] it'll just come out of the ground right
+[00:09:50] here. I think that's my best bet. So,
+[00:09:52] I'm just gonna go under that pipe. It
+[00:09:54] just kind of makes a little bit more
+[00:09:55] sense. That's going to kind of hold it
+[00:09:59] down and then I can go into my header
+[00:10:01] right here. Okay. So, this is my drip
+[00:10:04] line header now. See? And I didn't
+[00:10:06] staple it in on that end. So, it's
+[00:10:08] moving. I'm going to go staple it in and
+[00:10:10] come back. Okay. So, I just uh put a
+[00:10:12] landscape pin in on that end. Now, I can
+[00:10:15] just kind of pull this and make sure
+[00:10:17] it's like kind of snug. You know, you
+[00:10:19] don't want to pull it like super hard or
+[00:10:20] nothing. Okay. So, now this is my end,
+[00:10:22] right? And so now since we got the Wi-Fi
+[00:10:25] controller, I can control it from my
+[00:10:28] phone. So I'm just going to test the
+[00:10:30] line. So I'll show you how we do this.
+[00:10:33] Just like
+[00:10:34] that. So just flush the line out. Make
+[00:10:37] sure there's no dirt in there. Clean off
+[00:10:39] my connection here. Make sure that's
+[00:10:41] good to go. Got a gasket in it. And now
+[00:10:44] I don't want to push this on when it's
+[00:10:46] doing this cuz there's nowhere for the
+[00:10:48] water to go. It'll build up pressure and
+[00:10:50] it'll just pop this off, you know.
+[00:10:53] You got to wait till it
+[00:10:55] stops. There you go. One minute timer
+[00:10:57] and it turns itself off. And then I just
+[00:11:00] screw this on. And then if I ever need
+[00:11:02] to flush this out again, then I can just
+[00:11:04] pull that off and flush it out. Uh, and
+[00:11:07] then I got a landscape pin right here.
+[00:11:09] So, I'm just going to put that in right
+[00:11:11] on the corner of this high tunnel just
+[00:11:14] to hold that line in place. And I put
+[00:11:16] one on the other side, too. I just like
+[00:11:18] recycled these. Uh, I pulled them out.
+[00:11:21] They're super dirty cuz they've been
+[00:11:22] buried. So, I I went and washed them
+[00:11:24] off. You always want to make sure you
+[00:11:25] keep all your connections clean. You
+[00:11:27] don't want to be throwing dirty
+[00:11:28] connections back into my bin. So, I've
+[00:11:31] got these stakes here. You see, and I
+[00:11:33] just said you want to put them in front
+[00:11:35] of the pipe. So, when you pull this, so
+[00:11:37] I'm going to reinstall these. Leave the
+[00:11:39] stakes in. So, as I install the drip
+[00:11:41] lines, this kind of holds them in place.
+[00:11:44] And we're gonna remove the stakes
+[00:11:46] afterwards. But we're gonna landscape
+[00:11:48] pin all of these in place when we're
+[00:11:51] done, right? To make sure everything
+[00:11:54] stays here. But I don't want to do that
+[00:11:56] first because I need to I I need this to
+[00:11:59] be able to like move so that I can
+[00:12:01] install these. I've got this hole punch.
+[00:12:03] And this hole punch punches holes in the
+[00:12:06] mainline tubing. And then this end just
+[00:12:09] sticks right in. So, I'm going to line
+[00:12:10] them up so that I can put a drip line in
+[00:12:13] between every row of lettuce. And I'll
+[00:12:16] leave links in the description for the
+[00:12:17] tool, all these connections, everything
+[00:12:20] that I use in the video. Check the
+[00:12:22] description if you want to pick this
+[00:12:23] stuff up. All right. And then pretty
+[00:12:26] straightforward. These will just plug in
+[00:12:28] here. And all my drip lines are exactly
+[00:12:31] the same size. So, I got all these drip
+[00:12:33] lines just laying around cuz it's been
+[00:12:34] winter. But like I don't have to go
+[00:12:36] search for the right ones because all my
+[00:12:39] garden beds are the same size. So all my
+[00:12:42] drip lines are the same size. That's
+[00:12:43] always super important to me. Uh before
+[00:12:46] when I was gardening, I had different
+[00:12:48] size everything everywhere. And I'd like
+[00:12:51] run around looking for the right pieces
+[00:12:53] and it's just a waste of time. You know,
+[00:12:56] make everything the same size and you
+[00:12:58] will like your life a lot better. Okay.
+[00:13:00] And see now I can uh go to the other end
+[00:13:03] and I can pull them snug. And this keeps
+[00:13:05] it from like scooting forward. You
+[00:13:08] understand? All right. So, next step,
+[00:13:11] I'm just going to uh drain out all these
+[00:13:14] lines and make sure that the connectors
+[00:13:16] are good. So, I'm going to run the water
+[00:13:18] through, make sure I clean out any dirt
+[00:13:20] that might be in there, and then I'll
+[00:13:22] reinstall these. On the ends of all
+[00:13:25] these drip lines, I've got different
+[00:13:27] connectors. I've just collected all
+[00:13:29] kinds of different ones over the years.
+[00:13:31] So, like these are the three different
+[00:13:33] types that I have. So, this is like the
+[00:13:37] best one and it's kind of heavy duty.
+[00:13:40] The lock fitting is super tight. Works
+[00:13:43] well. And then you can just unscrew
+[00:13:45] this. It has a gasket in there to make
+[00:13:48] sure it doesn't leak. And then you can
+[00:13:50] just flush out the line. Super easy like
+[00:13:52] that. So, these are my favorite. And
+[00:13:54] this is like what I started with because
+[00:13:56] it came with a kit. But then they're
+[00:13:58] super expensive. These are like $3 each
+[00:14:01] or something like that. And I'll leave a
+[00:14:02] link in the description. I'll label
+[00:14:04] these as the best. Then this is like the
+[00:14:07] economy line. So like these just kind of
+[00:14:10] go in the same way. And then this just
+[00:14:13] kind of unscrews and comes off, you
+[00:14:15] know? So you have to actually
+[00:14:17] disassemble the whole thing to drain out
+[00:14:19] the line. And these are cheaper. They're
+[00:14:21] like a dollar each, you know? So these
+[00:14:23] are like pretty good, too. But then
+[00:14:25] these are just like clips. So you can
+[00:14:27] like just fold the end of the line. So
+[00:14:30] it just like folds like this. And then
+[00:14:32] this just pinches on like that. And
+[00:14:34] that's how you stop the end. And so
+[00:14:36] these are like 25 cents each. So I
+[00:14:40] basically just went to these as I
+[00:14:41] started to expand and everything costs
+[00:14:43] more money, right? Like once you start
+[00:14:45] setting up a hundred drip lines and you
+[00:14:48] need a hundred of these on the ends and
+[00:14:50] they cost $4 each or whatever they cost,
+[00:14:52] you know, it's like 400 bucks just for
+[00:14:54] these things, you know, as opposed to
+[00:14:56] these are 25 cents so you get the same
+[00:14:58] amount of drip lines for 100 bucks. You
+[00:15:00] know what I mean? It's up to you. These
+[00:15:02] are definitely the best and these are
+[00:15:04] definitely the cheapest. I'll leave
+[00:15:05] links in the description if you want to
+[00:15:06] check them out at all. All right, so I'm
+[00:15:08] going to take all these off and then I'm
+[00:15:10] just going to hit the button on my
+[00:15:11] phone. and it should work. And the Wi-Fi
+[00:15:13] controller should drain all these lines
+[00:15:14] right out and clean out the dirt. All
+[00:15:16] right. So, so you can see we got a leak
+[00:15:19] right here. And I got another leaky one
+[00:15:21] over there. So, I got these little
+[00:15:23] pieces. They're just couplings. I'll
+[00:15:24] leave a link in the description. It's
+[00:15:26] the same thing. There's good ones and
+[00:15:28] crappy ones. I go for the good ones
+[00:15:31] personally. So, I'm just going to cut
+[00:15:32] out that drip emitter and put this right
+[00:15:35] there. And that'll fix our
+[00:15:37] leak. All right. So now I'm just going
+[00:15:40] to staple it in real good where I pull
+[00:15:43] on it. See what I mean? How it goes
+[00:15:44] inwards. You're going to pull it back
+[00:15:46] out. So I just I'm going to staple I'm
+[00:15:50] just going to staple the crap out of it
+[00:15:51] with these landscape pins. And that'll
+[00:15:54] help keep it in place. Super annoying
+[00:15:56] when that happens. So first I'll put
+[00:15:58] this uh valve in. And I'm just going to
+[00:16:01] put it like right here next to the
+[00:16:02] corner of the high tunnel. So, anybody
+[00:16:04] can just come over here and switch that
+[00:16:06] valve right off if we don't want to
+[00:16:08] water in here, but we still want to
+[00:16:10] water those beds or vice versa. And
+[00:16:12] that's it. And then just like that, now
+[00:16:14] I got a valve installed here. And I can
+[00:16:16] turn I can control that the drip off and
+[00:16:19] on as needed. And I'm honestly just
+[00:16:22] going to leave it off for now cuz I'm
+[00:16:23] just watering with overhead irrigation
+[00:16:25] in here right now until we get the
+[00:16:27] tomatoes in there. So, I decided I'm
+[00:16:29] just going to replace this connection
+[00:16:30] with a T instead of the elbow. So that
+[00:16:33] way I can keep my elbow for a different
+[00:16:35] project and then I can just tee off this
+[00:16:38] right into these lines right here. And
+[00:16:40] then I'll install this valve right here.
+[00:16:43] So then I can have complete control over
+[00:16:45] these beds. I can just shut them all off
+[00:16:47] with one switch, you know, rather than
+[00:16:49] hit every single one. My goal will be to
+[00:16:52] plant right next to the drip line. So
+[00:16:54] each row has its own drip line right
+[00:16:57] next to it. But then like this bed has
+[00:16:59] four rows of carrots on it. So that'll
+[00:17:01] be nice and easy. I'll just see if I can
+[00:17:03] sneak the drip line right in under uh
+[00:17:05] those rows of carrots. Kind of pull them
+[00:17:07] back and sneak it in there. That'll be
+[00:17:09] good. Uh so I just need to kind of
+[00:17:11] eyeball this the best I can. Keeping in
+[00:17:13] mind that I'll it'll typically be four
+[00:17:15] rows of lettuce. That's all you can do.
+[00:17:17] Sometimes it's the best you can do, you
+[00:17:19] know, right? And so I'm always
+[00:17:20] visualizing. I need my paper pot
+[00:17:22] transpler to fit in between that and be
+[00:17:25] able to plant a bed of lettuce right
+[00:17:27] here. About 6 in
+[00:17:29] spacing. Boom.
+[00:17:32] Ah, there we go. It's the best I got.
+[00:17:36] Now, we'll hook up these carrots. I got
+[00:17:39] one other bed over here. All right,
+[00:17:41] y'all. So, my last steps. I'm just going
+[00:17:43] to go ahead and rake all the wood chips
+[00:17:45] back over these lines and bury them in
+[00:17:47] the ground. And that's about all I got
+[00:17:49] for you today. I hope you found value in
+[00:17:51] this video. I appreciate y'all being
+[00:17:53] here and I'll see you in the next one.
+[00:17:55] Thanks y'all.

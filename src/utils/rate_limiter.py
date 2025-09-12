@@ -222,22 +222,22 @@ class GeminiRateLimiter:
         
         # Rate limits from gemini_rate_limits.md (Tier 1)
         self.model_limits = {
-            'gemini-1.5-pro': {
+            'gemini-2.5-pro': {
                 'rpm': 150,      # Requests per minute
                 'tpm': 2000000,  # Tokens per minute
                 'rpd': 10000     # Requests per day
             },
-            'gemini-1.5-flash': {
+            'gemini-2.5-flash': {
                 'rpm': 1000,
                 'tpm': 1000000,
                 'rpd': 10000
             },
-            'gemini-1.5-flash-lite': {
+            'gemini-2.5-flash-lite': {
                 'rpm': 4000,
                 'tpm': 4000000,
                 'rpd': None  # No published limit
             },
-            'text-embedding-004': {
+            'text-embedding-gemini': {
                 'rpm': 3000,
                 'tpm': 1000000,
                 'rpd': None  # No published limit
@@ -274,7 +274,7 @@ class GeminiRateLimiter:
         """
         if model not in self.request_limiters:
             logger.warning(f"🟡 Unknown model {model}, using default limits")
-            model = 'gemini-1.5-flash'  # Fallback to most common model
+            model = 'gemini-2.5-flash'  # Fallback to most common model
         
         # Check request rate limit
         request_limiter = self.request_limiters[model]

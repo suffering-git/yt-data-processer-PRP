@@ -39,9 +39,9 @@ class YouTubeConfig(BaseModel):
 
 class AIProcessingConfig(BaseModel):
     """AI processing configuration"""
-    stage_1_model: str = Field("gemini-1.5-flash")
-    stage_2_model: str = Field("gemini-1.5-pro") 
-    embedding_model: str = Field("gemini-1.5-pro")
+    stage_1_model: str = Field("gemini-2.5-flash")
+    stage_2_model: str = Field("gemini-2.5-pro") 
+    embedding_model: str = Field("gemini-2.5-pro")
     max_concurrent_processing: int = Field(2, ge=1, le=10)
     max_input_tokens: int = Field(30000, ge=1000, le=100000)
     max_output_tokens: int = Field(8000, ge=500, le=50000)

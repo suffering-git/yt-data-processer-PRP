@@ -1,0 +1,421 @@
+Video ID: ycXjFosgStE
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] hey guys today I'm joined by Rob Avis
+[00:00:01] who's been a longtime friend of mine and
+[00:00:03] in this video today there's gonna be
+[00:00:05] sort of a shortened version of a really
+[00:00:06] long interview Rob and I did where it's
+[00:00:09] a part of a video series where we're
+[00:00:11] basically exploring what the context is
+[00:00:15] for somebody who wants to live off the
+[00:00:17] land and we're using me as a guinea pig
+[00:00:19] and so that this is going to be part of
+[00:00:21] a greater series of videos from the
+[00:00:24] field dot farm where Rob uses me as a
+[00:00:27] guinea pig to find out what it is
+[00:00:30] exactly that I want to do on land I've
+[00:00:33] been looking for land for a long time
+[00:00:35] for over ten years back then I was
+[00:00:38] looking at it through the lens of being
+[00:00:40] a prepper and homesteader later it was
+[00:00:43] more about a bigger place to farm now as
+[00:00:47] I have a family it's somewhere in
+[00:00:50] between and so Rob is helping me explore
+[00:00:52] that and what we're gonna introduce you
+[00:00:55] guys to in this video is a web tool that
+[00:00:58] Rob has designed that integrates with
+[00:01:00] Google Earth Pro that helps you identify
+[00:01:04] some of the big markers for finding the
+[00:01:07] perfect piece of land for yourself so
+[00:01:09] Rob will talk about that in this video
+[00:01:11] and if you're a member at from the field
+[00:01:12] doc farm this is part of a longer series
+[00:01:15] of extended videos that I'll be doing
+[00:01:17] with Rob so I hope you enjoy it all
+[00:01:20] right Rob thanks for joining me
+[00:01:21] yeah man thanks glad to be here yeah so
+[00:01:23] we we just wrapped up a really big long
+[00:01:26] interview yeah for from the field and
+[00:01:29] what I want to do here is kind of just
+[00:01:32] kind of summarize what we're doing talk
+[00:01:34] about this because there's definitely
+[00:01:35] some value we can share with people in
+[00:01:37] this but first why do you just tell
+[00:01:40] people at home you know who you are what
+[00:01:42] you're all about what you do yeah so I'm
+[00:01:44] a mechanical engineer which only started
+[00:01:45] in the only gas industry and for the
+[00:01:48] last over over over the last 12 years
+[00:01:52] now I've been doing permaculture design
+[00:01:53] and engineering and kind of bringing
+[00:01:55] that together into the design of
+[00:01:56] sustainable or resilient homes acreages
+[00:01:58] and farms so we help people find
+[00:02:01] alternative insurance policies so people
+[00:02:04] that are concerned about risks for
+[00:02:06] energy water fire flood
+[00:02:09] food and we create land-based insurance
+[00:02:13] policies for folks that's not all of our
+[00:02:15] clients but our designs basically
+[00:02:18] leverage low energy buildings we do
+[00:02:20] ecological septic design we do rainwater
+[00:02:24] harvesting we do renewable energy and
+[00:02:25] what's different about what we do is we
+[00:02:28] we figure out how all those systems
+[00:02:31] speak to each other a lot of times when
+[00:02:33] when these properties are designed they
+[00:02:34] kind of there's these standalone systems
+[00:02:37] that just kind of sit out on their own
+[00:02:38] but septic is a great example is like
+[00:02:41] septic is not a liability it's an
+[00:02:42] opportunity because everything in septic
+[00:02:45] effluent is nitrogen phosphorus and
+[00:02:47] potassium and by 2033 we're gonna reach
+[00:02:49] peak phosphorus globally so that's a
+[00:02:51] huge liability but the solution usually
+[00:02:53] exists right within how we design
+[00:02:55] sustainable human habitat you and I are
+[00:02:57] doing this longer video series where
+[00:02:59] we're exploring using me as a guinea pig
+[00:03:02] I guess to find what is that optimal
+[00:03:04] piece of land I've been through this
+[00:03:05] journey in many different ways and I
+[00:03:09] guess why don't we just kind of talk
+[00:03:11] about this process that we're gonna go
+[00:03:13] through and and and maybe in that
+[00:03:17] that'll provide some value this people
+[00:03:18] sure so through the last I mean I've
+[00:03:22] been an engineer for 20 years now and so
+[00:03:24] I've been doing design at that level for
+[00:03:26] 20 years and all the design that I've
+[00:03:30] I've created I've kind of developed a
+[00:03:32] process as a result of doing all that
+[00:03:34] design and now I've applied it to what I
+[00:03:36] do currently and so there's kind of two
+[00:03:40] things there but basically with a five
+[00:03:42] step process so clarify your values and
+[00:03:44] vision and we find that most clients
+[00:03:46] don't take the time to understand where
+[00:03:48] they've been what resources they have
+[00:03:50] available to them and what they want the
+[00:03:52] future to look like because how can you
+[00:03:54] make decisions about
+[00:03:55] I mean Seneca has a great quote it's
+[00:03:57] like if no wind is a good wind if you
+[00:04:00] don't know to which port you're sailing
+[00:04:02] right so we help to define that port and
+[00:04:04] then we diagnose the resources that
+[00:04:07] you've got available to you to in order
+[00:04:08] to make that sailing journey and then we
+[00:04:11] help people to do a design which
+[00:04:12] leverages their resources turns it into
+[00:04:14] one form of resource will call it
+[00:04:16] financial resource into the property of
+[00:04:19] their dreams and then we
+[00:04:21] them to make decisions about which
+[00:04:23] components to place where and when and
+[00:04:26] at what scale essentially and then we
+[00:04:29] help set them up so that they're
+[00:04:31] monitoring and managing their property
+[00:04:33] for success into the future so a lot of
+[00:04:34] times design gets installed and the
+[00:04:37] consultant disappears so we actually set
+[00:04:39] people up with a monitoring and
+[00:04:41] management protocol that helps them to
+[00:04:44] succeed going forward now what I want to
+[00:04:47] say about that is that and you and I
+[00:04:49] both know this to be true the
+[00:04:51] information is trending towards zero
+[00:04:53] with things like YouTube and and so we
+[00:04:56] actually took this whole design process
+[00:04:58] and we've open sourced it and you can
+[00:05:01] get it for free and so and people are
+[00:05:04] probably wondering it's like well how do
+[00:05:05] you make a living then like if you're
+[00:05:07] giving all this stuff away for free and
+[00:05:08] so what we've decided is that there's a
+[00:05:10] whole bunch people that will benefit
+[00:05:12] from this process but there's a few
+[00:05:15] people like yourself that want to be
+[00:05:18] guided through the process and so we we
+[00:05:21] have a paid version yeah that you can
+[00:05:23] pay for but we're giving away if you
+[00:05:26] want to grind it out on yourself and you
+[00:05:27] want to watch hundreds of YouTube videos
+[00:05:29] and read hundreds of books and hundreds
+[00:05:30] of blogs you can probably figure it out
+[00:05:32] on your own but if you want to get from
+[00:05:34] A to B as quickly as possible we have a
+[00:05:36] guided and guaranteed program which is
+[00:05:37] available on our website but if that's
+[00:05:39] not your fit go check out contour map
+[00:05:41] generator calm and that will allow you
+[00:05:45] to take a contour map of any property on
+[00:05:47] in the world it's not highly highly
+[00:05:49] accurate it's like plus or minus three
+[00:05:51] meters but it's free this would have
+[00:05:53] cost fifteen hundred dollars to five
+[00:05:55] thousand dollars less than five years
+[00:05:57] ago the technology's opened up and then
+[00:06:01] that allows you to get a contour map
+[00:06:03] bring it in to Google Earth Pro which is
+[00:06:04] also free and then we've got our whole
+[00:06:08] design process ported into Google Earth
+[00:06:10] Pro as well so you bring that in and
+[00:06:12] then literally you just go through every
+[00:06:14] category answer our questions with a
+[00:06:16] contour map and and contour mapping is
+[00:06:19] really important I'll just say really
+[00:06:20] quickly that pretty much everything on
+[00:06:23] your property either needs water or
+[00:06:27] doesn't want water so you can site
+[00:06:29] everything on your land based on that
+[00:06:30] one criteria alone and which is crazy
+[00:06:33] because
+[00:06:35] the thing is is that almost every
+[00:06:37] property has placed buildings and
+[00:06:39] valleys on flood plains or has water
+[00:06:42] damage because they have not leveraged
+[00:06:44] that and so the contour map generator
+[00:06:46] alone can literally save you hundreds of
+[00:06:49] thousands of dollars just by getting
+[00:06:51] your house placement right and answering
+[00:06:52] the questions that we ask you through
+[00:06:54] our design process and so once you do
+[00:06:57] that if you go through this you will
+[00:06:59] actually have a property that's designed
+[00:07:01] better than everything else that's out
+[00:07:04] there like literally you can't do worse
+[00:07:06] than what's currently out there I've
+[00:07:08] seen so many of these properties and and
+[00:07:11] so this process will allow you to just
+[00:07:13] step one step in front of the other just
+[00:07:15] answering questions meticulously and if
+[00:07:17] you do that if you spend enough time
+[00:07:18] Ghandi said 80% of it the solution to
+[00:07:22] any problem is a correct diagnosis and
+[00:07:24] so what we do through all this
+[00:07:26] questioning through the contour map I
+[00:07:28] understand your climate your geography
+[00:07:29] your context specifically your values
+[00:07:32] and vision we help you to create that
+[00:07:34] diagnosis and what's really neat about
+[00:07:37] design is that if you spend enough time
+[00:07:39] in the diagnosis the design just kind of
+[00:07:41] magically appears I mean I'm sure all
+[00:07:44] the consulting you've done you can
+[00:07:46] literally you've never told me this but
+[00:07:49] I suspect it's true and you can confirm
+[00:07:50] this right now that you could literally
+[00:07:53] walk on to a piece of land now knowing
+[00:07:55] that somebody wants to market farm and
+[00:07:57] it's like oh well that goes there not
+[00:07:59] just there that goes there that goes
+[00:08:00] there like so and and it's not that you
+[00:08:02] know where it goes it's that you've
+[00:08:04] diagnosed them you've diagnosed enough
+[00:08:06] farms and you ask the right questions at
+[00:08:08] the right time and you listen carefully
+[00:08:10] to their answers and it's like well this
+[00:08:12] connects to this and that connects to
+[00:08:14] that and this geomorphology over there
+[00:08:15] lends to this and it's like you've done
+[00:08:18] it it's just like automatic now but for
+[00:08:20] somebody who hasn't had 10 years of
+[00:08:22] experience like you have they don't know
+[00:08:24] those diagnostic questions because they
+[00:08:26] haven't been through the pain of getting
+[00:08:28] things wrong that's right that's right
+[00:08:30] and so that actually leads me to a
+[00:08:31] question that maybe we can finish with
+[00:08:34] because we just talked about the the
+[00:08:36] contour map is what are some of the most
+[00:08:38] common mistakes people who are looking
+[00:08:42] for land make like people come to you
+[00:08:45] and they go rob I need your help I
+[00:08:47] totally screwed this thing up
+[00:08:48] you've done a lot of consulting just
+[00:08:50] like I have like what are some of the
+[00:08:51] big mistakes people make oh man
+[00:08:54] land use bylaw is probably one of the
+[00:08:56] most painful ones and so like
+[00:08:58] understanding like based on the
+[00:09:00] conversation you and I just had which is
+[00:09:02] going to be on farm to feel it you know
+[00:09:05] one of your values is is antifragility I
+[00:09:10] think baked into that is because I know
+[00:09:11] who you are is freedom yeah and so like
+[00:09:14] if you don't look at the land use bylaw
+[00:09:17] and and how that regulation works I have
+[00:09:20] a client that that I would they're there
+[00:09:22] they've got a really nice house just
+[00:09:24] outside of Calgary and I would say they
+[00:09:27] would be on the kind of I don't know if
+[00:09:32] this is an oxymoron liberal shoot with
+[00:09:39] Salatin he's a libertarian liberal
+[00:09:42] libertarian if that's such a thing and
+[00:09:44] so like they like Canada for what it is
+[00:09:46] yeah but they have made money and they
+[00:09:48] want to spend it and do what they want
+[00:09:50] to do with the property they don't yeah
+[00:09:51] but literally get this you're gonna just
+[00:09:53] you're gonna freak out this they have an
+[00:09:57] architectural guidelines officer in this
+[00:09:59] community who is a volunteer who has to
+[00:10:03] have the community pays for insurance
+[00:10:05] like suing insurance of somebody sues
+[00:10:08] him he's insured because if he says that
+[00:10:10] somebody can do something in their
+[00:10:11] backyard and another neighbor in the
+[00:10:13] community says they don't like it they
+[00:10:15] can sue the architectural controls guy
+[00:10:17] and they can sue the person that put
+[00:10:19] that into their backyard and these are
+[00:10:20] like multi acre properties so like we're
+[00:10:24] talking about a huge cost to buy this
+[00:10:26] house and then now your neighbors have
+[00:10:28] more agency over what you put on your
+[00:10:31] property then you do that's insane is
+[00:10:33] that like an HOA or something what is
+[00:10:35] that it's just a community with its
+[00:10:38] community with a crew with architectural
+[00:10:41] controls and so and so that's like an
+[00:10:44] extreme case but if you're I have
+[00:10:46] another colleague who has a property
+[00:10:49] around where we're filming today and
+[00:10:51] it's in Alberta so it's lots oil and gas
+[00:10:54] trucks going up and down the road and
+[00:10:56] and he has a mead company so he makes
+[00:10:58] Mead
+[00:11:00] and he's not allowed to have more than
+[00:11:01] five cars drive up his driveway a day
+[00:11:03] yet there's oil and gas trucks ever
+[00:11:06] everyday so he made built this huge big
+[00:11:09] tasting room that looks similar to this
+[00:11:11] and he can't host he can't do tastings
+[00:11:15] with his clients because if his
+[00:11:17] neighbors count more than five cars he
+[00:11:19] gets he's gonna get reported to the
+[00:11:21] municipality and and so that's one and
+[00:11:24] the other one is like buildings and
+[00:11:26] wrong locations like literally in
+[00:11:28] valleys where water is flowing down in
+[00:11:31] the winter and the footings are rotting
+[00:11:32] out and is that sometimes like because I
+[00:11:34] mean that's that one would have been one
+[00:11:36] of my top guesses though the bylaw one
+[00:11:38] totally makes sense even in my
+[00:11:39] experience but is that sometimes because
+[00:11:44] people don't look at more of the
+[00:11:46] long-term history of an area kind of
+[00:11:49] like how high higher the town of High
+[00:11:51] River flooded a couple years ago because
+[00:11:54] people weren't looking at say the
+[00:11:55] hundred year history of those water
+[00:11:57] absent flows totally but you think about
+[00:12:00] the average person who doesn't think
+[00:12:02] about these things at all like it's like
+[00:12:04] well the government said it's okay and
+[00:12:06] therefore I'm not gonna worry yeah cuz
+[00:12:08] they did the thinking for me which is
+[00:12:10] the so and so and like you can kind of
+[00:12:13] we've built a society of specialization
+[00:12:15] and specialization of our society
+[00:12:18] depends on us having trust that
+[00:12:20] engineers and architects and politicians
+[00:12:21] have done their job and so a lot of
+[00:12:24] times what when we come into a property
+[00:12:26] people sometimes can think we're crazy
+[00:12:28] because for like well there's a lot of
+[00:12:29] risk here we do a risk assessment we
+[00:12:31] lots of risk assessment that's engineers
+[00:12:33] are trained in risk and so we look at
+[00:12:36] risk through all these different lenses
+[00:12:37] that other people may not have thought
+[00:12:39] about and for example like I had one
+[00:12:41] client and they lived at the end of a
+[00:12:43] road in a highly forested valley and
+[00:12:45] it's like there's no there's only one
+[00:12:46] way out here and you're in a fire region
+[00:12:50] because all the trees around you are are
+[00:12:54] well basically and like when you look
+[00:12:56] around and all the seeds coming off
+[00:12:58] trees need fire to germinate like one
+[00:13:01] plus one definitely equals two and and
+[00:13:03] so that you live in a fire ecology
+[00:13:05] there's only one way out and it's super
+[00:13:07] narrow and nobody's managed any of the
+[00:13:09] trees in here that's a huge risk
+[00:13:12] so like simple things like that so that
+[00:13:15] so that's - can we do a third yeah
+[00:13:18] totally is there a third so I can so I
+[00:13:19] can make this top three things off so
+[00:13:21] absolutely so like roads almost always
+[00:13:24] get put in the wrong location so
+[00:13:25] remember how I said every element either
+[00:13:27] wants water or doesn't want water well
+[00:13:29] we can make another statement that like
+[00:13:31] if you just know these two rules that
+[00:13:32] I'm giving to you you can pretty much
+[00:13:34] design a property better than anybody
+[00:13:36] else out there every element either is
+[00:13:39] hydrating or dehydrating so roads you
+[00:13:43] find this interesting most of the
+[00:13:45] initial roads in Australia were all
+[00:13:47] placed there based on where sheeps
+[00:13:49] walked why would they do that
+[00:13:52] sheep hate wet feet so wherever the
+[00:13:55] Sheep walked were dry spots guess what
+[00:13:59] else hates wet feet roads so they just
+[00:14:02] use the natural pattern and watched
+[00:14:04] general Adam animal patterns to figure
+[00:14:07] out where these roads go so it turns out
+[00:14:09] roads work really well on ridges and if
+[00:14:12] we're thinking about permaculture and
+[00:14:14] water harvesting and fire breaks and
+[00:14:15] hydration and food security and water
+[00:14:18] security roads are actually roofs
+[00:14:20] because a well built road should shed
+[00:14:23] water so if we put the roads in the
+[00:14:27] right locations we can enhance the water
+[00:14:28] harvesting potential of a property and
+[00:14:30] if we put the right water harvesting
+[00:14:31] feature right next to the road the road
+[00:14:34] becomes a roof for the water harvesting
+[00:14:35] feature and if the road is placed
+[00:14:38] correctly we don't end up having erosion
+[00:14:40] which means we don't roads are one of
+[00:14:41] the most expensive elements placed onto
+[00:14:43] a bond to a property the fourth one as
+[00:14:46] the bonus is everybody puts their house
+[00:14:48] like like this property right here is
+[00:14:50] too far into the property yeah so we're
+[00:14:52] like that road we drove on is like
+[00:14:54] probably a $200,000 road yeah so you've
+[00:14:56] just blown like you know a third or a
+[00:14:59] fifth or whatever your budget is on this
+[00:15:01] road which needs to be plowed graveled
+[00:15:03] yeah and that's them if the maintenance
+[00:15:05] things that really kill you it's one
+[00:15:07] thing to build the road and pack the
+[00:15:09] ground and all that but in a place like
+[00:15:10] Alberta where we are the maintenance I
+[00:15:13] mean we got stuck on the way down here
+[00:15:14] yesterday and them had they had to bring
+[00:15:15] on a big excavator to clear the road tow
+[00:15:18] us out it was a hole to do so that's
+[00:15:21] crazy so there you go guys
+[00:15:23] there's your top three
+[00:15:25] your bonus for four of the biggest
+[00:15:27] mistakes people make when buying land
+[00:15:30] will have all of Rob's information there
+[00:15:32] with the contour map in the show notes
+[00:15:34] check it out and we'll see in the next
+[00:15:36] video thanks for joining me Rob thanks
+[00:15:37] Chris
+[00:15:38] [Music]
+[00:15:53] [Applause]
+[00:15:58] [Applause]
+[00:15:58] [Music]

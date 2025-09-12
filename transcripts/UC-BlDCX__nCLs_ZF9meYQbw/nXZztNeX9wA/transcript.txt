@@ -1,0 +1,719 @@
+Video ID: nXZztNeX9wA
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:00] [Music]
+[00:00:07] today we're going to do a full
+[00:00:08] comprehensive tour of my off-grid power
+[00:00:11] system
+[00:00:12] which includes 20 kilowatts of panels
+[00:00:15] that's uh 48 panels at
+[00:00:18] 435 watts each they're one meter by two
+[00:00:21] meters
+[00:00:22] with a 13 kilowatt diesel generator so
+[00:00:26] we're going to look at the whole system
+[00:00:28] we'll start outside here we'll look at
+[00:00:29] the panels
+[00:00:30] we'll look at the generator and then
+[00:00:32] we'll go inside and look at the
+[00:00:34] batteries charge controllers inverters
+[00:00:37] and the console the whole system i'll
+[00:00:39] break it all down
+[00:00:41] so before we start the tour
+[00:00:43] i just want to start with the why why
+[00:00:46] did i
+[00:00:47] put so much resources and time into
+[00:00:50] building
+[00:00:52] what i think is the ultimate off-grid
+[00:00:53] system you know uh
+[00:00:55] when this whole globalist takeover thing
+[00:00:58] started a couple years ago now
+[00:01:01] i mobilized into action because frankly
+[00:01:04] i'd seen this stuff coming for a long
+[00:01:06] time i'd been
+[00:01:07] somewhat of a prepper for many years you
+[00:01:09] know i woke up
+[00:01:11] about 20 years ago when my dad explained
+[00:01:13] to me how the federal reserve and the
+[00:01:14] bank of canada worked and i kind of
+[00:01:16] realized how the system was all of this
+[00:01:18] big scam and a slavery system
+[00:01:21] and ever since then i've wanted to be
+[00:01:24] as autonomous or self-reliant as humanly
+[00:01:27] possible
+[00:01:28] in every different aspect
+[00:01:30] but when the whole
+[00:01:32] you know rona scam started
+[00:01:35] i knew
+[00:01:36] that now is the time to mobilize i have
+[00:01:38] two kids i have a wife i'm responsible
+[00:01:40] for much more than myself and so i
+[00:01:43] wanted to take control of four things
+[00:01:45] primarily and that's where the whole
+[00:01:46] journey of this homestead that i've been
+[00:01:48] building for the last year call it 14
+[00:01:51] months
+[00:01:52] started as i wanted to take control of
+[00:01:54] my food water energy and shelter those
+[00:01:57] are the four nexuses of human survival
+[00:02:00] at least the most important things that
+[00:02:02] one needs to live
+[00:02:04] and so we bought this this off-grid
+[00:02:06] homestead which uh wasn't much but we
+[00:02:10] have 40 acres up here we're on top of a
+[00:02:12] mountain we're
+[00:02:13] off all major roads we're we have an
+[00:02:16] incredible
+[00:02:17] view to the south we're on basically a
+[00:02:20] mountain ridge that kind of runs
+[00:02:23] to the well i guess it faces southeast
+[00:02:26] so we have really good southern exposure
+[00:02:29] so i wanted to take control of those
+[00:02:31] those four things
+[00:02:33] food well you guys know me as the urban
+[00:02:35] farmer so i probably don't need to get
+[00:02:36] into that much if you've been watching
+[00:02:38] my videos for a while you know that
+[00:02:40] that's my wheelhouse so
+[00:02:42] we've got food
+[00:02:43] my gardens are
+[00:02:45] are really going to be taking flight
+[00:02:47] this spring
+[00:02:48] water well last year
+[00:02:50] oh not last year this summer we
+[00:02:52] installed a well we drilled about 400
+[00:02:55] feet and we've got 10 gallons a minute
+[00:02:57] on top of the mountain which is pretty
+[00:02:59] amazing and so far seems to be unlimited
+[00:03:02] shelter we're in the process of building
+[00:03:06] right now uh behind me um this is my
+[00:03:08] garage slash passive solar greenhouse
+[00:03:11] and our house will go here
+[00:03:13] but that we've got everything ready to
+[00:03:16] start that but we won't really be
+[00:03:17] hitting the ground running with that
+[00:03:19] until the spring
+[00:03:21] and then
+[00:03:22] energy
+[00:03:23] is the power system so i wanted a system
+[00:03:26] that could function
+[00:03:28] all year without a generator now that's
+[00:03:31] an ambitious
+[00:03:33] um
+[00:03:34] that's an ambitious goal
+[00:03:36] because most people who are off-grid
+[00:03:38] will tell you that the
+[00:03:41] the backbone of any off-grid system is a
+[00:03:44] generator
+[00:03:45] and i'd say for the most part that's
+[00:03:46] true
+[00:03:47] but i have some experience with solar
+[00:03:49] because i had been living in a
+[00:03:51] solar-powered home for the last six
+[00:03:53] years we sold our home in kelowna so
+[00:03:54] we're no longer there but i had a lot of
+[00:03:56] experience with that system and kind of
+[00:03:58] learning the nuances of what it's like
+[00:04:01] to
+[00:04:03] live by the cycles of the sun adjusting
+[00:04:04] your behavior you know adjusting your
+[00:04:06] power consumption based on what is
+[00:04:08] coming out or what what you're pulling
+[00:04:10] in
+[00:04:11] and so when i set up this system my
+[00:04:13] initial goal was that i wanted it to
+[00:04:16] produce enough at the coldest and
+[00:04:19] darkest parts of the year
+[00:04:21] that we could basically
+[00:04:24] keep it running
+[00:04:25] all winter and not have to use a
+[00:04:27] generator now i still went and got a
+[00:04:28] generator because you never know
+[00:04:31] i felt that it was a necessary thing
+[00:04:33] especially once our house is installed
+[00:04:35] our loads are going to increase but i
+[00:04:37] can tell you
+[00:04:38] so far
+[00:04:40] we have not needed to run that generator
+[00:04:42] at the darkest times and right now we're
+[00:04:44] in a little bit of uh a break it's it's
+[00:04:47] still cloudy but the clouds are way
+[00:04:49] higher we're generating a little bit
+[00:04:50] more uh solar than we have the last
+[00:04:53] couple weeks last couple weeks we've
+[00:04:55] been totally socked in we had about four
+[00:04:57] days the last four days where
+[00:04:58] everything's melted but now it's got
+[00:05:00] cold again so winter's on its way back
+[00:05:02] and i think it's going to stay this time
+[00:05:04] but i wanted this system
+[00:05:06] to basically get through those those
+[00:05:09] periods and i can tell you
+[00:05:12] we've had crazy socked in weather for
+[00:05:14] the last number of weeks and we'll get
+[00:05:16] these periods where
+[00:05:18] it'll be
+[00:05:19] super super cloudy and and we're we're
+[00:05:21] high up so we actually sometimes are in
+[00:05:23] the clouds like it's so socked in here
+[00:05:26] sometimes
+[00:05:27] that i can't even see i can see about
+[00:05:30] 500 feet i wouldn't even be able to see
+[00:05:32] in the close that that mountain right
+[00:05:33] there i can't even see it we get that
+[00:05:35] socked in at times
+[00:05:37] and there's times where it's like that
+[00:05:39] for six or seven days
+[00:05:41] but the thing that's really interesting
+[00:05:43] that's just observing and how this
+[00:05:44] system works is that because we have a
+[00:05:47] large battery bank we've been able to
+[00:05:49] pull through
+[00:05:50] so
+[00:05:51] let's um
+[00:05:53] let's explain some of the the stats of
+[00:05:55] the the system
+[00:05:56] so again we have
+[00:05:58] uh 20 kilowatts of panels so there's 48
+[00:06:00] panels at 435 watts it's about 20
+[00:06:03] kilowatts total
+[00:06:05] they're on three different racks
+[00:06:07] and each each rack has its own charge
+[00:06:10] controller and then we have two
+[00:06:12] inverters for the whole system so these
+[00:06:14] two panels behind me
+[00:06:16] these two are on the same inverter so
+[00:06:18] there's a there's a cable that starts at
+[00:06:20] that one it goes underground
+[00:06:22] it connects with this one and then it
+[00:06:24] comes underground all the way back over
+[00:06:27] to where our
+[00:06:28] garage is where we've got all the
+[00:06:31] everything is housed and we'll go look
+[00:06:32] at that after this little outside tour
+[00:06:35] and then this third panel here
+[00:06:38] is on its own inverter now the reason i
+[00:06:41] did that is that i wanted to build in
+[00:06:43] optionality into the system because i
+[00:06:45] didn't know and i still don't exactly
+[00:06:47] know
+[00:06:48] our what our full demand is going to
+[00:06:50] look like
+[00:06:52] uh but right now we've been it's been
+[00:06:54] producing more than we need
+[00:06:56] um and so the the the thinking there was
+[00:06:59] if i ever wanted to
+[00:07:01] add a quarter so if i wanted to add
+[00:07:03] another
+[00:07:04] well i guess it would be another about
+[00:07:06] 6.5 kilowatts
+[00:07:08] because that's what each of these um
+[00:07:10] rigs is worth i could put it up there
+[00:07:12] and i could tie it right into this one
+[00:07:14] and then it would be on that inverter so
+[00:07:18] with with sort of min with with the
+[00:07:20] least amount of
+[00:07:22] infrastructure i could increase the
+[00:07:24] system quite significantly and so that's
+[00:07:26] why i did it that way
+[00:07:29] so let's take a look at some of these uh
+[00:07:31] racks here
+[00:07:36] so these this whole solar system are on
+[00:07:39] these racks these racks are from a
+[00:07:41] company called kinetic and sorry for the
+[00:07:43] mess it's still a construction
+[00:07:45] zone here and i'm actually going to get
+[00:07:47] all this cleaned up before the next snow
+[00:07:48] batch comes
+[00:07:50] but uh all these panels are on these
+[00:07:53] racks and the racks have three concrete
+[00:07:56] footings which are
+[00:07:58] they weigh about 6 000 pounds each
+[00:08:01] so these are these are solid we've had
+[00:08:03] some
+[00:08:04] brutally scary wind storms up here and
+[00:08:06] these have not even moved a millimeter
+[00:08:10] which has been uh really reassuring to
+[00:08:13] see because there was times where i had
+[00:08:14] some wind storms come up that i was
+[00:08:16] really nervous about these panels but so
+[00:08:18] far they haven't even moved
+[00:08:20] uh each of the footings are bolted in
+[00:08:23] there's um a ready rod that wasn't put
+[00:08:26] into the concrete and then we also
+[00:08:27] screwed in four
+[00:08:29] um
+[00:08:30] bolts
+[00:08:31] per
+[00:08:32] uh
+[00:08:32] pad there or or footing
+[00:08:35] so
+[00:08:37] the the the panels have four positions
+[00:08:40] so right now these are in winter
+[00:08:42] position like this
+[00:08:43] and then there is a
+[00:08:45] fall and spring position which is about
+[00:08:46] 45 degrees and then there's a summer
+[00:08:48] position which is like that and then
+[00:08:50] there's a maintenance position just to
+[00:08:52] get it perfectly level
+[00:08:54] and uh so we do move these four times a
+[00:08:57] year
+[00:08:58] basically at every major season shift
+[00:09:01] we'll we'll change the angle of the
+[00:09:03] panels and it does
+[00:09:05] produce a significant it's very
+[00:09:07] noticeable how much
+[00:09:09] more power you draw especially when the
+[00:09:11] sun is out when you're at the correct
+[00:09:13] angle
+[00:09:15] we just moved these into winter position
+[00:09:17] about a few weeks ago
+[00:09:19] and
+[00:09:20] we noticed that it was producing about
+[00:09:23] it was about 10 more when we put them up
+[00:09:26] into the winter position so it's quite
+[00:09:28] significant
+[00:09:29] the reason i have these on racks and not
+[00:09:31] on my roof is
+[00:09:32] well frankly i don't have enough roof
+[00:09:34] space to accommodate this many panels
+[00:09:38] um but also when you have panels on a
+[00:09:41] roof it's more difficult it's not
+[00:09:43] impossible but it's more difficult
+[00:09:45] to have them move my my previous system
+[00:09:47] in kelowna
+[00:09:49] um they were just on the roof and the
+[00:09:52] the panels couldn't move and you you can
+[00:09:54] make your panels move
+[00:09:56] on a roof but it just means that you'll
+[00:09:58] have less panel because if they're too
+[00:09:59] close together and then you put them
+[00:10:01] into winter mode then then one panel
+[00:10:03] will shade out the other so
+[00:10:05] it didn't make sense
+[00:10:07] uh i actually like having them on the
+[00:10:08] ground too because
+[00:10:10] then they're easier to maintain when
+[00:10:12] we're deep into snow
+[00:10:14] i'm having to come out here every
+[00:10:16] morning i've got this long squeegee on a
+[00:10:19] telescoping uh pole that i can just
+[00:10:22] scrape the snow off
+[00:10:24] and i often have to do that um one of
+[00:10:26] the problems i've been having is that i
+[00:10:28] get a bit of too much snow building up
+[00:10:30] on the bottom but
+[00:10:32] i've actually cleared some of this out
+[00:10:35] and i've had a number of people comment
+[00:10:37] on the videos well why don't you just
+[00:10:38] excavate that down well
+[00:10:40] because i have cables down there so i
+[00:10:42] can't really excavate down any further
+[00:10:45] but i think if i would have had to done
+[00:10:46] this again i would have just raised
+[00:10:48] these up higher off the ground
+[00:10:50] um but also what i'm planning to do now
+[00:10:53] is is i'm just going to level this stuff
+[00:10:56] out they're still about two feet off the
+[00:10:58] ground there i'm gonna level this out
+[00:11:01] with my skid steer and then i can just
+[00:11:02] bring my snow blower in here and just
+[00:11:04] blast this stuff out this way
+[00:11:06] and that's that's how i'm planning to
+[00:11:07] maintain it but you do get a lot of
+[00:11:09] build up because they keep coming down
+[00:11:10] and then you get piles here and then i
+[00:11:12] i've been having to just shovel it away
+[00:11:14] it's not it's not that bad it takes me
+[00:11:18] probably
+[00:11:19] a few minutes per
+[00:11:20] rig
+[00:11:22] to scrape off the snow so it's it's not
+[00:11:24] really that much work but it but it's
+[00:11:26] very necessary in the winter
+[00:11:28] and um
+[00:11:30] yeah so that's the basis of what's going
+[00:11:31] on there
+[00:11:36] so
+[00:11:37] our our system total so we got about 20
+[00:11:39] kilowatts of panels we have 96 kilowatts
+[00:11:41] of lithium iron sulfate batteries when
+[00:11:44] we go inside i'll show you those
+[00:11:46] um
+[00:11:47] i think they're about they're 5.12
+[00:11:50] kilowatts each i have 18 of them
+[00:11:52] uh they're they're pretty sweet but the
+[00:11:54] great thing about the system that we've
+[00:11:56] witnessed over the last
+[00:11:59] number of weeks is that we get these
+[00:12:00] super soaked in
+[00:12:02] days and
+[00:12:04] the lowest amount of production i've
+[00:12:06] seen on this system
+[00:12:07] for a whole day is 1.8 kilowatts that is
+[00:12:11] very very low
+[00:12:13] for
+[00:12:14] when we're in the
+[00:12:15] uh i mean this system wasn't fully
+[00:12:17] operational until summer so i haven't
+[00:12:18] seen what spring looks like but i
+[00:12:20] imagine it'll look something like fall
+[00:12:22] but even in the fall this system was
+[00:12:24] overproducing so much that by about 11
+[00:12:27] a.m
+[00:12:28] they were in a float state meaning that
+[00:12:31] the batteries were already topped up and
+[00:12:32] now we're producing more solar than we
+[00:12:34] have anywhere to put so
+[00:12:36] that was the the the problem and so
+[00:12:39] we're we've found a number of ways to
+[00:12:41] dump elec excess electricity i've got a
+[00:12:43] hot water heater going in
+[00:12:46] uh we've got a well that we can pump
+[00:12:48] water uphill with
+[00:12:50] and there'll be a number of other things
+[00:12:52] we're going to be putting a um
+[00:12:54] a heat pump in the house
+[00:12:56] for summer when we have excess power we
+[00:12:57] can just be cooling the house and things
+[00:12:59] like that basically
+[00:13:01] um
+[00:13:02] but the thing that's been really
+[00:13:03] interesting on these really stocked in
+[00:13:05] days is because we have so much battery
+[00:13:06] storage
+[00:13:08] we'll have these days where
+[00:13:10] you know we're producing say let's call
+[00:13:11] it an average of two two kilowatts in a
+[00:13:14] day but we'll consume eight to ten
+[00:13:16] kilowatts in a day because i've got
+[00:13:18] power tools running i have a crew
+[00:13:20] working here five days a week
+[00:13:22] and um
+[00:13:23] so the thing that's been neat is because
+[00:13:26] of the battery capacity
+[00:13:28] you know if i'm say producing at the
+[00:13:30] lowest two but i'm consuming eight that
+[00:13:33] that means i'm consuming about six
+[00:13:36] kilowatts just by
+[00:13:38] deducting the difference so at 96
+[00:13:40] kilowatts
+[00:13:42] i have a number of days of power
+[00:13:46] and what we found is that
+[00:13:48] i could have about a week and a half of
+[00:13:51] cloudy weather
+[00:13:53] and then if i get a break in a day where
+[00:13:55] the clouds are higher like they are now
+[00:13:57] or we get a number of hours of sunlight
+[00:13:59] that's enough to often top up the
+[00:14:02] batteries and get me through another one
+[00:14:04] of those stints so that's what's been
+[00:14:05] really cool is i haven't needed to run
+[00:14:08] this generator at all but let's go look
+[00:14:10] at the generator now and i'll explain a
+[00:14:11] little bit about this
+[00:14:16] so this is a yanmar
+[00:14:19] 13 kilowatt diesel
+[00:14:21] gen
+[00:14:22] set
+[00:14:23] and it's all connected to the main
+[00:14:25] system our system has an ems an energy
+[00:14:28] management system that will basically
+[00:14:30] turn this on when we get to
+[00:14:34] once the batteries go below 15 or 50
+[00:14:36] percent the generator will just turn on
+[00:14:39] automatically it'll top up the batteries
+[00:14:40] and it'll turn itself off
+[00:14:42] this is not finished at all eventually
+[00:14:45] uh very soon actually this will be built
+[00:14:47] into the siding there'll be a little bit
+[00:14:49] of a shack that comes out it'll match
+[00:14:51] the siding of the the building here
+[00:14:54] it'll have a muffler out that goes above
+[00:14:57] the roof and all that and it'll kind of
+[00:15:00] just you won't see this it has a
+[00:15:02] different tidy tank not this one that'll
+[00:15:04] be inside it'll be insulated with r40
+[00:15:07] insulation which will be a sound barrier
+[00:15:09] as well
+[00:15:10] and they'll be able to open it to get
+[00:15:12] inside to access it and it won't
+[00:15:14] actually be connected technically to the
+[00:15:17] building it'll look like it's connected
+[00:15:19] but it won't be connected and the reason
+[00:15:20] i didn't want to connect it is so that
+[00:15:22] we're not hearing any vibration in the
+[00:15:24] wall because in this building i have an
+[00:15:26] office
+[00:15:27] and a workshop and things like that so
+[00:15:30] that was important for me to keep it
+[00:15:31] separate but um yeah it's a pretty
+[00:15:33] skookum unit i don't really know a lot
+[00:15:35] about these to be honest but my
+[00:15:37] electrician cody has wired all of this
+[00:15:40] up to the system i can turn it on
+[00:15:43] manually inside if i want to i actually
+[00:15:46] i have a software app it's a the whole
+[00:15:49] the whole um
+[00:15:50] when we go inside you'll see the whole
+[00:15:52] system is schneider electric and so i
+[00:15:54] have uh
+[00:15:55] software i could turn this on from
+[00:15:57] anywhere if i wanted to i could be
+[00:15:58] sitting inside on my laptop and turn
+[00:16:00] this thing on if i needed to
+[00:16:03] it also has a bypass inside where let's
+[00:16:06] say it's the dead of winter
+[00:16:08] and my wife really wants to run laundry
+[00:16:10] when there's not enough sun out
+[00:16:12] i could i could just go and turn this on
+[00:16:15] manually and then the
+[00:16:17] this could handle the load of a washer
+[00:16:20] and dryer you know a dryer might take
+[00:16:21] six kilowatts uh this would have no
+[00:16:24] problem taking that load and then that
+[00:16:25] way i'm not chewing down my batteries
+[00:16:28] and that's why a generator is important
+[00:16:30] is that there there might be times where
+[00:16:32] you need to run a heavy load
+[00:16:34] and it's better to if you've got the
+[00:16:36] diesel it's better to burn some fuel
+[00:16:39] than it is to pull that load off your
+[00:16:41] batteries because the more you cycle
+[00:16:43] your batteries the
+[00:16:45] the less time they last
+[00:16:47] and so i can tell you uh so far this
+[00:16:50] system has been
+[00:16:51] in operation not full operation but it's
+[00:16:53] been operational for
+[00:16:55] about
+[00:16:56] four months now i have never once
+[00:16:59] drained the batteries
+[00:17:01] actually no that's not entirely there's
+[00:17:02] one time i drained the batteries because
+[00:17:04] this building got cold but we've solved
+[00:17:06] that problem now because we have heat in
+[00:17:08] there and the building is more or less
+[00:17:10] buttoned up it's not at all finished but
+[00:17:11] it's buttoned up
+[00:17:13] but uh but you know besides in that cold
+[00:17:16] spell which which kind of shut the
+[00:17:18] batteries down we've never cycled the
+[00:17:20] batteries fully because there's always
+[00:17:22] enough power coming in from the solar
+[00:17:24] that we haven't needed to
+[00:17:26] but uh this is a sweet unit that i hope
+[00:17:31] i don't have to run a lot but diesel is
+[00:17:33] incredibly efficient you know the one
+[00:17:35] time we did uh in that cold spell
+[00:17:38] uh where the batteries went down quite a
+[00:17:40] bit this ran for 10 hours and it topped
+[00:17:44] those batteries up and it
+[00:17:45] i mean it really only consumed a couple
+[00:17:47] liters of diesel
+[00:17:49] so
+[00:17:50] uh diesel goes a long way
+[00:17:52] with uh with a generator like this so
+[00:17:54] let's go inside and check the rest of
+[00:17:55] the system out
+[00:17:59] all right so this is inside the shop
+[00:18:01] right now we're uh
+[00:18:02] we're dry walling and our windows are
+[00:18:04] going to get installed real soon too but
+[00:18:06] we got them covered up with poly for the
+[00:18:08] moment
+[00:18:09] and this area is my office nick's in
+[00:18:11] there right now doing some drywall this
+[00:18:13] is my little single car garage this is a
+[00:18:16] little wood shop in here and through
+[00:18:18] those windows is the greenhouse
+[00:18:22] but we're not going to talk about that
+[00:18:23] in this video so here's the whole system
+[00:18:26] and uh we've got
+[00:18:28] our two inverters here and then these
+[00:18:30] are the three charge controllers
+[00:18:32] these are all the batteries
+[00:18:35] and this is the uh main breaker right
+[00:18:38] now there'll be another big breaker in
+[00:18:40] here
+[00:18:41] for when the house is finished
+[00:18:43] and then this is a
+[00:18:45] what's called a battery combiner it
+[00:18:46] basically just
+[00:18:48] combines all these batteries to go into
+[00:18:51] the main system and it's not a thing you
+[00:18:52] have to touch ever it's just
+[00:18:54] hardware that's in there
+[00:18:56] so
+[00:18:57] let's start with our inverters
+[00:19:00] so this inverter here this one is
+[00:19:03] connected to the two rigs and then this
+[00:19:05] inverter here is connected to the one
+[00:19:08] and you can see uh kilowatts and it's
+[00:19:11] still fairly early in the morning it's
+[00:19:12] just around 9 00 a.m right now so
+[00:19:14] these two at the very moment
+[00:19:17] are producing
+[00:19:18] 0.31 kilowatts and this one which isn't
+[00:19:22] getting a lot of direct light right now
+[00:19:24] is producing uh 300 watts
+[00:19:28] and then
+[00:19:30] again these are our charge controllers
+[00:19:32] now the batteries
+[00:19:35] these batteries i got from a company in
+[00:19:38] texas called signature solar and these
+[00:19:41] each of these batteries is
+[00:19:45] 5.12
+[00:19:48] kilowatts
+[00:19:49] so all together we have 96 kilowatts
+[00:19:52] here there's 18 of these batteries
+[00:19:54] and
+[00:19:56] they're pretty amazing the great thing
+[00:19:58] the great thing about lithium
+[00:20:01] opposed to say a lead acid which is what
+[00:20:03] a lot of people who are off-grid use is
+[00:20:06] that lithium you can draw them a lot
+[00:20:09] lower
+[00:20:11] but the one downside to them is they
+[00:20:13] don't like cold so you have to keep this
+[00:20:15] room warm
+[00:20:17] and when we were first setting this
+[00:20:19] system up before
+[00:20:20] this was sealed up it was just
+[00:20:22] completely wide open like it's and it's
+[00:20:24] still not finished right our windows and
+[00:20:26] doors aren't done but we've
+[00:20:28] we've buttoned it up so that we can keep
+[00:20:30] heating here and we've got a
+[00:20:32] blaze king wood stove keeping it warm
+[00:20:34] but before we had
+[00:20:36] uh heat in here we had some days where
+[00:20:39] it was getting down to minus eight and i
+[00:20:41] had to keep poly over all of this which
+[00:20:43] we're still using for the drywall dust
+[00:20:45] but
+[00:20:46] um
+[00:20:47] i would have a little space heater in
+[00:20:49] here just to keep the batteries above
+[00:20:51] zero
+[00:20:52] and there was some days actually one day
+[00:20:54] in particular it got really really cold
+[00:20:57] and the system basically
+[00:20:59] froze and so as a complete system
+[00:21:01] shutdown
+[00:21:02] but ever since we've had this building
+[00:21:04] buttoned up we haven't had that issue
+[00:21:08] but uh yeah so this is how it's all set
+[00:21:11] up
+[00:21:11] and here's my main controller i've also
+[00:21:14] got a really cool software app that's
+[00:21:16] connected to all this this is all
+[00:21:17] schneider electric
+[00:21:19] stuff
+[00:21:20] and in this little controller here it
+[00:21:22] kind of tells me everything that i need
+[00:21:23] to know so
+[00:21:25] right now i can look just kind of zoom
+[00:21:27] in on
+[00:21:28] here right now our batteries are about
+[00:21:31] 75
+[00:21:33] and we're pulling
+[00:21:36] 336 watts
+[00:21:38] um
+[00:21:39] of load which isn't which isn't very
+[00:21:41] much
+[00:21:42] now if i go through here this is one of
+[00:21:45] the inverters
+[00:21:47] and it's showing
+[00:21:55] and it's showing
+[00:22:04] so this is one of the inverters and it's
+[00:22:06] showing
+[00:22:08] how many
+[00:22:09] volts are on the battery
+[00:22:11] how many amps are coming out and it's
+[00:22:13] showing how much load it's putting out
+[00:22:15] so this one inverter this is the
+[00:22:17] combined inverter
+[00:22:19] is putting out 300 just around 300 watts
+[00:22:22] to the house and wherever else we're
+[00:22:24] using it
+[00:22:25] here's the other inverter
+[00:22:27] it's not generating much power right now
+[00:22:29] but
+[00:22:29] it's uh it's also putting out
+[00:22:32] just under 20 watts
+[00:22:34] and when i go into this one now this is
+[00:22:37] showing these are all the charge
+[00:22:38] controllers so that i connected to each
+[00:22:41] solar rig
+[00:22:42] so this one here right now is producing
+[00:22:44] 292
+[00:22:46] watts of solar
+[00:22:49] and so far it's harvested
+[00:22:51] 600 watts and it's still early morning
+[00:22:54] so once the sun comes higher in the sky
+[00:22:56] it'll produce a lot more
+[00:22:58] and then the next one here is putting
+[00:23:00] out 310 watts to the batteries
+[00:23:03] so far it's harvested 0.8
+[00:23:06] or 800 watts and then the other one here
+[00:23:09] is putting out 279 watts of the
+[00:23:11] batteries
+[00:23:12] and it's harvested 0.5 watts
+[00:23:15] and then i go to this part here this
+[00:23:17] just shows me the generator now i could
+[00:23:19] turn the generator on manually if i
+[00:23:21] wanted from here
+[00:23:23] but that's basically
+[00:23:25] how the whole system works
+[00:23:27] so
+[00:23:28] the nice thing right now is that
+[00:23:30] even at this early in the day i'm
+[00:23:33] producing more than i'm consuming so
+[00:23:35] even though my batteries have gone down
+[00:23:38] over the last couple days right now
+[00:23:40] they're actually we're net positive
+[00:23:41] we're producing more than we're
+[00:23:43] consuming
+[00:23:49] so that's pretty much the system guys
+[00:23:52] if you uh have any questions
+[00:23:54] or comments leave them in the
+[00:23:56] comment section there and i'll probably
+[00:23:58] do more videos on this
+[00:24:00] in the future but uh
+[00:24:02] this is it for now all right so that's
+[00:24:04] my tour of the system if you're not a
+[00:24:07] member of fromthefield.tv
+[00:24:10] that's where i post all my vlogs
+[00:24:12] so i've been vlogging for over a year
+[00:24:14] now on this property
+[00:24:16] just showing all the development you
+[00:24:18] know we're building like i said
+[00:24:20] at the beginning of the video food water
+[00:24:21] energy and shelter so we've got
+[00:24:23] big gardens coming in here food forests
+[00:24:26] uh
+[00:24:27] annual gardens greenhouses
+[00:24:31] off-grid system water system i've got uh
+[00:24:34] piped water all around our 40 acres
+[00:24:38] and then of course we're building our
+[00:24:39] new house so there's a lot to be
+[00:24:40] developed and if you want to keep up to
+[00:24:42] date with that head over to from
+[00:24:45] fromthefield.tv if you want to just sign
+[00:24:48] up for seven days for free you can do
+[00:24:50] that now we've got basically uh
+[00:24:52] you can just sign up and try it for
+[00:24:54] seven days with no commitment
+[00:24:56] we've got thousands of videos in there
+[00:24:58] now and i'm not the only content creator
+[00:25:01] from the field dot tv we've got a number
+[00:25:04] of other creators and we've got some big
+[00:25:06] plans with that platform
+[00:25:08] but i'm gonna be sharing
+[00:25:10] all of my work here on this homestead
+[00:25:12] up there and hope to see some of you
+[00:25:14] guys in there alright we'll see you in
+[00:25:16] the next video
+[00:25:21] [Music]

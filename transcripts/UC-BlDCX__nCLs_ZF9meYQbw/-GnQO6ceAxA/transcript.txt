@@ -1,0 +1,1084 @@
+Video ID: -GnQO6ceAxA
+Channel ID: UC-BlDCX__nCLs_ZF9meYQbw
+==================================================
+
+[00:00:01] [Music]
+[00:00:12] hey folks Curtis Stone here it's been
+[00:00:14] about a year since I published my last
+[00:00:17] comprehensive tour of my whole off-grid
+[00:00:20] system and I wanted to do a followup
+[00:00:22] because a lot of people ask me if I were
+[00:00:24] to redesign this system
+[00:00:27] tomorrow how would I do it in a way that
+[00:00:29] was more constrained by budget I went
+[00:00:31] pretty Allin on this system we'll talk a
+[00:00:35] little bit about the system in this
+[00:00:37] video but what I want to do is provide
+[00:00:39] more further context and share with you
+[00:00:42] some of my experiences and what I might
+[00:00:44] change going forward especially if I was
+[00:00:46] constrained by budget so if you haven't
+[00:00:48] seen that first video where I do a full
+[00:00:51] comprehensive tour of this system click
+[00:00:53] up in the top right and maybe watch that
+[00:00:55] video first because it might give you
+[00:00:58] well probably answer a lot of your
+[00:00:59] questions that you're going to have if
+[00:01:00] you're just watching this and it'll give
+[00:01:02] you a bit further context on this this
+[00:01:05] whole system and kind of my situation so
+[00:01:08] if you're new here my name is Curtis
+[00:01:09] Stone formerly known as the Urban Farmer
+[00:01:12] I'm now living off grid and this channel
+[00:01:14] is really all about being off grid and
+[00:01:17] finding freedom and liberty on the land
+[00:01:20] that's what we're really all about here
+[00:01:21] and that's what I try to share with
+[00:01:22] people and sometimes that comes in many
+[00:01:25] different shapes and sizes sometimes it
+[00:01:26] comes into opinions and philosophical
+[00:01:29] ideas regarding Freedom Liberty growing
+[00:01:32] food any of those things or it comes
+[00:01:35] down to just technical stuff like we're
+[00:01:37] going to get into today one caveat right
+[00:01:39] out of the right out of the gate is I'm
+[00:01:42] not an electrician okay I hired
+[00:01:44] electricians and people to build this
+[00:01:46] system for me but I had a a general idea
+[00:01:49] of how I wanted this system to look
+[00:01:51] based on what my needs were so kind of
+[00:01:54] take that into consideration we're in a
+[00:01:56] cold climate a zone five Boreal climate
+[00:01:59] where we're at 1,000 M of elevation
+[00:02:02] that's about 3,000 ft and our year in a
+[00:02:06] nutshell looks like for 10 months of the
+[00:02:10] year we can be fully off- grid with
+[00:02:12] solar no problems at all but for the the
+[00:02:16] two months of the year which we're into
+[00:02:17] now basically part of November and part
+[00:02:21] of December where we just get a lot of
+[00:02:23] this and I'm not really producing a ton
+[00:02:25] of
+[00:02:25] solar and so sometimes I'll supplement
+[00:02:28] my power with our diesel generator but
+[00:02:30] you can learn more about that in that
+[00:02:32] video that I mentioned earlier now in
+[00:02:34] this video we're going to look at a
+[00:02:35] number of things we're going to look at
+[00:02:38] consumption first of all talk about
+[00:02:40] system size and we're going to talk
+[00:02:42] about power sources so solar wind micr
+[00:02:46] Hydro generators all those kinds of
+[00:02:49] things and then we're going to talk
+[00:02:50] about batteries and storage I'm going to
+[00:02:53] leave out the details on inverters and
+[00:02:55] charge controllers and all that because
+[00:02:57] what I want to do in this video is
+[00:02:59] create a framework of understanding
+[00:03:02] where you can come up with um the basis
+[00:03:05] of a system that suits your needs based
+[00:03:08] on your context so one thing I also want
+[00:03:12] to state right out of the gate is I
+[00:03:14] prefer to discuss electrical things in
+[00:03:16] terms of kilowatts and kilowatt hours so
+[00:03:19] some people like to use amps and uh and
+[00:03:22] then refer to voltage I just go straight
+[00:03:25] to kilowatts and kilowatt hours so
+[00:03:27] kilowatts is the combination of amps
+[00:03:29] multiply by volts and then kilowatt
+[00:03:32] hours is that same multiple over time so
+[00:03:35] I'm going to refer to everything in this
+[00:03:36] as kilowatts or kilowatt hours and my
+[00:03:39] system is All 48 volt and if you're
+[00:03:41] going to build a system that
+[00:03:44] is sizable for a family I would say just
+[00:03:48] do a 48 volt system or more doing
+[00:03:50] anything less than 48 volts just doesn't
+[00:03:53] give you the amount of power that you
+[00:03:54] need for running things like maybe power
+[00:03:57] tools or or things that might draw a
+[00:03:59] little bit more power power so those are
+[00:04:00] important to talk about right out of the
+[00:04:01] gate okay let's talk about consumption
+[00:04:04] now how much power are you consuming on
+[00:04:07] average that's going to change if you
+[00:04:09] want to go off grid and you're going to
+[00:04:11] have to learn how to be uh more
+[00:04:14] conservative about your power use but a
+[00:04:17] really basic way to come up with and
+[00:04:20] we'll address this in this video in more
+[00:04:22] detail as well regarding system size but
+[00:04:25] before you can design your system size
+[00:04:28] you want to come up with what you use on
+[00:04:31] average per day
+[00:04:33] now what you might say is well on this
+[00:04:37] day I I use about this much and this day
+[00:04:38] I use about that much and on Wednesdays
+[00:04:41] sometimes we do laundry and your week
+[00:04:43] might vary a little bit and that's okay
+[00:04:46] that's that's that's what it is for most
+[00:04:47] people for example you know we only do
+[00:04:50] laundry once or twice a week and so we
+[00:04:54] only need those kilowatt hours for that
+[00:04:56] period of time and that's okay so total
+[00:05:00] up all the the kilowatt the kilowatts of
+[00:05:03] everything that you run constantly so if
+[00:05:06] you run your blender every day how much
+[00:05:08] power does that draw for how long if you
+[00:05:11] have an HVAC system that has a constant
+[00:05:14] uh circulation system running fans and
+[00:05:17] whatnot What's That Drawing if you have
+[00:05:20] uh water pumps so for your domestic
+[00:05:24] water that comes in from your well or a
+[00:05:26] sistern or something like that and it
+[00:05:28] puts it into pressure tanks what does
+[00:05:30] that take on average um circulation
+[00:05:32] pumps for the um your boiler things like
+[00:05:36] this your lights all the stuff that's a
+[00:05:39] constant draw Total those things up and
+[00:05:43] then may and maybe what you could do is
+[00:05:45] create a 7 we profile so let's say you
+[00:05:49] draw on average 10 kilowatt hours a day
+[00:05:54] and that's that's fairly conservative
+[00:05:56] for a family and we can get down to that
+[00:05:58] low actually um but then you do
+[00:06:01] laundry um let's just say you do laundry
+[00:06:04] twice a week and you're running a washer
+[00:06:07] and
+[00:06:08] dryer um for a few hours and so if you
+[00:06:11] have an efficient dryer those the heat
+[00:06:14] pump ones can get down to 1.5 Kow uh but
+[00:06:17] the more standard uh dryer would pull 6
+[00:06:21] Kow for a period of time and so you know
+[00:06:23] each load might be half an hour at 6 Kow
+[00:06:28] so that's three so you might do you
+[00:06:30] might do those three times so then
+[00:06:33] you've got an extra 9 kilowatt hours to
+[00:06:35] throw in two times a week so basically
+[00:06:37] come up with an average so let's say
+[00:06:40] you've got uh 10 each day and then you
+[00:06:44] do laundry twice a week that gives you
+[00:06:48] an extra 9 kilowatt hours for those two
+[00:06:51] days so come up with an average and
+[00:06:53] let's just say you you come around I'm
+[00:06:55] not doing the math in my head uh it's
+[00:06:57] not that important specifically but
+[00:06:59] let's say you come up with an average on
+[00:07:01] 15 to 20 Kow that's a good start to
+[00:07:05] build the foundation of a system is
+[00:07:07] knowing what you need you always want to
+[00:07:10] buffer a little bit more for times that
+[00:07:12] you might need El uh extra electricity
+[00:07:15] but we can talk about that in power
+[00:07:16] sources and one thing I'll add to that
+[00:07:19] is there is a seasonal difference
+[00:07:21] between your draw for example I draw
+[00:07:25] more I use more electricity in the
+[00:07:28] summer and the main reason for that is
+[00:07:29] I'm running irrigation up here and that
+[00:07:32] means that I'm pumping from my well and
+[00:07:36] uh year round that well will pump into
+[00:07:38] the house uh underground but in the
+[00:07:41] growing season I'm pumping that water
+[00:07:43] also up to a sistern that's 100 ft above
+[00:07:46] me to give me head pressure and so I'm
+[00:07:49] running that well for at least a number
+[00:07:51] of hours every day and it's pulling
+[00:07:54] about 1.5
+[00:07:55] kilow per hour so I'm pulling a
+[00:07:59] generally speaking more electricity in
+[00:08:01] the summer than I am the winter that's
+[00:08:04] okay it's better to design your system
+[00:08:06] based around your winter demands and
+[00:08:09] what you expect to generate in Winter
+[00:08:11] and we'll address more of that when we
+[00:08:13] start to talk about or this this will
+[00:08:15] become a little bit more clear I should
+[00:08:16] say as we start to talk about other
+[00:08:18] different sources and the the size of
+[00:08:20] the system let's talk about power
+[00:08:22] sources and we'll start with the
+[00:08:23] elephant in the room here my solar
+[00:08:25] system most off-grid systems call it 99%
+[00:08:30] of off-grid systems are going to have a
+[00:08:31] primary and then a backup source so my
+[00:08:34] primary source on my system is solar and
+[00:08:37] it's
+[00:08:38] 99.5% of the total kilowatt hours that I
+[00:08:41] produce in a year and my generator which
+[00:08:44] we'll we'll talk about shortly is a
+[00:08:47] backup and uh solar is going to be the
+[00:08:50] base for most off-grid systems just
+[00:08:53] because well simply The Sun Shines or
+[00:08:57] there's light most places in the world
+[00:08:59] every day so solar is the most reliable
+[00:09:01] form of power here this time of year
+[00:09:04] it's very cloudy and uh but for the rest
+[00:09:08] of the year it's it's mostly pretty
+[00:09:10] sunny up here and this is the the time
+[00:09:12] of the year where I'm leveraging my
+[00:09:13] generator the most we'll talk about that
+[00:09:15] more in this video uh talk a bit more
+[00:09:17] about this system but just a bit more
+[00:09:19] context here um you know three years
+[00:09:21] with this
+[00:09:22] system
+[00:09:24] my um for 10 months of the year I'm over
+[00:09:28] producing with solar and then for 2
+[00:09:30] months of the year I'm under producing
+[00:09:33] and and on the shoulder season I'm
+[00:09:35] producing what I need basically but call
+[00:09:37] it for six months of the year I'm over
+[00:09:39] producing for the
+[00:09:42] other two on the shoulder season I'm
+[00:09:44] producing what I need and then there's
+[00:09:46] that period in the winter two months
+[00:09:49] that um I'm I'm not generally producing
+[00:09:52] enough and I need to run a generator
+[00:09:54] here and there um and so what that looks
+[00:09:58] like as far far as power is um in the
+[00:10:03] summertime if I have a place to put the
+[00:10:06] electricity this system will produce for
+[00:10:08] six months of the year over 100 kilowatt
+[00:10:11] hours of power every single day which
+[00:10:13] presents a challenge um in that if
+[00:10:16] you're if you don't have a place to put
+[00:10:17] that electricity your panels will go
+[00:10:20] into what's called a float state is that
+[00:10:22] once your batteries get topped and
+[00:10:24] there's nowhere else for that power to
+[00:10:25] go because you're not uh needing it they
+[00:10:28] just turn off and then you draw from
+[00:10:30] your batteries a bit until until it gets
+[00:10:33] to an equilibrium where the solar will
+[00:10:35] just allow what's needed to come in and
+[00:10:39] so that gets you into a whole other
+[00:10:41] conversation which I'll do another video
+[00:10:42] about soon about dumpl loads where can
+[00:10:45] you dump extra electricity because if
+[00:10:47] you're not using all your electricity in
+[00:10:49] a way you are increasing the
+[00:10:52] amortization or return on investment
+[00:10:55] period of your system and so that's
+[00:10:57] important because you know I'll talk
+[00:10:59] about how much all this cost me at the
+[00:11:01] end and and some things that I would do
+[00:11:03] to reduce the cost but uh if you put all
+[00:11:06] that money up front in your system
+[00:11:07] you're prepaying for your utilities and
+[00:11:10] so if you're not using all that power
+[00:11:12] you've paid too much and so it's
+[00:11:13] important to to be able to uh put that
+[00:11:17] electricity somewhere so the system has
+[00:11:20] three panel rigs each of these have 16
+[00:11:23] panels and the total uh kilowatt of this
+[00:11:27] is 20.8 Kow Watts these are all 400 and
+[00:11:31] something watt panels and so there's 48
+[00:11:34] panels uh I've built a bit of
+[00:11:36] optionality into the system that I could
+[00:11:38] add another rig like this and I just
+[00:11:40] have to add a charge controller and then
+[00:11:42] the wiring and the infrastructure but my
+[00:11:43] inverters have enough space to add
+[00:11:46] another rig another 16 panels if I so uh
+[00:11:49] chose to though I don't really think I
+[00:11:51] need to really at this point um but
+[00:11:54] these panels face slightly different
+[00:11:56] orientation so the the one in the center
+[00:11:58] is true South this one here is 15° to
+[00:12:02] the East and this one here is 15° to the
+[00:12:05] west and some people don't understand
+[00:12:08] why I did this the reason I did this is
+[00:12:09] so that I have extra available energy
+[00:12:13] not coming from the batteries at
+[00:12:15] different times of the day and it was a
+[00:12:17] bit of an experiment and I would say if
+[00:12:20] I were to change anything now the only
+[00:12:23] thing I would change is I would take my
+[00:12:24] Western one and just orientate it
+[00:12:26] straight to the South but I would keep
+[00:12:28] the Eastern panel the way it is this one
+[00:12:31] is really handy because if I've come
+[00:12:34] through a long night like we're getting
+[00:12:36] right now in the winter and I get some
+[00:12:38] direct sun in the morning the sun is now
+[00:12:40] is is setting further uh in the South
+[00:12:43] and it's coming up basically right here
+[00:12:45] and this house doesn't shade it actually
+[00:12:46] which is super cool um but uh it means
+[00:12:50] that I get immediately it'll be
+[00:12:52] something like on a on a sunny winter
+[00:12:54] day this panel will be producing 3,000
+[00:12:56] Watts right away and then the South one
+[00:12:58] will be maybe 8800 and then the Western
+[00:13:00] one will be about 200 and I like having
+[00:13:03] that available energy because then I'm
+[00:13:05] not drawing off the batteries and so
+[00:13:07] it's just it was sort of an idea to
+[00:13:09] reduce the cycling of the batteries but
+[00:13:11] some people who really understand how
+[00:13:13] batteries work say that it's kind of
+[00:13:15] pointless and and and maybe they're
+[00:13:17] they're correct but either way I would
+[00:13:19] just redirect this one to the South
+[00:13:21] because the South one does
+[00:13:23] overall Harvest more average energy it's
+[00:13:27] just that it does doesn't it this one
+[00:13:30] gives me energy directly from solar and
+[00:13:33] not at the batteries at a time that I
+[00:13:35] need it which is mostly the morning the
+[00:13:37] evening one is a little bit less useful
+[00:13:39] in that regard the Western one I should
+[00:13:41] say and so these panels don't track the
+[00:13:44] Sun a lot of people say oh you got to
+[00:13:46] have panels that track the Sun and for
+[00:13:48] the most part people who say that aren't
+[00:13:50] off grid and aren't the if anything
+[00:13:53] they're off they're they're off grid on
+[00:13:55] a very hobby scale but to make panels
+[00:13:57] track the Sun
+[00:13:59] go ahead and look into it crunch the
+[00:14:01] numbers get some stuff ordered or at
+[00:14:03] least in a cart and total it up and I I
+[00:14:06] challenge people to do this because the
+[00:14:08] numbers will not work out for you solar
+[00:14:10] has become so cheap that it's just
+[00:14:13] easier to add more solar PV panels than
+[00:14:16] it is to have a a a a rig track the Sun
+[00:14:19] Trust me on this one it's difficult
+[00:14:21] logistically and Engineering wise to
+[00:14:23] have panels track the Sun the technolog
+[00:14:25] is there it's been around for a long
+[00:14:26] time and with small with small systems
+[00:14:28] that might just have say one panel rig
+[00:14:30] like this it might be worth it to have
+[00:14:33] that one panel track the Sun but you
+[00:14:35] will find that you it's anybody who's
+[00:14:38] off grid at scale will tell you that
+[00:14:41] it's just better to do more PV than than
+[00:14:44] add a rack that tracks the
+[00:14:46] sun these do adjust in their um angle
+[00:14:51] and so right now they're in Winter mode
+[00:14:53] there's a spring and fall mode and then
+[00:14:55] there's a summer mode like this and then
+[00:14:57] there's a maintenance mode that that
+[00:14:59] leaves them plat and I can move these
+[00:15:00] around fairly easily myself it takes me
+[00:15:03] about 10 minutes to change the angle of
+[00:15:05] these at each Time of the
+[00:15:07] Season um for the most part I find the
+[00:15:10] winter mode if you were to have just one
+[00:15:13] angle if you had enough solar PV and you
+[00:15:16] didn't want to have the move you just
+[00:15:17] have it in winter in the winter angle
+[00:15:19] though I find it is helpful to move
+[00:15:21] these into spring and fall mode because
+[00:15:23] that's the time of the year where I'm
+[00:15:26] just getting enough uh I'm not over
+[00:15:28] producing all the time there's moments
+[00:15:30] that you will um but if I just had two
+[00:15:33] modes it would be this one and then
+[00:15:34] spring and fall and the summer mode is
+[00:15:36] less valuable because there's so much
+[00:15:38] sun and so many long days in the winter
+[00:15:41] that you know you don't really need it
+[00:15:43] as much but but of course that depends
+[00:15:45] on the details of your system um the
+[00:15:49] angle in the winter is very important
+[00:15:51] for those of us in a cold climate or for
+[00:15:53] those of us that are far from the
+[00:15:54] equator because when I put it at this
+[00:15:56] angle the winter sun is coming directly
+[00:15:59] on here and I actually will generate
+[00:16:01] more power on a sunny day in the winter
+[00:16:03] at one time than I will in the summer uh
+[00:16:07] it's because the sun just moves so much
+[00:16:09] more dynamically in the summer it's it's
+[00:16:12] you know for here it sets or or rises in
+[00:16:15] the Northeast and it sets in the uh
+[00:16:19] Northwest so the sun is all over the
+[00:16:21] place so the summer angle can really
+[00:16:24] only do so much uh but the days are long
+[00:16:28] and you get more power than you need
+[00:16:29] anyways the winter angle is important
+[00:16:32] for two reasons one is to get that
+[00:16:35] better angle at the sun two it's to get
+[00:16:38] the snow off and this is where the the
+[00:16:41] whole conversation of why don't you just
+[00:16:43] put panels on your roof comes up is that
+[00:16:45] if you live in a place with snow panels
+[00:16:47] on the roof is just not practical I mean
+[00:16:50] the devils in the details of course it
+[00:16:52] depends on how much snow you get how
+[00:16:53] much daylight you get but for me my my
+[00:16:56] Homestead and the home that we're
+[00:16:58] building which isn't finished yet but
+[00:17:00] we're we're getting there uh is a
+[00:17:02] passive solar home so its windows are
+[00:17:05] all on the south side and that means
+[00:17:07] that my roof because the way I've
+[00:17:09] designed this is sloping to the north so
+[00:17:11] to put panels on this roof doesn't make
+[00:17:13] any sense they'd have to be on a rack
+[00:17:15] that was facing the South like this and
+[00:17:18] then what do I do when it snows climb up
+[00:17:20] there and get it off and then shovel it
+[00:17:21] away it it makes no sense so having
+[00:17:25] panels off the home in cold climates
+[00:17:28] with snow
+[00:17:29] is really the best way to go and also
+[00:17:32] solar panels do emit a little bit of EMF
+[00:17:35] and so if if if that EMF is on your roof
+[00:17:37] and that roof is kind of close to say
+[00:17:38] your sleeping area or or the area you
+[00:17:41] spend a lot of time in which you know
+[00:17:43] wouldn't be your bedroom during the day
+[00:17:45] um but you want to consider that you
+[00:17:46] know that's that's some food for thought
+[00:17:48] there they do give off a little bit of
+[00:17:49] EMF so you got to be careful with that
+[00:17:51] it's another reason that I like to have
+[00:17:52] them off the house and
+[00:17:54] so oh my neighbor's dog just showed up
+[00:17:59] um so anyways that's some food for
+[00:18:01] thought there with with uh with solar
+[00:18:04] panels all right let's talk about Micro
+[00:18:07] Hydro now I don't have Micro Hydro on
+[00:18:09] the homestead here because I don't have
+[00:18:12] a I'm not near a source of water that's
+[00:18:15] just constantly flowing and that's what
+[00:18:17] you would need in order to have microh
+[00:18:18] hydro I'm standing next to my pond here
+[00:18:21] and I just wanted to address something
+[00:18:22] right over the gate people often say why
+[00:18:25] don't you just pump water uphill into a
+[00:18:28] pond or a sister like that or something
+[00:18:31] like that and then draw it down and
+[00:18:33] collect energy off it well if you crunch
+[00:18:36] the numbers on that what you'll find is
+[00:18:38] that uh you put about twice as much
+[00:18:41] electricity in to get uh half as much
+[00:18:45] back so right there it's not really
+[00:18:47] worth it uh and two if you live in a
+[00:18:50] place that has winter and things freeze
+[00:18:52] as they do here right behind me you can
+[00:18:54] see my pond is frozen over um there just
+[00:18:57] it's just not practical it's just
+[00:18:58] there's there's no real way to do it uh
+[00:19:01] especially um why would I want to lose
+[00:19:05] this water uh just to get a few
+[00:19:08] kilowatts of electricity it's it's not
+[00:19:10] worth it but in regards to micr hydro it
+[00:19:14] is one of the best small scale Energy
+[00:19:18] Systems out there if you're close to a
+[00:19:20] source of water that has a constant flow
+[00:19:23] that's enough to give you at least a
+[00:19:25] couple
+[00:19:27] kilowatts and that it runs year round if
+[00:19:29] you don't have that micr Hydro is just
+[00:19:31] not feasible for most of you if you live
+[00:19:34] in a temperate climate and you're near a
+[00:19:35] spring or you're near uh some kind of
+[00:19:38] source of water that's constantly
+[00:19:40] flowing it's fantastic because you don't
+[00:19:42] need very much
+[00:19:43] infrastructure and it'll mean that if
+[00:19:45] that I mean if that if that runs year
+[00:19:47] round 24/7 you barely need to have
+[00:19:50] batteries though batteries will be
+[00:19:53] helpful for times that you need when you
+[00:19:55] need more electricity than what your
+[00:19:56] system's putting out so if you have a
+[00:19:59] Micro Hydro System that let's say can
+[00:20:01] deliver you 5 kilow constantly which is
+[00:20:04] which would be a pretty decent one uh if
+[00:20:06] you did what if you need what if you
+[00:20:08] have something that's draws 6 kilow or
+[00:20:11] seven or eight then you need to have
+[00:20:13] more so that's where you might want to
+[00:20:15] have a battery bank that you can draw
+[00:20:18] from so that when the times uh when you
+[00:20:20] need more power it's available there for
+[00:20:22] you and that's a really important part
+[00:20:24] of having a system is that uh you can't
+[00:20:27] just be limited by the size of your
+[00:20:30] system um the total size of your
+[00:20:34] system um if it is too small that's why
+[00:20:38] I have 20 kilow I'll never pull 20 kilow
+[00:20:40] of electricity at once it' be highly
+[00:20:42] unlikely but that's why I have a 20 Kow
+[00:20:45] solar array and we'll talk about
+[00:20:46] batteries later on but I have 100
+[00:20:48] kilowatt hours of battery storage so I
+[00:20:50] can pull I think up to 14 KW at once
+[00:20:55] from my system and so if you had a small
+[00:20:57] hi microh hydro system you would be
+[00:21:00] limited by that unless you had batteries
+[00:21:02] so that's an important thing to point
+[00:21:03] out but going back to micr hydro you got
+[00:21:06] a number of things to factor in if
+[00:21:08] you're going to look at a microh hydro
+[00:21:09] system the first one is uh do you have a
+[00:21:12] source that runs year round or at least
+[00:21:15] runs over half the year otherwise it
+[00:21:18] might not be worth to set worth it to
+[00:21:19] set it up because if that water is only
+[00:21:22] running in say the warmer months and not
+[00:21:25] the winter months if you have solar you
+[00:21:28] don't really need uh extra electricity
+[00:21:30] in the summer you need it in the winter
+[00:21:32] so that would be the first thing is you
+[00:21:33] need to have a source that's call it
+[00:21:34] year round that's
+[00:21:36] constant um it has to be enough flow so
+[00:21:39] this is number two there has to be
+[00:21:41] enough flow in there to give you at
+[00:21:43] least you know a kilowatt two kilowatts
+[00:21:47] at a time otherwise it's it's kind of
+[00:21:49] you're splitting hairs with how worth it
+[00:21:51] it is to go put the infrastructure in
+[00:21:54] and then number three how close is that
+[00:21:56] source to where you need it because if
+[00:21:59] it's you know hundreds or a thousand
+[00:22:02] feet away running in ground wire that
+[00:22:06] far becomes expensive so you really have
+[00:22:08] to look at the return on investment when
+[00:22:11] you're factoring these things uh if if
+[00:22:13] it's worth it at all to do or not but
+[00:22:15] you know going to microh hydro again in
+[00:22:17] summary it's a great thing if you've got
+[00:22:19] all those factors and I don't have a
+[00:22:21] system so I can't really share with you
+[00:22:23] any of the details of them but you can
+[00:22:25] go online and look at many examples of
+[00:22:28] people doing small scale Micro Hydro
+[00:22:30] again it's a fantastic system if you've
+[00:22:32] got those three things if you don't
+[00:22:34] you're going to be reliant on some of
+[00:22:36] the other power sources that we're
+[00:22:37] looking at in this
+[00:22:39] video all right next we're going to talk
+[00:22:41] about wind and I would say for the most
+[00:22:43] part Wind
+[00:22:45] Blows and uh one reason I can
+[00:22:48] demonstrate that to you right now is I
+[00:22:50] have some wind power up here these are
+[00:22:52] two 400 watt um turbines they were
+[00:22:55] actually they came with this property I
+[00:22:57] didn't I didn't put these in
+[00:22:59] myself um but uh the problem with wind
+[00:23:04] is that if you don't have constant wind
+[00:23:06] or if you don't have wind very often to
+[00:23:09] put in all the infrastructure for it is
+[00:23:12] not really all that worth it and what
+[00:23:14] you can see right now is the sky behind
+[00:23:16] me is very cloudy I think I've got about
+[00:23:18] one kilowatt of solar coming in right
+[00:23:20] now so it's okay I'm producing more than
+[00:23:22] I'm consuming at the moment even with
+[00:23:23] these clouds but during the Cloudy and
+[00:23:27] dark periods of the year is the time
+[00:23:29] that something like wind would be very
+[00:23:31] handy for me but that's not when it's
+[00:23:34] windy here the times that it it gets
+[00:23:36] windy here is in the spring mostly um
+[00:23:40] when it's really warming up and we're
+[00:23:42] getting a lot of thermal dnamic changes
+[00:23:44] throughout the day where it um it's uh
+[00:23:49] when it cools when you had a warm day
+[00:23:51] and then it cools down at night the wind
+[00:23:53] the pressure changes and you get wind
+[00:23:55] and we generally don't get a lot of wind
+[00:23:57] we have it's Breezy up here but it's not
+[00:23:59] Breezy enough to keep these moving
+[00:24:01] especially during the times that I need
+[00:24:03] them like right now if I had some wind
+[00:24:05] coming in right now it'd be fantastic
+[00:24:07] because it' be supplementing my solar
+[00:24:08] and it would be great and so there are
+[00:24:10] some
+[00:24:11] instances where people might benefit
+[00:24:14] from wind power but I would say overall
+[00:24:17] if you're in a place that's really windy
+[00:24:19] you probably don't want to live there
+[00:24:20] anyways because being in places that
+[00:24:23] it's windy all the time kind of sucks
+[00:24:25] you know I've I've traveled through most
+[00:24:27] uh States in the US and most provinces
+[00:24:29] in Canada and I can tell you the places
+[00:24:31] that I've been that are always windy say
+[00:24:34] certain parts of Southern Alberta um
+[00:24:37] many parts of Wyoming and
+[00:24:39] Montana they're windy all the time and
+[00:24:42] actually even there's parts of um down
+[00:24:44] in the Southeast that that are that are
+[00:24:46] windy all the time or parts of Texas
+[00:24:48] even it sucks being in a place that's
+[00:24:50] always windy it's just not enjoyable
+[00:24:52] it's harder to garden plants don't like
+[00:24:55] it trees don't like it so I'd say
+[00:24:57] overall wind power sucks it's not really
+[00:25:00] worth the effort um again there are some
+[00:25:04] instances but what you have to look at
+[00:25:07] is and and you can measure all these
+[00:25:10] things before you commit is come up with
+[00:25:13] a measurement you can buy small weather
+[00:25:15] stations I have one on the property here
+[00:25:17] I can measure how much wind I get on
+[00:25:18] average it's not hard to do you can even
+[00:25:20] look at the uh climate data that your
+[00:25:24] government provides on you know whether
+[00:25:27] the uh
+[00:25:28] weather data for the US or Canada you
+[00:25:30] can find all that information and if
+[00:25:32] you're not getting constant wind or wind
+[00:25:36] every day or wind enough to justify the
+[00:25:40] expense it's just not worth it so I
+[00:25:43] would say for the most part don't even
+[00:25:45] consider wind as a viable option for a
+[00:25:47] solar system again if you got lots of
+[00:25:49] wind sure but you might not want to live
+[00:25:52] in a really windy place
+[00:25:54] anyways okay next let's talk about
+[00:25:57] generators
+[00:25:58] this is my generator this is a
+[00:26:00] yanar it's a 13 kilowatt generator and
+[00:26:05] um it's
+[00:26:06] Diesel and we'll talk about fuel sources
+[00:26:09] here a little bit uh but the reason I
+[00:26:11] chose diesel is that I also run quite a
+[00:26:14] bit of diesel equipment and I have an
+[00:26:18] issue with getting large amounts of
+[00:26:20] propane up here and so propane would
+[00:26:22] have been the other one that I could
+[00:26:23] have gone with but because I run diesel
+[00:26:26] equipment and it's easy for me to store
+[00:26:28] because I can go get it I can take this
+[00:26:30] tidy tank in the back of my truck and go
+[00:26:32] fill this up and I have two tidy tanks
+[00:26:34] for diesel I've got my this 600 l or
+[00:26:38] it's F maybe
+[00:26:39] 550 uh liter tank which I use for
+[00:26:43] filling up my machines but I can also
+[00:26:44] use it to fill this up this is another
+[00:26:46] 600 L tank that is connected to the
+[00:26:48] diesel generator and that is about at
+[00:26:51] full capacity that's about 6 L uh 6
+[00:26:54] years of fuel for me I really only burn
+[00:26:57] about 100 l a year and that's because I
+[00:27:00] really only run this
+[00:27:02] generator for so far it's only been
+[00:27:05] for I think I've turned this on six
+[00:27:07] times this month so far and how it works
+[00:27:10] is that this is connected to my whole
+[00:27:13] system and when my batteries go below
+[00:27:15] 15% the generator just kicks on and it
+[00:27:17] starts just dumping uh electricity into
+[00:27:20] the batteries so that it can be used
+[00:27:22] however I want I can split where the
+[00:27:24] power goes I can tell the system that I
+[00:27:27] want to have say uh I find it's about
+[00:27:30] it's most efficient to run this at about
+[00:27:31] 80% so that's at about 10 Kow I can
+[00:27:34] dedicate five to the load and five to
+[00:27:37] the batteries and so if I have a big
+[00:27:38] load that pulls more than five then
+[00:27:41] it'll it'll flip this thing off and then
+[00:27:43] it'll just pull from the batteries and
+[00:27:45] so sometimes I'll have to tweak that
+[00:27:47] let's say when we're the dead of winter
+[00:27:49] and I'm and my wife needs to run the
+[00:27:53] laundry um and there's not I don't want
+[00:27:56] to run the batteries cuz there's not a
+[00:27:57] of power there I can run this I could go
+[00:28:00] with this thing I've got a redundancy
+[00:28:02] switch where I could run our whole
+[00:28:03] system just off the generator if I
+[00:28:05] wanted to but I could just go into my
+[00:28:07] system and just tweak the um the battery
+[00:28:11] balance and I could just say give 80% to
+[00:28:13] the load and give the other 20% to the
+[00:28:16] uh to the battery so I can do that but
+[00:28:19] the most common generators you'll see
+[00:28:21] are gas power generators a small scale
+[00:28:23] gas power generators you can buy
+[00:28:25] anywhere and uh those can work for small
+[00:28:28] systems that you're getting started the
+[00:28:29] one problem with gasoline is it doesn't
+[00:28:31] store that well or doesn't store that
+[00:28:33] well for long you can buy premium boat
+[00:28:36] gas which will last the longest and you
+[00:28:38] can add stabilizer to it so you can you
+[00:28:40] can make that fuel stretch out if you
+[00:28:42] want to uh but diesel generally just
+[00:28:45] stores better for longer with even
+[00:28:48] without stabilizer I've been able to
+[00:28:50] store diesel for over a year and it runs
+[00:28:53] just fine now I'm not saying that you
+[00:28:55] should do that and that's necessarily
+[00:28:57] best prce practices but but I I can do
+[00:28:59] that whereas if you store gasoline
+[00:29:00] without stabilizer for a year you won't
+[00:29:02] get the same results and it'll be hard
+[00:29:04] on your motor so there's gas generators
+[00:29:07] there's diesel generators and then
+[00:29:08] there's propane generators and I think
+[00:29:10] you can make a fairly good case for a
+[00:29:12] propane generator as well especially if
+[00:29:15] you're using propane for other things
+[00:29:17] such as heating uh and then maybe you
+[00:29:20] have one of those big large 2,000 L
+[00:29:22] tanks and that that's going towards your
+[00:29:25] furnace and then it's also going towards
+[00:29:27] your generator I think if you had that
+[00:29:29] uh situation a propane generator you
+[00:29:31] could make a really strong case for now
+[00:29:33] I don't I don't have that I burn wood
+[00:29:35] for heat primarily though once our house
+[00:29:37] is finished we will uh be using a little
+[00:29:39] bit more propane but this is what we
+[00:29:41] started with and and I'm quite happy
+[00:29:43] with it and um I've got it built into
+[00:29:46] this Shack and it's soundproof because
+[00:29:49] this thing is quite noisy it's actually
+[00:29:51] just as noisy as my skid steer is when
+[00:29:53] it's running but I'm really happy with
+[00:29:56] this system and um basically what you
+[00:29:58] want to spec with a generator in my
+[00:30:01] opinion is you want it to be at least
+[00:30:04] about half of what your solar output is
+[00:30:07] so if your solar in my case is 20 kilow
+[00:30:11] I want to have a 10 or more uh generator
+[00:30:15] a 20 a 20 kilowatt generator would be
+[00:30:17] way overkill for me based on just I
+[00:30:20] really only get cloudiness for a month
+[00:30:23] and a half or two months of the year
+[00:30:25] when I used to live in Colona Colona
+[00:30:26] gets CL for four or five months of the
+[00:30:28] year on the winter and so maybe a larger
+[00:30:32] uh generator could be justified in that
+[00:30:34] case but I find for for my context here
+[00:30:37] uh this 13 Kow generator and I run it at
+[00:30:40] 10 at about 80% is it's just optimal for
+[00:30:43] fuel efficiency uh is perfect and
+[00:30:46] basically it meets all of my needs um I
+[00:30:49] really only need to run it for short
+[00:30:51] periods of time so on days where we have
+[00:30:54] prolonged periods of cloud and and I'm
+[00:30:57] I'm not getting enough solar each day to
+[00:31:00] meet our daily loads and I'm basically
+[00:31:02] just diminishing my batteries each day
+[00:31:04] when this comes on if I run it for 4 to
+[00:31:08] 6 hours that's enough to get my
+[00:31:10] batteries topped up so basically this
+[00:31:12] will produce um 10 kilow and so my
+[00:31:17] batteries won't really go below 15 or
+[00:31:19] 20% before I need to um uh charge them
+[00:31:23] from this and I'll run this until my
+[00:31:25] batteries get to 75% I'll never charge
+[00:31:28] my batteries past 75% the reason for
+[00:31:30] that is that if you get a little break
+[00:31:32] of
+[00:31:33] sunshine and you got a ton of power
+[00:31:36] coming in if you don't have a place to
+[00:31:39] put that power in the winter time it
+[00:31:41] really sucks because you've just now
+[00:31:43] burned fuel when you didn't have to and
+[00:31:46] so I don't I never charge my batteries
+[00:31:48] past 75% with the generator and I really
+[00:31:50] only charge it to
+[00:31:51] 75% if I can look at the forecast and
+[00:31:54] see that it's going to be cloudy for a
+[00:31:56] period of time which is the the case
+[00:31:57] that we're in right now yesterday I ran
+[00:31:59] the generator for about 4 hours got my
+[00:32:02] batteries to
+[00:32:03] 75% and that that that'll last me quite
+[00:32:07] a while but um that's kind of how I use
+[00:32:09] the the this generator with my system
+[00:32:12] and so again what you
+[00:32:15] choose you know for for what you choose
+[00:32:17] is up to you as far as Gas Propane or
+[00:32:20] diesel I would say diesel and propane
+[00:32:24] are the main ones for medium to larger
+[00:32:27] systems and and Tiny systems will use
+[00:32:29] gasoline because you can just get these
+[00:32:31] cheap commonly used uh gas generators
+[00:32:34] you can store some boat gas for a system
+[00:32:36] like that they're fine uh but for any
+[00:32:40] for any system that's you know a 10
+[00:32:42] kilowatt or Beyond system you're you're
+[00:32:44] going to use diesel or propane and and
+[00:32:46] and you could really debate which one is
+[00:32:48] best but it just comes down to your
+[00:32:51] context all right we are in my garage at
+[00:32:55] the heart of the system and I've
+[00:32:58] described all of these things in detail
+[00:33:00] in that last video that I mentioned that
+[00:33:02] I shot last year so if you have more
+[00:33:04] questions about that maybe just go watch
+[00:33:06] those that video and and and a lot of
+[00:33:09] the stuff uh will make more sense to you
+[00:33:12] but this is the in these are the charge
+[00:33:14] controllers here so 1 two 3 each of
+[00:33:16] these is connected to one of the solar
+[00:33:18] panel rigs outside and then that comes
+[00:33:21] in as direct current and then it goes to
+[00:33:24] these inverters and it inverts that
+[00:33:27] electricity and then it either goes to
+[00:33:28] the load or goes to the batteries and so
+[00:33:32] that gives us our AC power and then we
+[00:33:34] got the batteries here which uh that's
+[00:33:37] 100 it's 96 kilowatt hours to be exact
+[00:33:40] but I just say 100 just to keep things
+[00:33:43] simple when I'm talking about the
+[00:33:44] mathematics of it all um your system
+[00:33:46] size will be based on the primary power
+[00:33:50] source that you have so my primary power
+[00:33:53] source is solar as we've seen and that
+[00:33:57] literally is
+[00:33:58] 99.5% of the electricity that's produced
+[00:34:01] in my system comes from solar and that
+[00:34:04] .5% comes from the generator so the
+[00:34:07] generator is my secondary source or my
+[00:34:09] backup Source you need to always have a
+[00:34:11] primary and a backup uh there are some
+[00:34:14] places you can get away with just having
+[00:34:17] solar probably in the tropics or a place
+[00:34:20] that just has enough consistent sunlight
+[00:34:22] that you never need a generator
+[00:34:25] but kind of always want to have a
+[00:34:27] generator just because there might be
+[00:34:28] times for redundancy maybe there's
+[00:34:30] something wrong with the solar or or or
+[00:34:33] whatnot uh maybe you don't have enough
+[00:34:35] battery storage so here I want to just
+[00:34:37] talk a little bit about the system size
+[00:34:39] and then next we'll talk about battery
+[00:34:41] storage so at the beginning of the video
+[00:34:43] I talked about consumption I talked
+[00:34:45] about how the the way you want to frame
+[00:34:49] the system is based on what your needs
+[00:34:52] are so if you consume on average say 10
+[00:34:55] kilow uh 10 kwatt hours of electricity
+[00:34:59] in a day and that could be an average
+[00:35:01] that's a 7day average that you've that
+[00:35:03] you've boiled down you can make your
+[00:35:07] system half to that full amount or or or
+[00:35:10] even Beyond if you like but it's a good
+[00:35:13] it's a good way to start so if you're
+[00:35:15] consuming uh 10 kilow a day on average
+[00:35:19] 10 kilowatt hours a day on average you
+[00:35:21] could start with a 5 kilow solar system
+[00:35:25] and then your batteries will be uh one
+[00:35:29] and a half times what you need so if
+[00:35:33] you're consuming on average 10 kilowatt
+[00:35:34] hours a day and you want to start
+[00:35:37] smaller with solar you could do that and
+[00:35:40] then you just burn more fuel for the
+[00:35:43] times that you need it uh thus paying
+[00:35:46] less upfront so I didn't do it that way
+[00:35:48] I did it where I went as much as I could
+[00:35:50] UPF front I'll talk about the price uh
+[00:35:54] in a little bit here I spent more
+[00:35:56] upfront
+[00:35:57] so I have to burn less diesel in the
+[00:36:00] short term and the reason I did that is
+[00:36:01] because I'm a prepper and a hardcore so
+[00:36:04] my my context is I might not always have
+[00:36:06] diesel available uh fortunately I've got
+[00:36:09] a lot in storage and fortunately we can
+[00:36:12] still buy fuel so we're good but you
+[00:36:15] could start with a a 5 kilow system
+[00:36:19] solar and then you'd want to have one
+[00:36:23] and 1 half times your daily use so if if
+[00:36:26] you if you consumed 10 kilowatt hours a
+[00:36:30] day you would want to have at least 1
+[00:36:33] and 1 half times for battery storage so
+[00:36:36] that would leave you with um say at
+[00:36:39] least 15 kilowatt hours of battery I
+[00:36:42] would say probably you want a little bit
+[00:36:43] more maybe up to 30 KW but you use that
+[00:36:46] as a a basis for it so in my case I
+[00:36:51] wanted to go larger on batteries but I
+[00:36:55] could have gone less
+[00:36:57] and just as I said burned more fuel in
+[00:36:59] the short term now fortunately fuel is
+[00:37:01] still relatively cheap diesel you know
+[00:37:03] even at today's price of A180 per liter
+[00:37:06] in Canada uh that works out to be
+[00:37:09] something seven six bucks a gallon I I I
+[00:37:12] don't know what the exact conversion is
+[00:37:14] in the US but you know we're paying the
+[00:37:16] most we've ever paid for diesel and it's
+[00:37:19] still relatively affordable because like
+[00:37:21] I said I only burn about 100 lers of
+[00:37:23] diesel a year that's only $180 in
+[00:37:26] today's in Canada so it's it's not
+[00:37:29] really that bad but basically your
+[00:37:31] system size should be somewhere between
+[00:37:33] half to the full amount that you need to
+[00:37:35] start as your solar so let's say your 10
+[00:37:37] kwatt hours a day go with 5 to 10 Kow of
+[00:37:42] solar to start and then 1.5 times that
+[00:37:46] for your battery
+[00:37:47] storage that's a framework and that's a
+[00:37:49] cheaper way to do it than what I did was
+[00:37:52] I just went way more hardcore on
+[00:37:54] batteries and I did that because I found
+[00:37:57] that if I didn't care about having
+[00:37:58] things CSA approved uh when you're off
+[00:38:01] grid you know you do everything towards
+[00:38:04] uh do do everything to spec in the way
+[00:38:08] it's supposed to be but do I care about
+[00:38:10] a stamp that says CSA approved uh I
+[00:38:13] saved a ton on my batteries by buying
+[00:38:16] batteries from the US that weren't CSA
+[00:38:19] approved but they're for all intens of
+[00:38:21] purposes just fine they work just fine
+[00:38:24] but I saved me about um
+[00:38:27] well it Sav me about $60,000 in
+[00:38:29] batteries to get the same kilowatt hours
+[00:38:30] that I wanted so to get 100 kilowatt
+[00:38:33] hours of battery storage in Canada would
+[00:38:35] have cost me about
+[00:38:37] $90,000 uh but to get them from the US
+[00:38:40] cost me a third of that so it's quite
+[00:38:42] significant but what I did was I just
+[00:38:45] went hardcore on batteries because we
+[00:38:48] get these really cloudy periods of time
+[00:38:50] and I wanted to carry uh have a lot of
+[00:38:54] battery storage that I could go many
+[00:38:56] days days so I I always say minimum one
+[00:38:59] and a half days I can go about four to 5
+[00:39:02] days of Power with my batteries uh and
+[00:39:05] and that was just the choice I made I
+[00:39:07] didn't have to do it that way though and
+[00:39:09] this is what I'm saying is you could
+[00:39:11] make your system a lot cheaper if you
+[00:39:14] just burn more fuel that's really what
+[00:39:17] it comes down to is that my entire
+[00:39:20] system I could have shaved half the
+[00:39:23] price off if I just wanted to burn more
+[00:39:25] fuel but I did I chose not to do that
+[00:39:27] and that was my choice but I'm saying if
+[00:39:28] you want to save money up front that you
+[00:39:31] could do that so let's just talk a
+[00:39:33] little bit more about batteries and
+[00:39:34] we'll kind of wrap this up kind of talk
+[00:39:36] about the total cost of all the system
+[00:39:38] so these are LiPO batteries they are a
+[00:39:43] lithium iron phosphate batteries battery
+[00:39:47] and um this is technically 96 kilowatt
+[00:39:52] hours and there's three rows of six so
+[00:39:57] each of
+[00:39:58] these batteries
+[00:40:06] is 51 5.1 kilow each basically Kil Kil
+[00:40:13] kilowatt hours each or 5120 Watt hours
+[00:40:18] so
+[00:40:20] 5.12 * 18 and that that's the total
+[00:40:24] amount of battery capacity on my system
+[00:40:27] and um I really like these batteries
+[00:40:30] they've been
+[00:40:32] fantastic um anytime I've had an issue
+[00:40:36] with anything it hasn't really been the
+[00:40:37] batteries it might have just been uh
+[00:40:39] something with my
+[00:40:41] controls but it's all been uh I've been
+[00:40:44] able to work out all the Kinks with
+[00:40:45] these and I pretty much don't have to
+[00:40:47] think about them at all they're just
+[00:40:49] they run anytime my generator comes on
+[00:40:52] it all just works and um yeah they were
+[00:40:56] a lot cheaper to get these batteries
+[00:40:59] than some of the other Alternatives out
+[00:41:00] there um and so you know people ask me
+[00:41:03] how I like the system I think they're
+[00:41:05] great uh I wouldn't change anything with
+[00:41:07] them you know maybe I could buy more
+[00:41:10] batteries in the future if I wanted to
+[00:41:13] at the same time it's not that difficult
+[00:41:16] to store Fuel and uh diesel can store
+[00:41:19] for a long time especially if you
+[00:41:20] stabilize it sure propane stores longer
+[00:41:23] but my context is that propane is harder
+[00:41:25] for me to trans transport up here
+[00:41:27] because the big propane truck to come
+[00:41:30] and fill up a big tank doesn't want to
+[00:41:32] come up here so I have to have stuff
+[00:41:34] that's more mobile and diesel for me is
+[00:41:36] more mobile that's what that's the
+[00:41:38] primary reason I've gone with diesel as
+[00:41:40] my main my main fuel source so this
+[00:41:43] whole system cost
+[00:41:46] $130,000 Canadian so that's about 100
+[00:41:49] Grand
+[00:41:50] US and um would it cost that same amount
+[00:41:54] today I can't really say say that I'm
+[00:41:56] not exactly sure Pro it probably
+[00:41:58] wouldn't it probably cost a little bit
+[00:41:59] more now just because of inflation and
+[00:42:02] I've had this for 3 years um and so that
+[00:42:06] price includes everything you see all
+[00:42:09] the wiring all the labor everything all
+[00:42:13] in everything all in my whole system
+[00:42:15] cost
+[00:42:16] $130,000 so again if I wanted to make it
+[00:42:20] cheaper I could have gone with half the
+[00:42:22] amount of solar I could have gone with a
+[00:42:26] third or 2/3 less the batteries I could
+[00:42:30] have one less
+[00:42:31] inverter and probably one less charge
+[00:42:34] controller and I could have had this
+[00:42:37] system for half the price and I'd just
+[00:42:39] be burning more diesel up front and so
+[00:42:41] that's really what it comes down to is
+[00:42:44] you can have this exact system for
+[00:42:46] cheaper just burn more fuel in the short
+[00:42:48] term and that is going to be cheaper in
+[00:42:50] the short term my context was well what
+[00:42:53] if I can't get diesel and so again we
+[00:42:55] can go and debate these things and
+[00:42:56] philosophies about how the world's going
+[00:42:58] to be and what's going to happen until
+[00:43:00] we're blue in the face but it really
+[00:43:01] just comes down to the decision for you
+[00:43:03] and what makes the most sense for you so
+[00:43:06] that's kind of this whole system in a
+[00:43:08] nutshell those are my thoughts on the
+[00:43:11] fundamental things that you could do to
+[00:43:14] save money I hope this video has been
+[00:43:16] valuable to you let me know what your
+[00:43:18] context is let me know if you have an
+[00:43:20] offgrid system what you're uh what
+[00:43:22] you're using what your main power source
+[00:43:25] is curious if there's any people out
+[00:43:27] there who are actually off grid who use
+[00:43:30] wind I know uh most people that comment
+[00:43:33] about wind aren't actually off grid um
+[00:43:36] because if you talk to people that are
+[00:43:38] off grid very few actually use wind I
+[00:43:41] have met very little in my life but I'm
+[00:43:43] curious I could be wrong and I could
+[00:43:45] just be not seeing something so let me
+[00:43:47] know in the comments and um yeah I just
+[00:43:50] want to remind you guys real quick we
+[00:43:52] have our biggest offer of the year the
+[00:43:55] Freedom Farm Farmers Black Friday Cyber
+[00:43:57] Monday offer goes to the end of this
+[00:43:59] week it is a onetime payment for all the
+[00:44:02] resources in our platform so 20 plus
+[00:44:04] courses our whole social media Suite
+[00:44:07] groups Live Events uh our Homestead
+[00:44:10] accelerator program everything in there
+[00:44:13] also all the from the field. TV content
+[00:44:15] is all included in that it's all bundled
+[00:44:18] so if you're interested in joining the
+[00:44:19] freedom Farmers platform and all the
+[00:44:21] great products and services that we
+[00:44:22] offer in there check it out there'll be
+[00:44:25] a Link in the video here in the show
+[00:44:27] notes and I'll see you guys in the next
+[00:44:30] [Music]
+[00:44:38] [Music]
+[00:44:40] one
